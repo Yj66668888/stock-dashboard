@@ -7972,6 +7972,7 @@ function wlParseQuotes() {
     var p = parseFloat(f[3]), yc = parseFloat(f[4]);
     if (p > 0 && yc > 0) {
       out[st.code] = {
+        price: p,
         chg: (p / yc - 1) * 100,
         turn: parseFloat(f[38]) || null,
         vr: parseFloat(f[49]) || null,
@@ -7982,6 +7983,37 @@ function wlParseQuotes() {
     try { delete window['v_' + st.code]; } catch (e) {}
   });
   return out;
+}
+
+// ★ 2026-12-02 新浪资金流备源：东财push2在本机间歇性不通，新浪ssi_ssfx_flzjtj稳定且支持逗号批量
+// 新浪批量返回顺序与请求不一致且无code字段 → 用现价(trade)匹配WL_STATE.q里的现价来对应
+function wlFetchFlowSina(stocks, cb) {
+  var codes = stocks.map(function(s){ return s.code; });
+  var done = 0, pending = 0;
+  for (var i = 0; i < codes.length; i += 40) (function(chunk){
+    pending++;
+    var daima = chunk.join(',');
+    var url = 'https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/MoneyFlow.ssi_ssfx_flzjtj?daima=' + daima;
+    fetch(url).then(function(r){ return r.json(); }).then(function(arr){
+      if (Array.isArray(arr)) {
+        // 按现价匹配：建立 现价 -> code 映射（同价多票时只取第一个，rare）
+        var byPrice = {};
+        chunk.forEach(function(c){
+          var q = WL_STATE.q[c];
+          if (q && q.price != null) byPrice[Number(q.price).toFixed(2)] = c;
+        });
+        arr.forEach(function(x){
+          var px = x.trade ? Number(x.trade).toFixed(2) : null;
+          var code = px && byPrice[px];
+          if (!code || x.netamount == null) return;
+          WL_STATE.flow[code] = WL_STATE.flow[code] || {};
+          WL_STATE.flow[code].net = parseFloat(x.netamount);   // 当日净额(元)，东财口径不同但方向一致
+          WL_STATE.flow[code].sina = true;
+        });
+      }
+    }).catch(function(){}).then(function(){ if(--pending===0) cb(); });
+  })(codes.slice(i,i+40));
+  if (!pending) cb();
 }
 
 // 主力净流入批量（东财 ulist.np JSONP 走 FLOW_HOSTS，一次请求全池；f100=所属行业板块共振用、f164=5日主力净额资金状态用）
@@ -8008,7 +8040,14 @@ function wlFetchFlow(stocks, cb) {
         if (item.f100 && item.f100 !== '-') WL_STATE.flow[code].sector = item.f100;
       });
     } catch (e) { console.error('[wlFlow]', e); }
-  }).catch(function() {}).then(cb || function() {});
+  }).catch(function() {}).then(function(){
+    // ★ 东财没拿到任何票 → 切新浪备源
+    var got = Object.keys(WL_STATE.flow).length;
+    if (!got) {
+      console.log('[wlFlow] eastmoney failed, fallback to sina');
+      wlFetchFlowSina(stocks, function(){ if (Object.keys(WL_STATE.flow).length) WL_STATE.flowTs = Date.now(); cb && cb(); });
+    } else cb && cb();
+  });
 }
 
 // 资金状态：当日主力(f62) × 5日主力(f164) 组合判断——与选股仪表盘同口径
