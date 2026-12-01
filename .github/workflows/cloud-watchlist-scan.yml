@@ -1,0 +1,50 @@
+name: Cloud Watchlist Scan (金叉池)
+
+on:
+  schedule:
+    # 北京 16:30 = UTC 8:30，收盘后扫描金叉池（避开 dashboard-update 的 2:07/3:07/5:07/6:07/6:43 UTC）
+    - cron: '30 8 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cloud-watchlist  # 独立组，不与 cloud-update/full-scan 排队冲突
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Scan watchlist
+        run: python3 cloud_watchlist_scan.py
+
+      - name: Check changes & commit
+        run: |
+          git config user.name 'Stock Bot'
+          git config user.email 'bot@stock-dashboard.local'
+          git add docs/watchlist.json deploy/watchlist.json
+          if git diff --staged --quiet; then
+            echo 'No watchlist changes'
+          else
+            git commit -m "Cloud watchlist scan $(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M')"
+            if ! git push; then
+              echo 'Push rejected - syncing...'
+              git fetch origin main
+              # watchlist.json 以本次新扫描为准，冲突保留 ours
+              git rebase -X ours origin/main || { echo 'FATAL rebase'; git rebase --abort || true; exit 1; }
+              git push || { echo 'FATAL push'; exit 1; }
+            fi
+            echo 'Watchlist pushed - Pages will rebuild'
+          fi
