@@ -7985,35 +7985,26 @@ function wlParseQuotes() {
   return out;
 }
 
-// ★ 2026-12-02 新浪资金流备源：东财push2在本机间歇性不通，新浪ssi_ssfx_flzjtj稳定且支持逗号批量
-// 新浪批量返回顺序与请求不一致且无code字段 → 用现价(trade)匹配WL_STATE.q里的现价来对应
+// ★ 2026-12-02 新浪资金流备源：东财push2在本机间歇性不通，新浪单票端点稳定
+// 单票请求无需匹配code(直接对应)，并发10实测144/145成功仅2.5s
 function wlFetchFlowSina(stocks, cb) {
   var codes = stocks.map(function(s){ return s.code; });
-  var done = 0, pending = 0;
-  for (var i = 0; i < codes.length; i += 40) (function(chunk){
-    pending++;
-    var daima = chunk.join(',');
-    var url = 'https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/MoneyFlow.ssi_ssfx_flzjtj?daima=' + daima;
-    fetch(url).then(function(r){ return r.json(); }).then(function(arr){
-      if (Array.isArray(arr)) {
-        // 按现价匹配：建立 现价 -> code 映射（同价多票时只取第一个，rare）
-        var byPrice = {};
-        chunk.forEach(function(c){
-          var q = WL_STATE.q[c];
-          if (q && q.price != null) byPrice[Number(q.price).toFixed(2)] = c;
-        });
-        arr.forEach(function(x){
-          var px = x.trade ? Number(x.trade).toFixed(2) : null;
-          var code = px && byPrice[px];
-          if (!code || x.netamount == null) return;
-          WL_STATE.flow[code] = WL_STATE.flow[code] || {};
-          WL_STATE.flow[code].net = parseFloat(x.netamount);   // 当日净额(元)，东财口径不同但方向一致
-          WL_STATE.flow[code].sina = true;
-        });
+  var idx = 0, fin = 0, total = codes.length;
+  if (!total) { cb && cb(); return; }
+  function worker(){
+    if (idx >= total) return;
+    var c = codes[idx++];
+    var url = 'https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/MoneyFlow.ssi_ssfx_flzjtj?daima=' + c;
+    fetch(url).then(function(r){ return r.json(); }).then(function(d){
+      if (d && d.netamount != null) {
+        WL_STATE.flow[c] = WL_STATE.flow[c] || {};
+        WL_STATE.flow[c].net = parseFloat(d.netamount);
+        WL_STATE.flow[c].d5 = null;
+        WL_STATE.flow[c].sina = true;
       }
-    }).catch(function(){}).then(function(){ if(--pending===0) cb(); });
-  })(codes.slice(i,i+40));
-  if (!pending) cb();
+    }).catch(function(){}).then(function(){ fin++; if (fin===total) cb && cb(); else worker(); });
+  }
+  for (var i=0;i<Math.min(10,total);i++) worker();
 }
 
 // 主力净流入批量（东财 ulist.np JSONP 走 FLOW_HOSTS，一次请求全池；f100=所属行业板块共振用、f164=5日主力净额资金状态用）
