@@ -16,6 +16,7 @@ WORKERS = 12
 LIMIT_K = 50.0
 TURNOVER_LO = 2.0   # ★ 换手率下限（%）2026-12-01 用户拍板：收录/保留均要求当日换手>2%
 VOLRATIO_LO = 1.0   # ★ 量比下限（今日量/前5日均量）2026-12-01 用户拍板：放量>1
+# MA5门 2026-12-02 用户拍板：收盘站上5日线 或 当日K线触碰5日线(最低<=MA5<=最高)
 MKT = None          # 流通股本缓存 {code: float_shares}，main() 里加载
 
 opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
@@ -77,13 +78,20 @@ def analyze(code):
     # ★ 量比（2026-12-01）= 今日量 / 前5日均量，收盘后与 qt.gtimg f49 误差<1%
     v5 = [b[5] for b in bd[-6:-1]] if len(bd) >= 6 else []
     vr = round(vol / (sum(v5) / len(v5)), 2) if v5 and sum(v5) > 0 else None
+    # ★ MA5门（2026-12-02）：收盘站上5日线 或 当日K线触碰5日线(最低<=MA5<=最高)
+    ma5 = sum(b[2] for b in bd[-5:]) / 5 if len(bd) >= 5 else None
+    c0, lo0, hi0 = cl[-1], bd[-1][4], bd[-1][3]
+    ma5_up = ma5 is not None and c0 >= ma5
+    ma5_touch = ma5 is not None and lo0 <= ma5 <= hi0
+    ma5_ok = ma5_up or ma5_touch
     ok_d = dc is not None or (dup and dk <= LIMIT_K)
     ok_w = wc is not None or (wup and kw <= LIMIT_K)
     ok_t = turn is not None and turn >= TURNOVER_LO
     ok_v = vr is not None and vr >= VOLRATIO_LO
     return dict(kw=round(kw,1), kwp=round(kwp,1), wd=round(DW[-1],1), wc=wc, wup=wup,
                 dk=round(dk,1), dkp=round(dkp,1), dd=round(DD[-1],1), dc=dc, dup=dup,
-                pct20=pct20, turn=turn, vr=vr, ok=bool(ok_d and ok_w and ok_t and ok_v), last_day=bd[-1][0])
+                pct20=pct20, turn=turn, vr=vr, ma5=round(ma5,2) if ma5 else None, ma5_ok=ma5_ok,
+                ok=bool(ok_d and ok_w and ok_t and ok_v and ma5_ok), last_day=bd[-1][0])
 
 def main():
     import datetime as _dt
@@ -142,8 +150,10 @@ def main():
             removed.append((c, nm, f"换手不足 {r['turn']}%<{TURNOVER_LO}%")); continue
         if r['vr'] is not None and r['vr'] < VOLRATIO_LO:
             removed.append((c, nm, f"量比不足 {r['vr']}<{VOLRATIO_LO}")); continue
+        if not r['ma5_ok']:
+            removed.append((c, nm, f"跌破5日线(收盘在MA5{r.get('ma5')}下方)")); continue
         kept[c] = dict(s, kw=r['kw'], kwp=r['kwp'], wd=r['wd'], wc=r['wc'],
-                       dk=r['dk'], dkp=r['dkp'], dd=r['dd'], dc=r['dc'], pct20=r['pct20'], turn=r['turn'], vr=r['vr'])
+                       dk=r['dk'], dkp=r['dkp'], dd=r['dd'], dc=r['dc'], pct20=r['pct20'], turn=r['turn'], vr=r['vr'], ma5=r['ma5'])
     # 收录: 达标新票
     added = []
     for c, r in results.items():
@@ -151,12 +161,12 @@ def main():
         nm = pool.get(c, '')
         if not nm or 'ST' in nm.upper() or '退' in nm: continue
         kept[c] = dict(code=c, name=nm, added=today, kw=r['kw'], kwp=r['kwp'], wd=r['wd'],
-                       wc=r['wc'], dk=r['dk'], dkp=r['dkp'], dd=r['dd'], dc=r['dc'], pct20=r['pct20'], turn=r['turn'], vr=r['vr'])
+                       wc=r['wc'], dk=r['dk'], dkp=r['dkp'], dd=r['dd'], dc=r['dc'], pct20=r['pct20'], turn=r['turn'], vr=r['vr'], ma5=r['ma5'])
         added.append((c, nm))
     stocks = sorted(kept.values(), key=lambda s: (-100 if s.get('kw',99) < s.get('kwp',99) else 0, s.get('kw', 99)))
     # 简单按 kw 升序即可（页面上再按30分K排）
     stocks = sorted(kept.values(), key=lambda s: s.get('kw', 99))
-    out = {'ts': now, 'rule': '收录=周K与日K各自满足「最近2根内K上穿D」或「K上行且K≤50」且换手率≥2%且量比≥1; 移出=周K开始下跌/换手不足2%/量比不足1/ST; 范围=主板60/00剔ST',
+    out = {'ts': now, 'rule': '收录=周K与日K各自满足「最近2根内K上穿D」或「K上行且K≤50」且换手率≥2%且量比≥1且站上或触碰5日线; 移出=周K开始下跌/换手不足2%/量比不足1/跌破5日线/ST; 范围=主板60/00剔ST',
            'count': len(stocks), 'stocks': stocks}
     for p in ('docs/watchlist.json', 'deploy/watchlist.json'):
         json.dump(out, open(os.path.join(BASE, p), 'w'), ensure_ascii=False, indent=1)
