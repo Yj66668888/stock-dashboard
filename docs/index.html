@@ -5543,13 +5543,20 @@ function fetchKline(secid, klt, lmt) {
       });
     });
   }
-  // 日线: 东财多源降级（保持原行为）
-  return jsonpMulti(urls, 8000).then(function(result) {
-    if (result) {
-      _lastKlineHost = KLINE_HOSTS[result.hostIdx];
-      return result.data;
+  // 日线: ★ 2026-12-01 改腾讯主源（东财push2his被网络层屏蔽，昨低列全空）
+  var daycode = secid.indexOf('1.') === 0 ? 'sh' + secid.slice(2) : 'sz' + secid.slice(2);
+  var dayUrl = 'https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param=' + daycode + ',day,,,' + (lmt || 200);
+  return fetch(dayUrl).then(function(r){ return r.json(); }).then(function(d){
+    var arr = ((d||{}).data||{})[daycode] || {};
+    arr = arr.day || arr.week || arr.month || [];
+    if (arr.length) {
+      _lastKlineHost = 'ifzq.gtimg.cn';
+      var klines = arr.map(function(b){ return (Array.isArray(b)?b:(String(b).split(','))).slice(0,6).join(','); });
+      return { data: { klines: klines } };
     }
-    return null;
+    return jsonpMulti(urls, 8000).then(function(result){ return result ? result.data : null; });
+  }).catch(function(){
+    return jsonpMulti(urls, 8000).then(function(result){ return result ? result.data : null; });
   });
 }
 
@@ -7904,8 +7911,12 @@ function wlFetchK(stocks, onDone, onlyNew) {
   if (!total) { onDone(r5, r30, r60); return; }
   function worker() {
     if (idx >= total) return;
-    var st = stocks[idx++];
+    var st = todo[idx++];
     var secid = wlSecid(st.code);
+    // ★ 2026-12-01 修复：单只票超时兜底(8s)，防止个别请求pending卡死整批→K线全空+busy锁死不能筛选
+    var settled = false;
+    var guard = setTimeout(function(){ if(!settled){ settled=true; fin++; if(fin===total) finish(); else worker(); } }, 8000);
+    function finish(){ clearTimeout(guard); WL_STATE.kLoaded = onlyNew ? (start+total) : WL_STATE.kLimit; onDone(r5, r30, r60); }
     Promise.all([5, 30, 60, 101].map(function(klt) {
       return fetchKline(secid, klt, klt === 101 ? 2 : 120).then(function(d) {
         var kl = d ? ((d.data && d.data.klines) || d.klines || null) : null;
@@ -7925,8 +7936,10 @@ function wlFetchK(stocks, onDone, onlyNew) {
         } catch (e) {}
       }
     }).catch(function() {}).then(function() {
+      if (settled) return;   // guard已触发，跳过
+      settled = true;
       fin++;
-      if (fin === total) { WL_STATE.kLoaded = onlyNew ? (start + total) : WL_STATE.kLimit; onDone(r5, r30, r60); } else worker();
+      if (fin === total) finish(); else worker();
     });
   }
   for (var i = 0; i < Math.min(6, total); i++) worker();
