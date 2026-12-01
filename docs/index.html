@@ -7870,7 +7870,7 @@ function renderDataVersion() {
 // 30分K: fetchKline(klt=30) 腾讯m30实时 → calcKDJ；K<20 到位自动置顶金色
 // 行情: qt.gtimg.cn JSONP 批量（60只/批）
 // ============================================
-var WL_STATE = { data: null, k5: {}, k30: {}, k60: {}, dl: {}, q: {}, flow: {}, filter: '', busy: false, timer: null };
+var WL_STATE = { data: null, k5: {}, k30: {}, k60: {}, dl: {}, q: {}, flow: {}, filter: '', busy: false, timer: null, kLimit: 120, kLoaded: 0 }; // kLimit=首批拉K只数(2026-12-01池子破千防卡顿)
 
 function wlSecid(code) { return (code.indexOf('sh') === 0 ? '1.' : '0.') + code.slice(2); }
 
@@ -7893,9 +7893,14 @@ function wlLoadData() {
 // 5/30/60分K批量拉取（worker池并发6，每股3周期并行）
 // ★ 2026-11-20 修复：fetchKline 返回 {data:{klines}}（腾讯主源）或 {klines}（东财降级），
 //   原来只判 d.klines 导致 30分K 全空
-function wlFetchK(stocks, onDone) {
+function wlFetchK(stocks, onDone, onlyNew) {
   var r5 = {}, r30 = {}, r60 = {};
-  var idx = 0, fin = 0, total = stocks.length;
+  // ★ 2026-12-01 限量拉K：池子破千后全量拉要51s卡死。按周K升序(最超卖优先)分批拉
+  //   onlyNew=false(刷新): 重拉[0,kLimit)更新K值; onlyNew=true(加载更多): 只拉[kLoaded,kLimit)增量
+  var sorted = stocks.slice().sort(function(a,b){ return (a.kw!=null?a.kw:99)-(b.kw!=null?b.kw:99); });
+  var start = onlyNew ? WL_STATE.kLoaded : 0;
+  var todo = sorted.slice(start, WL_STATE.kLimit);
+  var idx = 0, fin = 0, total = todo.length;
   if (!total) { onDone(r5, r30, r60); return; }
   function worker() {
     if (idx >= total) return;
@@ -7921,7 +7926,7 @@ function wlFetchK(stocks, onDone) {
       }
     }).catch(function() {}).then(function() {
       fin++;
-      if (fin === total) onDone(r5, r30, r60); else worker();
+      if (fin === total) { WL_STATE.kLoaded = onlyNew ? (start + total) : WL_STATE.kLimit; onDone(r5, r30, r60); } else worker();
     });
   }
   for (var i = 0; i < Math.min(6, total); i++) worker();
@@ -8006,6 +8011,23 @@ function wlSetFilter(mode) {
   wlRender();
 }
 
+// 分批加载更多K线：每次把 kLimit 提高一档再拉（增量靠 wlFetchK 内部的 kLoaded 记忆）
+function wlLoadMore() {
+  if (WL_STATE.busy) return;
+  var total = (WL_STATE.data && WL_STATE.data.stocks || []).length;
+  if (WL_STATE.kLoaded >= total) return;
+  WL_STATE.kLimit = Math.min(total, WL_STATE.kLimit + 120);
+  WL_STATE.busy = true;
+  wlFetchK(WL_STATE.data.stocks, function(r5, r30, r60) {
+    // 合并新拉的到已有（只回传本批，需 merge 不能覆盖）
+    Object.keys(r5).forEach(function(c){ WL_STATE.k5[c] = r5[c]; });
+    Object.keys(r30).forEach(function(c){ WL_STATE.k30[c] = r30[c]; });
+    Object.keys(r60).forEach(function(c){ WL_STATE.k60[c] = r60[c]; });
+    WL_STATE.busy = false;
+    wlRender();
+  }, true);  // onlyNew=增量
+}
+
 // 板块共振：与选股仪表盘同款 calcSectorResonance——个股所属板块(东财f100)匹配
 // 当日行业板块涨幅榜(liveHotSectors，fetchHotSectors实时拉)：前5=板块启动、前15=部分共振
 function wlResonance(st) {
@@ -8049,7 +8071,9 @@ function wlRender() {
     '<div class="wl-chip' + (!f ? ' on' : '') + '" onclick="wlSetFilter(\'\')">池内 <b>' + stocks.length + '</b> 只</div>' +
     '<div class="wl-chip' + (f === 'hit' ? ' on' : '') + '" onclick="wlSetFilter(\'hit\')" title="点击只看30分K<20的票">★ 30分K到位 <b>' + hit.length + '</b> 只' + (hit.length ? '（置顶）' : '') + '</div>' +
     '<div class="wl-chip' + (f === 'cross' ? ' on' : '') + '" onclick="wlSetFilter(\'cross\')" title="点击只看30分K刚金叉的票">30分K金叉 <b>' + ncross + '</b> 只</div>' +
-    '<div class="wl-chip" style="cursor:default">共振 = 所属板块进当日涨幅榜前列</div>';
+    '<div class="wl-chip" style="cursor:default">共振 = 所属板块进当日涨幅榜前列</div>' +
+    '<div class="wl-chip" onclick="wlLoadMore()" title="池子大时分批拉K线，点此加载下一批">' +
+      'K线已载 <b>' + WL_STATE.kLoaded + '/' + stocks.length + '</b> 只 · 点此+' + WL_STATE.kLimit + '</div>';
   function row(st, isHit) {
     var k30 = WL_STATE.k30[st.code];
     var q = WL_STATE.q[st.code];
@@ -8132,9 +8156,10 @@ function wlRefresh(force) {
       var needK = force || active || !Object.keys(WL_STATE.k30).length;
       if (!needK) { WL_STATE.busy = false; wlRender(); return; }
       wlFetchK(d.stocks, function(r5, r30, r60) {
-        WL_STATE.k5 = r5;
-        WL_STATE.k30 = r30;
-        WL_STATE.k60 = r60;
+        // ★ 合并而非覆盖：保留「加载更多」拉到的批次（2026-12-01）
+        Object.keys(r5).forEach(function(c){ WL_STATE.k5[c] = r5[c]; });
+        Object.keys(r30).forEach(function(c){ WL_STATE.k30[c] = r30[c]; });
+        Object.keys(r60).forEach(function(c){ WL_STATE.k60[c] = r60[c]; });
         WL_STATE.busy = false;
         wlRender();
       });
