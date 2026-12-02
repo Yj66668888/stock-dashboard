@@ -17,7 +17,9 @@ LIMIT_K = 50.0
 TURNOVER_LO = 2.0   # ★ 换手率下限（%）2026-12-01 用户拍板：收录/保留均要求当日换手>2%
 VOLRATIO_LO = 1.0   # ★ 量比下限（今日量/前5日均量）2026-12-01 用户拍板：放量>1
 # MA5门 2026-12-02 用户拍板：收盘站上5日线 或 当日K线触碰5日线(最低<=MA5<=最高)
+MV_LO, MV_HI = 50.0, 200.0   # ★ 总市值门（亿）2026-12-02 用户拍板：50亿-200亿之间
 MKT = None          # 流通股本缓存 {code: float_shares}，main() 里加载
+MKT_CAP = None      # 总市值缓存 {code: 亿元}，main() 里批量拉 qt.gtimg 字段45
 
 opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 HDR = {'User-Agent': 'Mozilla/5.0'}
@@ -30,6 +32,25 @@ def fetch_json(url, retry=2):
         except Exception:
             time.sleep(0.5 * (i + 1))
     return None
+
+def fetch_total_mv(codes):
+    """批量拉总市值(亿元)：qt.gtimg 字段45，60只一批。收盘后值稳定"""
+    import re
+    out = {}
+    for i in range(0, len(codes), 60):
+        chunk = codes[i:i+60]
+        try:
+            req = urllib.request.Request('https://qt.gtimg.cn/q=' + ','.join(chunk), headers=HDR)
+            with opener.open(req, timeout=12) as r:
+                raw = r.read().decode('gbk', 'ignore')
+            for m in re.finditer(r'v_(\w+)="([^"]+)"', raw):
+                f = m.group(2).split('~')
+                if len(f) > 45:
+                    try: out[m.group(1)] = float(f[45])
+                    except Exception: pass
+        except Exception:
+            pass
+    return out
 
 def fetch_bars(code, period):
     url = f'https://web.ifzq.gtimg.cn/appstock/app/kline/kline?param={code},{period},,,320'
@@ -88,10 +109,14 @@ def analyze(code):
     ok_w = wc is not None or (wup and kw <= LIMIT_K)
     ok_t = turn is not None and turn >= TURNOVER_LO
     ok_v = vr is not None and vr >= VOLRATIO_LO
+    # ★ 总市值门（2026-12-02）：50亿-200亿之间
+    mv = (MKT_CAP or {}).get(code)
+    ok_mv = mv is not None and MV_LO <= mv <= MV_HI
     return dict(kw=round(kw,1), kwp=round(kwp,1), wd=round(DW[-1],1), wc=wc, wup=wup,
                 dk=round(dk,1), dkp=round(dkp,1), dd=round(DD[-1],1), dc=dc, dup=dup,
                 pct20=pct20, turn=turn, vr=vr, ma5=round(ma5,2) if ma5 else None, ma5_ok=ma5_ok,
-                ok=bool(ok_d and ok_w and ok_t and ok_v and ma5_ok), last_day=bd[-1][0])
+                mv=round(mv,1) if mv is not None else None,
+                ok=bool(ok_d and ok_w and ok_t and ok_v and ma5_ok and ok_mv), last_day=bd[-1][0])
 
 def main():
     import datetime as _dt
@@ -103,6 +128,10 @@ def main():
     MKT = mkt
     pool = {c: v.get('name', '') for c, v in mkt.items()
             if c.startswith('sh60') or c.startswith('sz00')}
+    global MKT_CAP
+    print('拉全市场总市值...', flush=True)
+    MKT_CAP = fetch_total_mv(list(pool.keys()))
+    print(f'总市值到手 {len(MKT_CAP)}/{len(pool)}', flush=True)
 
     wl_path = os.path.join(BASE, 'docs', 'watchlist.json')
     old = {'stocks': [], 'ts': None}
@@ -152,8 +181,10 @@ def main():
             removed.append((c, nm, f"量比不足 {r['vr']}<{VOLRATIO_LO}")); continue
         if not r['ma5_ok']:
             removed.append((c, nm, f"跌破5日线(收盘在MA5{r.get('ma5')}下方)")); continue
+        if r['mv'] is not None and not (MV_LO <= r['mv'] <= MV_HI):
+            removed.append((c, nm, f"市值不符 {r['mv']}亿(需{MV_LO}-{MV_HI}亿)")); continue
         kept[c] = dict(s, kw=r['kw'], kwp=r['kwp'], wd=r['wd'], wc=r['wc'],
-                       dk=r['dk'], dkp=r['dkp'], dd=r['dd'], dc=r['dc'], pct20=r['pct20'], turn=r['turn'], vr=r['vr'], ma5=r['ma5'])
+                       dk=r['dk'], dkp=r['dkp'], dd=r['dd'], dc=r['dc'], pct20=r['pct20'], turn=r['turn'], vr=r['vr'], ma5=r['ma5'], mv=r['mv'])
     # 收录: 达标新票
     added = []
     for c, r in results.items():
@@ -161,12 +192,12 @@ def main():
         nm = pool.get(c, '')
         if not nm or 'ST' in nm.upper() or '退' in nm: continue
         kept[c] = dict(code=c, name=nm, added=today, kw=r['kw'], kwp=r['kwp'], wd=r['wd'],
-                       wc=r['wc'], dk=r['dk'], dkp=r['dkp'], dd=r['dd'], dc=r['dc'], pct20=r['pct20'], turn=r['turn'], vr=r['vr'], ma5=r['ma5'])
+                       wc=r['wc'], dk=r['dk'], dkp=r['dkp'], dd=r['dd'], dc=r['dc'], pct20=r['pct20'], turn=r['turn'], vr=r['vr'], ma5=r['ma5'], mv=r['mv'])
         added.append((c, nm))
     stocks = sorted(kept.values(), key=lambda s: (-100 if s.get('kw',99) < s.get('kwp',99) else 0, s.get('kw', 99)))
     # 简单按 kw 升序即可（页面上再按30分K排）
     stocks = sorted(kept.values(), key=lambda s: s.get('kw', 99))
-    out = {'ts': now, 'rule': '收录=周K与日K各自满足「最近2根内K上穿D」或「K上行且K≤50」且换手率≥2%且量比≥1且站上或触碰5日线; 移出=周K开始下跌/换手不足2%/量比不足1/跌破5日线/ST; 范围=主板60/00剔ST',
+    out = {'ts': now, 'rule': '收录=周K与日K各自满足「最近2根内K上穿D」或「K上行且K≤50」且换手率≥2%且量比≥1且站上或触碰5日线且总市值50-200亿; 移出=周K开始下跌/换手不足2%/量比不足1/跌破5日线/市值越界/ST; 范围=主板60/00剔ST',
            'count': len(stocks), 'stocks': stocks}
     for p in ('docs/watchlist.json', 'deploy/watchlist.json'):
         json.dump(out, open(os.path.join(BASE, p), 'w'), ensure_ascii=False, indent=1)
