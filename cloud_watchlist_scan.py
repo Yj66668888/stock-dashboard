@@ -121,7 +121,7 @@ def analyze(code):
 def main():
     import datetime as _dt
     _bj = _dt.timezone(_dt.timedelta(hours=8))
-    today = _dt.datetime.now(_bj).strftime('%Y-%m-%d')   # 云端UTC转北京
+    today = None   # ★ 2026-12-08 改为探测到的最新交易日（见下方 probe）
     now = _dt.datetime.now(_bj).strftime('%Y-%m-%d %H:%M:%S')
     global MKT
     mkt = json.load(open(os.path.join(BASE, '.cache_all_market_list.json')))['data']
@@ -140,11 +140,12 @@ def main():
         except Exception: pass
     members = {s['code']: s for s in old.get('stocks', [])}
 
-    # 交易日校验：抽一只成员/候选验证最后日K
+    # 交易日探测：用最后日K日期为本次交易日（★2026-12-08修复凌晨/周末误跳过）
     probe = analyze('sh600000') if 'sh600000' in pool else analyze(list(pool)[0])
-    if not probe or probe.get('last_day') != today:
-        print(f'非交易日或数据未更新（最后日K={probe and probe.get("last_day")}），跳过')
-        return 0
+    if not probe or not probe.get('last_day'):
+        print('行情数据不可用，跳过'); return 0
+    today = probe['last_day']
+    print(f'本次扫描交易日 = {today}（数据最后日K）', flush=True)
 
     todo = [c for c in pool if c not in members]
     print(f'候选 {len(todo)} 只 + 存量 {len(members)} 只，扫描...', flush=True)

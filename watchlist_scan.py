@@ -119,8 +119,8 @@ def analyze(code):
                 ok=bool(ok_d and ok_w and ok_t and ok_v and ma5_ok and ok_mv), last_day=bd[-1][0])
 
 def main():
-    today = time.strftime('%Y-%m-%d')
     now = time.strftime('%Y-%m-%d %H:%M:%S')
+    today = None   # ★ 2026-12-08 改为探测到的最新交易日（见下方 probe），支持凌晨/周末补跑
     global MKT
     mkt = json.load(open(os.path.join(BASE, '.cache_all_market_list.json')))['data']
     MKT = mkt
@@ -138,11 +138,15 @@ def main():
         except Exception: pass
     members = {s['code']: s for s in old.get('stocks', [])}
 
-    # 交易日校验：抽一只成员/候选验证最后日K
+    # 交易日探测：用最后日K日期作为本次扫描的交易日（而非系统日期）
+    # ★ 2026-12-08 修复：原逻辑用系统日期，凌晨/周末补跑会因"今天≠最后日K"永久跳过；
+    #   云端 workflow 在凌晨误触发时也中招 → 池子连续多日不更新
     probe = analyze('sh600000') if 'sh600000' in pool else analyze(list(pool)[0])
-    if not probe or probe.get('last_day') != today:
-        print(f'非交易日或数据未更新（最后日K={probe and probe.get("last_day")}），跳过')
+    if not probe or not probe.get('last_day'):
+        print('行情数据不可用，跳过')
         return 0
+    today = probe['last_day']   # 以最新交易日为准
+    print(f'本次扫描交易日 = {today}（数据最后日K）', flush=True)
 
     todo = [c for c in pool if c not in members]
     print(f'候选 {len(todo)} 只 + 存量 {len(members)} 只，扫描...', flush=True)
