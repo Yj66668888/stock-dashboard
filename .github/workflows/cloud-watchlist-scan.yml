@@ -2,8 +2,11 @@ name: Cloud Watchlist Scan (金叉池)
 
 on:
   schedule:
-    # 北京 16:30 = UTC 8:30，收盘后扫描金叉池（避开 dashboard-update 的 2:07/3:07/5:07/6:07/6:43 UTC）
-    - cron: '30 8 * * 1-5'
+    # ★ 2026-12-08 修复：原单一 cron '30 8 * * 1-5' 连续多日未被调度(GitHub拥塞静默丢弃)
+    #   改为每日3个错峰时点重试(北京时间 16:50/17:50/18:50)；脚本幂等，同日重复跑无副作用
+    - cron: '50 8 * * 1-5'
+    - cron: '50 9 * * 1-5'
+    - cron: '50 10 * * 1-5'
   workflow_dispatch:
 
 permissions:
