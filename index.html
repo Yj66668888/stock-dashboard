@@ -1122,12 +1122,12 @@
 
   <!-- Top Navigation -->
   <nav class="top-nav">
-    <button class="nav-btn active" onclick="switchPage('stocks', event)">📊 选股仪表盘</button>
-    <button class="nav-btn" onclick="switchPage('watchlist', event)">🎯 金叉池</button>
+    <button class="nav-btn active" onclick="switchPage('watchlist', event)">🎯 金叉池</button>
+    <button class="nav-btn" onclick="switchPage('stocks', event)">📊 选股仪表盘</button>
   </nav>
 
   <!-- Page: Stocks -->
-  <div class="page active" id="page-stocks">
+  <div class="page" id="page-stocks">
   <!-- 大盘30K三态指示灯 (2026-09-13 新增：基于40天·320根30分K回测，绿/黄/红三态决定仓位与个股动作) -->
   <div class="index-banner idle" id="indexBanner">
     <span class="ib-dot"></span>
@@ -1189,8 +1189,8 @@
   <!-- 已移除：催化日历 / 消息面 / 主线风口 / 政策驱动 页面 -->
 </div>
 
-  <!-- Page: Watchlist 金叉候选池 (2026-11-19 新增：watchlist_scan.py 每日收盘后全盘扫描收录/移出；30分K到位自动置顶) -->
-  <div class="page" id="page-watchlist">
+  <!-- Page: Watchlist 金叉候选池 (2026-11-19 新增：watchlist_scan.py 每日收盘后全盘扫描收录/移出；30分K到位自动置顶；2026-12-23 设为默认首页) -->
+  <div class="page active" id="page-watchlist">
   <style>
     /* 2026-11-20 样式对齐选股仪表盘：同一套设计令牌与控件外观，内容不变 */
     .wl-banner { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px 16px; margin-bottom: 10px; }
@@ -1215,14 +1215,15 @@
     .wl-btn:hover { border-color: var(--blue); color: var(--text); }
     .wl-meta { font-size: 12px; color: var(--text-muted); font-weight: 400; margin-left: 6px; }
     .wl-hit-mark { color: #e3b341; font-size: 12px; }
-    /* 手机版紧凑表（默认隐藏，<=768px 显示）2026-12-23 */
+    /* 手机版卡片（2026-12-23 按仪表盘 .mobile-card 模式重做，默认隐藏，<=768px 显示） */
     .wl-mobile-wrap { display: none; }
-    #page-watchlist .wl-mobile-tbl { width: 100%; border-collapse: collapse; font-size: 11px; }
-    #page-watchlist .wl-mobile-tbl th, #page-watchlist .wl-mobile-tbl td { padding: 5px 2px; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--border); }
-    #page-watchlist .wl-mobile-tbl th:first-child, #page-watchlist .wl-mobile-tbl td:first-child { text-align: left; padding-left: 4px; }
-    #page-watchlist .wl-mobile-tbl tr.wl-hit td { background: rgba(227,179,65,0.10); }
-    #page-watchlist .wl-mobile-tbl tr.wl-hit60 td { background: rgba(88,166,255,0.10); }
-    #page-watchlist .wl-mobile-tbl small { color: #6e7681; font-size: 9px; margin-left: 1px; }
+    #page-watchlist .wl-mobile-wrap .mobile-card { border-left: 3px solid transparent; }
+    #page-watchlist .wl-mobile-wrap .mobile-card.wl-hit30 { border-left-color: var(--yellow, #d29922); background: rgba(227,179,65,0.07); }
+    #page-watchlist .wl-mobile-wrap .mobile-card.wl-hit60 { border-left-color: var(--blue, #58a6ff); background: rgba(88,166,255,0.07); }
+    #page-watchlist .wl-mobile-wrap .mc-info-val.gold { color: #e3b341; font-weight: 700; }
+    #page-watchlist .wl-mobile-wrap .mc-info-val.blue { color: #58a6ff; font-weight: 700; }
+    #page-watchlist .wl-mobile-wrap .mc-info-val small { color: #6e7681; font-size: 9px; margin-left: 1px; font-weight: 400; }
+    #page-watchlist .wl-mobile-wrap .mc-info-val small.gold { color: #e3b341; font-weight: 600; }
   </style>
   <div class="wl-banner">
     <h2>🎯 金叉候选池 <span class="wl-meta" id="wlMeta">加载中…</span><button class="wl-btn" onclick="wlRefresh(true)">立即刷新</button></h2>
@@ -1237,11 +1238,8 @@
       <tbody id="wlBody"><tr><td colspan="13" style="text-align:center;color:#6e7681">加载中…</td></tr></tbody>
       </table>
     </div>
-    <div class="wl-mobile-wrap">
-      <table class="wl-mobile-tbl">
-      <thead><tr><th>股票</th><th>日K</th><th>60分K</th><th>30分K</th><th>15分K</th><th>5分K</th><th>换手%</th></tr></thead>
-      <tbody id="wlMobileBody"><tr><td colspan="7" style="text-align:center;color:#6e7681">加载中…</td></tr></tbody>
-      </table>
+    <div class="wl-mobile-wrap mobile-card-list" id="wlMobileWrap">
+      <div id="wlMobileBody" style="text-align:center;color:#6e7681;padding:20px">加载中…</div>
     </div>
   </div>
 </div>
@@ -8029,12 +8027,12 @@ function wlRender() {
   var html = rows.map(function(s) { return row(s, WL_STATE.k30[s.code] && WL_STATE.k30[s.code].k < 20, WL_STATE.k60[s.code] && WL_STATE.k60[s.code].k < 20 && !(WL_STATE.k30[s.code] && WL_STATE.k30[s.code].k < 20)); }).join('');
   if (!html) html = '<tr><td colspan="13" style="text-align:center;color:#6e7681">' + (f ? '当前筛选下暂无股票（点「池内」恢复全部）' : '池内暂无股票') + '</td></tr>';
   body.innerHTML = html;
-  // 手机版紧凑表（2026-12-23）：股票 + 日K/60分K/30分K/15分K/5分K/换手率
+  // 手机版卡片（2026-12-23 按仪表盘 .mobile-card 模式）：日K/60分/30分/15分/5分/换手率
   function mCell(k, is60) {
-    if (!k) return '…';
-    var kc = k.k < 20 ? (is60 ? 'wl-hit60-text' : 'wl-gold') : '';
-    var tag = k.cross === '金叉' ? '<small class="wl-gold">叉</small>' : k.cross === '上升' ? '<small>↑</small>' : k.cross === '下降' ? '<small>↓</small>' : '';
-    return '<span class="' + kc + '">' + k.k.toFixed(0) + '</span>' + tag;
+    if (!k) return '<span class="mc-info-val">…</span>';
+    var kc = k.k < 20 ? (is60 ? 'blue' : 'gold') : '';
+    var tag = k.cross === '金叉' ? '<small class="gold">↑金叉</small>' : k.cross === '上升' ? '<small>↑</small>' : k.cross === '下降' ? '<small>↓</small>' : '';
+    return '<span class="mc-info-val ' + kc + '">' + k.k.toFixed(0) + '</span>' + tag;
   }
   var mBody = document.getElementById('wlMobileBody');
   if (mBody) {
@@ -8043,17 +8041,27 @@ function wlRender() {
       var k30 = WL_STATE.k30[st.code], k60 = WL_STATE.k60[st.code], k15 = WL_STATE.k15[st.code], k5 = WL_STATE.k5[st.code];
       var isHit = k30 && k30.k < 20, isHit60 = k60 && k60.k < 20 && !isHit;
       var dup = (st.dup != null) ? st.dup : (st.dkp != null && st.dk != null ? st.dk > st.dkp : false);
-      return '<tr class="' + (isHit ? 'wl-hit' : isHit60 ? 'wl-hit60' : '') + '">' +
-        '<td title="收录 ' + (st.added || '') + '">' + (isHit ? '<span class="wl-hit-mark">★</span>' : isHit60 ? '<span style="color:#58a6ff">★</span>' : '') + '<b>' + st.name + '</b></td>' +
-        '<td>' + (st.dk != null ? st.dk.toFixed(0) + (dup ? '<small>↑</small>' : '<small>↓</small>') : '—') + '</td>' +
-        '<td>' + mCell(k60, true) + '</td>' +
-        '<td>' + mCell(k30) + '</td>' +
-        '<td>' + mCell(k15) + '</td>' +
-        '<td>' + mCell(k5) + '</td>' +
-        '<td>' + (q && q.turn != null ? q.turn.toFixed(1) : '—') + '</td>' +
-        '</tr>';
+      var chg = q ? q.chg : null;
+      var chgCls = chg == null ? 'flat' : chg > 0 ? 'up' : chg < 0 ? 'down' : 'flat';
+      var chgStr = chg == null ? '--' : (chg > 0 ? '+' : '') + chg.toFixed(2) + '%';
+      return '<div class="mobile-card ' + (isHit ? 'wl-hit30' : isHit60 ? 'wl-hit60' : '') + '">' +
+        '<div class="mc-top">' +
+          (isHit ? '<span class="wl-hit-mark">★</span>' : isHit60 ? '<span style="color:#58a6ff;font-size:12px">★</span>' : '') +
+          '<span class="mc-name">' + st.name + '</span>' +
+          '<span class="mc-code">' + st.code.slice(2) + '</span>' +
+          '<span class="mc-chg ' + chgCls + '">' + chgStr + '</span>' +
+        '</div>' +
+        '<div class="mc-info">' +
+          '<span class="mc-info-item"><span class="mc-info-label">日K</span><span class="mc-info-val">' + (st.dk != null ? st.dk.toFixed(0) + (dup ? '<small>↑</small>' : '<small>↓</small>') : '—') + '</span></span>' +
+          '<span class="mc-info-item"><span class="mc-info-label">60分</span>' + mCell(k60, true) + '</span>' +
+          '<span class="mc-info-item"><span class="mc-info-label">30分</span>' + mCell(k30) + '</span>' +
+          '<span class="mc-info-item"><span class="mc-info-label">15分</span>' + mCell(k15) + '</span>' +
+          '<span class="mc-info-item"><span class="mc-info-label">5分</span>' + mCell(k5) + '</span>' +
+          '<span class="mc-info-item"><span class="mc-info-label">换手</span><span class="mc-info-val">' + (q && q.turn != null ? q.turn.toFixed(2) + '%' : '—') + '</span></span>' +
+        '</div>' +
+      '</div>';
     }).join('');
-    if (!mhtml) mhtml = '<tr><td colspan="7" style="text-align:center;color:#6e7681">' + (f ? '当前筛选下暂无股票' : '池内暂无股票') + '</td></tr>';
+    if (!mhtml) mhtml = '<div style="text-align:center;padding:40px;color:var(--text-dim,#8b929a)">' + (f ? '当前筛选下暂无股票' : '池内暂无股票') + '</div>';
     mBody.innerHTML = mhtml;
   }
 }
