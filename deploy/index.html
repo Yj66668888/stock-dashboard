@@ -911,9 +911,9 @@
     /* 手机版：仪表盘隐藏表格显示卡片（卡片列表只在仪表盘页存在）；
        金叉池页无卡片兜底，必须保留表格并允许横向滑动，否则手机上整页空白 */
     #page-stocks .table-scroll { display: none !important; }
-    #page-watchlist .table-scroll { display: block !important; }
-    #page-watchlist .wl-tbl { min-width: 1100px; font-size: 11px; }
-    #page-watchlist .wl-tbl th, #page-watchlist .wl-tbl td { padding: 4px 6px; white-space: nowrap; }
+    /* 金叉池手机版(2026-12-23)：桌面宽表隐藏，改用7列紧凑表 */
+    #page-watchlist .table-scroll { display: none !important; }
+    #page-watchlist .wl-mobile-wrap { display: block !important; }
     .mobile-card-list { display: block !important; }
   }
 
@@ -1215,18 +1215,32 @@
     .wl-btn:hover { border-color: var(--blue); color: var(--text); }
     .wl-meta { font-size: 12px; color: var(--text-muted); font-weight: 400; margin-left: 6px; }
     .wl-hit-mark { color: #e3b341; font-size: 12px; }
+    /* 手机版紧凑表（默认隐藏，<=768px 显示）2026-12-23 */
+    .wl-mobile-wrap { display: none; }
+    #page-watchlist .wl-mobile-tbl { width: 100%; border-collapse: collapse; font-size: 11px; }
+    #page-watchlist .wl-mobile-tbl th, #page-watchlist .wl-mobile-tbl td { padding: 5px 2px; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--border); }
+    #page-watchlist .wl-mobile-tbl th:first-child, #page-watchlist .wl-mobile-tbl td:first-child { text-align: left; padding-left: 4px; }
+    #page-watchlist .wl-mobile-tbl tr.wl-hit td { background: rgba(227,179,65,0.10); }
+    #page-watchlist .wl-mobile-tbl tr.wl-hit60 td { background: rgba(88,166,255,0.10); }
+    #page-watchlist .wl-mobile-tbl small { color: #6e7681; font-size: 9px; margin-left: 1px; }
   </style>
   <div class="wl-banner">
     <h2>🎯 金叉候选池 <span class="wl-meta" id="wlMeta">加载中…</span><button class="wl-btn" onclick="wlRefresh(true)">立即刷新</button></h2>
-    <div class="wl-sub">收录规则：周K与日K各自满足「刚金叉（最近2根内K上穿D）」或「K上行且K≤50」+换手率≥2%+量比≥1+站上或触碰5日线+总市值50-200亿｜移出：周K下跌/换手不足/量比不足/跌破5日线/市值越界/ST｜主板60/00剔ST｜每日收盘后全盘扫描</div>
-    <div class="wl-sub"><span class="wl-gold">★ 30分K&lt;20 到位置顶金色</span> + <span style="color:#58a6ff;font-weight:600">60分K&lt;20 到位蓝色标记</span>｜本页每分钟自动刷新（30分K线+实时行情）｜<span class="wl-gold">手机上看不到全部列时，表格可左右滑动</span>｜买不买自己定</div>
+    <div class="wl-sub">收录规则：周K与日K<strong>同时</strong>满足「刚金叉（最近2根内K上穿D）」或「K上行且K≤50」+换手率≥2%+量比≥1+站上或触碰5日线+总市值50-200亿｜移出：周K下跌/日K下跌/换手不足/量比不足/跌破5日线/市值越界/ST｜主板60/00剔ST｜每日收盘后全盘扫描</div>
+    <div class="wl-sub"><span class="wl-gold">★ 30分K&lt;20 到位置顶金色</span> + <span style="color:#58a6ff;font-weight:600">60分K&lt;20 到位蓝色标记</span>｜本页每分钟自动刷新（5/15/30/60分K+实时行情）｜<span class="wl-gold">手机端自动切换精简视图（日K/60分/30分/15分/5分/换手率）</span>｜买不买自己定</div>
   </div>
   <div class="wl-sum" id="wlSum"></div>
   <div class="table-container">
     <div class="table-scroll">
       <table class="wl-tbl stock-table">
-      <thead><tr><th>股票</th><th>周K</th><th>日K</th><th>60分K</th><th>30分K</th><th>5分K</th><th>共振</th><th>换手%</th><th>量价</th><th>主力净流入</th><th>资金状态</th><th>今日%</th><th>20日%</th><th title="昨日最低价（日线）">昨低</th><th title="今日盘中最低价（实时）；跌破昨低标红=破低，低点线止损参考">今低</th></tr></thead>
-      <tbody id="wlBody"><tr><td colspan="15" style="text-align:center;color:#6e7681">加载中…</td></tr></tbody>
+      <thead><tr><th>股票</th><th>周K</th><th>日K</th><th>60分K</th><th>30分K</th><th>15分K</th><th>5分K</th><th>换手%</th><th>量价</th><th>今日%</th><th>20日%</th><th title="昨日最低价（日线）">昨低</th><th title="今日盘中最低价（实时）；跌破昨低标红=破低，低点线止损参考">今低</th></tr></thead>
+      <tbody id="wlBody"><tr><td colspan="13" style="text-align:center;color:#6e7681">加载中…</td></tr></tbody>
+      </table>
+    </div>
+    <div class="wl-mobile-wrap">
+      <table class="wl-mobile-tbl">
+      <thead><tr><th>股票</th><th>日K</th><th>60分K</th><th>30分K</th><th>15分K</th><th>5分K</th><th>换手%</th></tr></thead>
+      <tbody id="wlMobileBody"><tr><td colspan="7" style="text-align:center;color:#6e7681">加载中…</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -5397,7 +5411,7 @@ function renderDataVersion() {
 // 30分K/60分K: fetchKline(klt=30/60) 腾讯实时 → calcKDJ；K<20 到位(30分金顶/60分蓝标)
 // 行情: qt.gtimg.cn JSONP 批量（60只/批）
 // ============================================
-var WL_STATE = { data: null, k5: {}, k30: {}, k60: {}, dl: {}, q: {}, flow: {}, filter: '', busy: false, timer: null, kLimit: 120, kLoaded: 0, quoteTs: null, flowTs: null }; // kLimit=首批拉K只数(池子破千防卡顿), quoteTs/flowTs=数据时间戳(2026-12)
+var WL_STATE = { data: null, k5: {}, k15: {}, k30: {}, k60: {}, dl: {}, q: {}, flow: {}, filter: '', busy: false, timer: null, kLimit: 120, kLoaded: 0, quoteTs: null, flowTs: null }; // kLimit=首批拉K只数(池子破千防卡顿), quoteTs/flowTs=数据时间戳(2026-12)
 
 function wlSecid(code) { return (code.indexOf('sh') === 0 ? '1.' : '0.') + code.slice(2); }
 
@@ -5421,21 +5435,21 @@ function wlLoadData() {
 // ★ 2026-11-20 修复：fetchKline 返回 {data:{klines}}（腾讯主源）或 {klines}（东财降级），
 //   原来只判 d.klines 导致 30分K 全空
 function wlFetchK(stocks, onDone, onlyNew) {
-  var r5 = {}, r30 = {}, r60 = {};
+  var r5 = {}, r15 = {}, r30 = {}, r60 = {};
   // ★ 2026-12-01 限量拉K：池子破千后全量拉要51s卡死。按周K升序(最超卖优先)分批拉
   var sorted = stocks.slice().sort(function(a,b){ return (a.kw!=null?a.kw:99)-(b.kw!=null?b.kw:99); });
   var start = onlyNew ? WL_STATE.kLoaded : 0;
   var todo = sorted.slice(start, WL_STATE.kLimit);
   var idx = 0, fin = 0, total = todo.length;
-  if (!total) { onDone(r5, r30, r60); return; }
+  if (!total) { onDone(r5, r15, r30, r60); return; }
   function worker() {
     if (idx >= total) return;
     var st = todo[idx++];
     var secid = wlSecid(st.code);
     var settled = false;
     var guard = setTimeout(function(){ if(!settled){ settled=true; fin++; if(fin===total) finish(); else worker(); } }, 8000);
-    function finish(){ clearTimeout(guard); WL_STATE.kLoaded = onlyNew ? (start+total) : WL_STATE.kLimit; onDone(r5, r30, r60); }
-    Promise.all([5, 30, 60, 101].map(function(klt) {
+    function finish(){ clearTimeout(guard); WL_STATE.kLoaded = onlyNew ? (start+total) : WL_STATE.kLimit; onDone(r5, r15, r30, r60); }
+    Promise.all([5, 15, 30, 60, 101].map(function(klt) {
       return fetchKline(secid, klt, klt === 101 ? 2 : 120).then(function(d) {
         var kl = d ? ((d.data && d.data.klines) || d.klines || null) : null;
         if (klt === 101) return kl;   // 日线只拉2根：直接回传K线串（昨低/今低用，2026-11-22）
@@ -5443,13 +5457,14 @@ function wlFetchK(stocks, onDone, onlyNew) {
       }).catch(function() { return null; });
     })).then(function(r) {
       if (r[0]) r5[st.code] = { k: r[0].k, d: r[0].d, cross: r[0].cross };
-      if (r[1]) r30[st.code] = { k: r[1].k, d: r[1].d, cross: r[1].cross };
-      if (r[2]) r60[st.code] = { k: r[2].k, d: r[2].d, cross: r[2].cross };
-      if (r[3] && r[3].length >= 2) {
+      if (r[1]) r15[st.code] = { k: r[1].k, d: r[1].d, cross: r[1].cross };
+      if (r[2]) r30[st.code] = { k: r[2].k, d: r[2].d, cross: r[2].cross };
+      if (r[3]) r60[st.code] = { k: r[3].k, d: r[3].d, cross: r[3].cross };
+      if (r[4] && r[4].length >= 2) {
         try {
           WL_STATE.dl[st.code] = {
-            prevLow: parseFloat(r[3][r[3].length - 2].split(',')[4]),
-            lastLow: parseFloat(r[3][r[3].length - 1].split(',')[4])
+            prevLow: parseFloat(r[4][r[4].length - 2].split(',')[4]),
+            lastLow: parseFloat(r[4][r[4].length - 1].split(',')[4])
           };
         } catch (e) {}
       }
@@ -5582,8 +5597,9 @@ function wlLoadMore() {
   if (WL_STATE.kLoaded >= total) return;
   WL_STATE.kLimit = Math.min(total, WL_STATE.kLimit + 120);
   WL_STATE.busy = true;
-  wlFetchK(WL_STATE.data.stocks, function(r5, r30, r60) {
+  wlFetchK(WL_STATE.data.stocks, function(r5, r15, r30, r60) {
     Object.keys(r5).forEach(function(c){ WL_STATE.k5[c] = r5[c]; });
+    Object.keys(r15).forEach(function(c){ WL_STATE.k15[c] = r15[c]; });
     Object.keys(r30).forEach(function(c){ WL_STATE.k30[c] = r30[c]; });
     Object.keys(r60).forEach(function(c){ WL_STATE.k60[c] = r60[c]; });
     WL_STATE.busy = false;
@@ -5614,7 +5630,7 @@ function wlKCell(k, is60) {
 function wlRender() {
   var d = WL_STATE.data;
   var body = document.getElementById('wlBody');
-  if (!d) { body.innerHTML = '<tr><td colspan="15" style="text-align:center;color:#f85149">watchlist.json 加载失败</td></tr>'; return; }
+  if (!d) { body.innerHTML = '<tr><td colspan="13" style="text-align:center;color:#f85149">watchlist.json 加载失败</td></tr>'; return; }
   var stocks = d.stocks || [];
   // ★ 两级到位: 30分K<20(金顶,最高优先) / 60分K<20(蓝标,次优先) / 其余
   var hit = [], hit60 = [], rest = [];
@@ -5642,9 +5658,8 @@ function wlRender() {
     '<div class="wl-chip' + (f === 'cross' ? ' on' : '') + '" onclick="wlSetFilter(\'cross\')" title="点击只看30分K刚金叉的票">30分K金叉 <b>' + ncross + '</b> 只</div>' +
     '<div class="wl-chip" onclick="wlLoadMore()" title="池子大时分批拉K线，点此加载下一批">' +
       'K线已载 <b>' + WL_STATE.kLoaded + '/' + stocks.length + '</b> 只 · 点此+' + WL_STATE.kLimit + '</div>' +
-    '<div class="wl-chip" style="cursor:default" title="行情/资金为页面每60秒实时拉取；接口抖动时保留上次值">' +
-      '行情 ' + (WL_STATE.quoteTs ? new Date(WL_STATE.quoteTs).toTimeString().slice(0,8) : '--:--:--') +
-      ' / 资金 ' + (WL_STATE.flowTs ? new Date(WL_STATE.flowTs).toTimeString().slice(0,8) : '--:--:--') + '</div>';
+    '<div class="wl-chip" style="cursor:default" title="行情/5-15-30-60分K为页面每60秒实时拉取；接口抖动时保留上次值">' +
+      '行情/K线 ' + (WL_STATE.quoteTs ? new Date(WL_STATE.quoteTs).toTimeString().slice(0,8) : '--:--:--') + '</div>';
   function row(st, isHit, isHit60) {
     var k30 = WL_STATE.k30[st.code];
     var q = WL_STATE.q[st.code];
@@ -5655,26 +5670,11 @@ function wlRender() {
       : k30.cross === '死叉' ? ' <span class="wl-dnc">↓死叉</span>'
       : k30.cross === '下降' ? ' <span class="wl-dnc">↓</span>' : '') : '';
     var dup = (st.dup != null) ? st.dup : (st.dkp != null && st.dk != null ? st.dk > st.dkp : false);
-    // 共振（板块共振，与选股仪表盘同款）
-    var rs = wlResonance(st);
-    var rsHtml = '--';
-    if (rs) {
-      var cls = rs.resonance.indexOf('板块启动') >= 0 ? 'wl-gold' : 'wl-upc';
-      rsHtml = '<span class="' + cls + '" title="' + (rs.detail || '') + '">' + rs.resonance + '</span>';
-    }
     // 量价：量比 + 放/缩量标记
     var vqHtml = '—';
     if (q && q.vr != null) {
       var tag = q.vr >= 1.5 ? ' <span class="wl-upc">放量</span>' : (q.vr <= 0.7 && q.vr > 0 ? ' <span class="wl-dnc">缩量</span>' : '');
       vqHtml = q.vr.toFixed(2) + tag;
-    }
-    // 主力净流入（亿）
-    var fl = WL_STATE.flow[st.code];
-    var flHtml = '—';
-    if (fl && fl.net != null) {
-      var yi = fl.net / 1e8;
-      flHtml = '<span class="' + (yi >= 0 ? 'wl-upc' : 'wl-dnc') + '">' + (yi >= 0 ? '+' : '') + yi.toFixed(2) + '亿</span>' +
-        (fl.pct != null ? ' <span style="color:#6e7681;font-size:11px">' + (fl.pct >= 0 ? '+' : '') + fl.pct.toFixed(1) + '%</span>' : '');
     }
     // 昨低/今低（2026-11-22：今低=qt实时p[34]→日线末根low兜底；今低<昨低=破低标红）
     var dl = WL_STATE.dl[st.code];
@@ -5690,20 +5690,45 @@ function wlRender() {
       '<td>' + (st.dk != null ? st.dk.toFixed(1) : '—') + ' ' + wlStTag(st.dc, dup) + '</td>' +
       '<td class="' + (WL_STATE.k60[st.code] && WL_STATE.k60[st.code].k < 20 ? 'wl-k30 ' : '') + '">' + wlKCell(WL_STATE.k60[st.code], true) + '</td>' +
       '<td class="wl-k30 ' + kc + '">' + (k30 ? k30.k.toFixed(1) + crossTxt : wlKCell(null)) + '</td>' +
+      '<td>' + wlKCell(WL_STATE.k15[st.code]) + '</td>' +
       '<td>' + wlKCell(WL_STATE.k5[st.code]) + '</td>' +
-      '<td>' + rsHtml + '</td>' +
       '<td>' + (q && q.turn != null ? q.turn.toFixed(2) : '—') + '</td>' +
       '<td>' + vqHtml + '</td>' +
-      '<td>' + flHtml + '</td>' +
-      '<td>' + wlFlowState(fl) + '</td>' +
       '<td class="' + (chg == null ? '' : chg > 0 ? 'wl-upc' : chg < 0 ? 'wl-dnc' : '') + '">' + (chg == null ? '—' : (chg > 0 ? '+' : '') + chg.toFixed(2)) + '</td>' +
       '<td class="' + (st.pct20 > 0 ? 'wl-upc' : st.pct20 < 0 ? 'wl-dnc' : '') + '">' + (st.pct20 == null ? '—' : (st.pct20 > 0 ? '+' : '') + st.pct20.toFixed(1)) + '</td>' +
       lowCells +
       '</tr>';
   }
   var html = rows.map(function(s) { return row(s, WL_STATE.k30[s.code] && WL_STATE.k30[s.code].k < 20, WL_STATE.k60[s.code] && WL_STATE.k60[s.code].k < 20 && !(WL_STATE.k30[s.code] && WL_STATE.k30[s.code].k < 20)); }).join('');
-  if (!html) html = '<tr><td colspan="15" style="text-align:center;color:#6e7681">' + (f ? '当前筛选下暂无股票（点「池内」恢复全部）' : '池内暂无股票') + '</td></tr>';
+  if (!html) html = '<tr><td colspan="13" style="text-align:center;color:#6e7681">' + (f ? '当前筛选下暂无股票（点「池内」恢复全部）' : '池内暂无股票') + '</td></tr>';
   body.innerHTML = html;
+  // 手机版紧凑表（2026-12-23）：股票 + 日K/60分K/30分K/15分K/5分K/换手率
+  function mCell(k, is60) {
+    if (!k) return '…';
+    var kc = k.k < 20 ? (is60 ? 'wl-hit60-text' : 'wl-gold') : '';
+    var tag = k.cross === '金叉' ? '<small class="wl-gold">叉</small>' : k.cross === '上升' ? '<small>↑</small>' : k.cross === '下降' ? '<small>↓</small>' : '';
+    return '<span class="' + kc + '">' + k.k.toFixed(0) + '</span>' + tag;
+  }
+  var mBody = document.getElementById('wlMobileBody');
+  if (mBody) {
+    var mhtml = rows.map(function(st) {
+      var q = WL_STATE.q[st.code];
+      var k30 = WL_STATE.k30[st.code], k60 = WL_STATE.k60[st.code], k15 = WL_STATE.k15[st.code], k5 = WL_STATE.k5[st.code];
+      var isHit = k30 && k30.k < 20, isHit60 = k60 && k60.k < 20 && !isHit;
+      var dup = (st.dup != null) ? st.dup : (st.dkp != null && st.dk != null ? st.dk > st.dkp : false);
+      return '<tr class="' + (isHit ? 'wl-hit' : isHit60 ? 'wl-hit60' : '') + '">' +
+        '<td title="收录 ' + (st.added || '') + '">' + (isHit ? '<span class="wl-hit-mark">★</span>' : isHit60 ? '<span style="color:#58a6ff">★</span>' : '') + '<b>' + st.name + '</b></td>' +
+        '<td>' + (st.dk != null ? st.dk.toFixed(0) + (dup ? '<small>↑</small>' : '<small>↓</small>') : '—') + '</td>' +
+        '<td>' + mCell(k60, true) + '</td>' +
+        '<td>' + mCell(k30) + '</td>' +
+        '<td>' + mCell(k15) + '</td>' +
+        '<td>' + mCell(k5) + '</td>' +
+        '<td>' + (q && q.turn != null ? q.turn.toFixed(1) : '—') + '</td>' +
+        '</tr>';
+    }).join('');
+    if (!mhtml) mhtml = '<tr><td colspan="7" style="text-align:center;color:#6e7681">' + (f ? '当前筛选下暂无股票' : '池内暂无股票') + '</td></tr>';
+    mBody.innerHTML = mhtml;
+  }
 }
 
 function wlRefresh(force) {
@@ -5720,17 +5745,13 @@ function wlRefresh(force) {
       Object.keys(fresh).forEach(function(c){ WL_STATE.q[c] = fresh[c]; });
       if (got) WL_STATE.quoteTs = Date.now();
       wlRender();
-      // 主力净流入异步并行（不阻塞30分K），回来即重渲染
-      wlFetchFlow(d.stocks, function() { wlRender(); });
-      // 板块行情（板块共振用，与仪表盘共用 liveHotSectors）：没有就拉一次，回来重渲染
-      if (typeof fetchHotSectors === 'function' && (!liveHotSectors || !liveHotSectors.length)) {
-        Promise.resolve(fetchHotSectors()).then(function() { wlRender(); }).catch(function() {});
-      }
-      // 5/30/60分K只在页面活跃/强制/首次时拉（分钟级粒度省请求）
+      // ★ 2026-12-23：金叉池不再显示共振/主力净流入/资金状态，停掉资金流拉取
+      // 5/15/30/60分K只在页面活跃/强制/首次时拉（分钟级粒度省请求）
       var needK = force || active || !Object.keys(WL_STATE.k30).length;
       if (!needK) { WL_STATE.busy = false; wlRender(); return; }
-      wlFetchK(d.stocks, function(r5, r30, r60) {
+      wlFetchK(d.stocks, function(r5, r15, r30, r60) {
         Object.keys(r5).forEach(function(c){ WL_STATE.k5[c] = r5[c]; });
+        Object.keys(r15).forEach(function(c){ WL_STATE.k15[c] = r15[c]; });
         Object.keys(r30).forEach(function(c){ WL_STATE.k30[c] = r30[c]; });
         Object.keys(r60).forEach(function(c){ WL_STATE.k60[c] = r60[c]; });
         WL_STATE.busy = false;
