@@ -202,11 +202,15 @@ _PM_PUSH_TO = 14 * 60 + 45       # 14:45 止
 
 # ---- 大盘通道共享额度（2026-10-20 建，2026-10-28 放宽到 4）----
 # 原设计：Server酱 5 条/日 = 2 条个股换票 + 3 条大盘。
-# 2026-10-28 用户拍板「以后只给大盘推送」→ 个股那 2 条不再占用，
-# 额度全给大盘。两条大盘通道各有自己的当日上限（KDJ 2 次 + 资金回流 2 次），
-# 故共享预算取 4：既能跑满两条通道，也不会越过 Server酱 的 5 条物理上限。
+# 2026-11-20 用户拍板：资金回流确认经常迟到（大盘回升时资金未回补→漏推），
+# 大盘通道改为「涨幅回升≥0.30%」直推（index_rise_watch.py，index_fundflow 停用）。
+# 三通道各自当日上限（KDJ 2 + 资金回流2(停用) + 涨幅回升 2），共享预算仍 4。
 MKT_PUSH_BUDGET = 4
-_MKT_PUSH_TYPES = ('index_rebound_v2', 'index_rebound', 'index_fundflow')
+_MKT_PUSH_TYPES = ('index_rebound_v2', 'index_rebound', 'index_fundflow', 'index_rise')
+# ---- 2026-12-23 用户拍板：新增「金叉池多周期到位/金叉」微信提醒 ----
+# 独立通道，不占大盘4条预算；全局5条硬顶仍生效（大盘三通道先跑、本提醒最后跑，
+# 大盘用满则本提醒仅剩额度可用，不挤占大盘）。每日条数/内容去重由脚本自身控制。
+_WL_MULTIKD_TYPE = 'wl_multikd'
 
 # ---- 2026-10-28 用户拍板：以后的微信推送「只给大盘」----
 # 背景：用户明确要求不再收个股候选播报（digest 两档 / 换票播报），
@@ -226,8 +230,10 @@ def _mkt_only_gate(push_type):
         return True, '已放开非大盘推送(%s=1)' % _PUSH_NON_MKT_ENV
     if push_type in _MKT_PUSH_TYPES:
         return True, '大盘通道'
+    if push_type == _WL_MULTIKD_TYPE:
+        return True, '金叉池多周期到位提醒(2026-12-23用户拍板)'
     return False, (f'已按用户要求关闭非大盘推送（push_type={push_type}）；'
-                   f'仅放行 {" / ".join(_MKT_PUSH_TYPES)}；'
+                   f'仅放行 {" / ".join(_MKT_PUSH_TYPES)} / {_WL_MULTIKD_TYPE}；'
                    f'临时放开请设 {_PUSH_NON_MKT_ENV}=1')
 
 _PUSH_WINDOW_BEFORE = 3   # 提前3分钟开窗
@@ -322,6 +328,12 @@ def push_gate(push_type):
         if used >= MKT_PUSH_BUDGET:
             return False, f"大盘通道今日已达共享额度上限({MKT_PUSH_BUDGET}条/日)", None
         return True, 'mkt', f'{push_type}:{today}'
+
+    # ---- 金叉池多周期到位提醒（2026-12-23）----
+    # 不受10:40固定窗限制、不占大盘4条预算；仅受全局5条硬顶 + push_ledger内容指纹去重，
+    # 每日推送条数由脚本自身控制（命中才推、每票当日去重）。
+    if push_type == _WL_MULTIKD_TYPE:
+        return True, 'wl_multikd', None
 
     # ---- 下午收尾档：13:45-14:45 之间起跑都算，每日 1 次 ----
     if push_type == _PM_PUSH_TYPE:
