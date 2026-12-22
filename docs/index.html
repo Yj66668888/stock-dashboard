@@ -8053,11 +8053,12 @@ function wlRender() {
       if (isHit) phaseHtml = '<span class="mc-phase phase-hit30">★30分到位</span>';
       else if (isHit60) phaseHtml = '<span class="mc-phase phase-hit60">60分到位</span>';
       else if ((k30 && k30.cross === '金叉') || (k15 && k15.cross === '金叉')) phaseHtml = '<span class="mc-phase phase-cross">↑金叉</span>';
-      // 主力资金（万元/亿自适应，净流入红/净流出绿）
+      // 主力资金（万元/亿自适应，净流入红/净流出绿）：实时WL_STATE.flow优先，回退服务端注入st.mainNet(万元)
       var fl = WL_STATE.flow[st.code];
+      var wan = (fl && fl.net != null) ? (fl.net / 1e4)
+        : (st.mainNet != null ? st.mainNet : null);
       var flStr = '—', flCls = '';
-      if (fl && fl.net != null) {
-        var wan = fl.net / 1e4;
+      if (wan != null) {
         flStr = (wan >= 0 ? '+' : '') + (Math.abs(wan) >= 10000 ? (wan / 1e4).toFixed(2) + '亿' : Math.round(wan) + '万');
         flCls = wan >= 0 ? 'up' : 'down';
       }

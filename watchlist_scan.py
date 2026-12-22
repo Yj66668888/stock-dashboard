@@ -120,6 +120,26 @@ def analyze(code):
                 mv=round(mv,1) if mv is not None else None,
                 ok=bool(ok_d and ok_w and ok_t and ok_v and ma5_ok and ok_mv), last_day=bd[-1][0])
 
+
+def inject_main_net(stocks):
+    """★ 2026-12-23：给金叉池每只票注入当日主力净流入(万元, 新浪 MoneyFlow)。
+    浏览器端东财被屏蔽/新浪无CORS，故由服务端预计算写进 watchlist.json，
+    与仪表盘 CAPITAL_FLOW_CACHE 同思路；页面手机卡片读 st.mainNet 兜底。"""
+    import urllib.request
+    op = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    def one(st):
+        c = st['code']
+        url = 'https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/MoneyFlow.ssi_ssfx_flzjtj?daima=' + c
+        try:
+            raw = op.open(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=8).read().decode('gbk', 'ignore')
+            d = json.loads(raw)
+            st['mainNet'] = round(float(d['netamount']) / 1e4, 1)   # 元 -> 万元
+        except Exception:
+            pass
+    with ThreadPoolExecutor(10) as ex:
+        list(ex.map(one, stocks))
+    return sum(1 for s in stocks if s.get('mainNet') is not None)
+
 def main():
     now = time.strftime('%Y-%m-%d %H:%M:%S')
     today = None   # ★ 2026-12-08 改为探测到的最新交易日（见下方 probe），支持凌晨/周末补跑
@@ -203,6 +223,8 @@ def main():
     stocks = sorted(kept.values(), key=lambda s: (-100 if s.get('kw',99) < s.get('kwp',99) else 0, s.get('kw', 99)))
     # 简单按 kw 升序即可（页面上再按30分K排）
     stocks = sorted(kept.values(), key=lambda s: s.get('kw', 99))
+    got = inject_main_net(stocks)   # ★ 注入当日主力净流入(万元)
+    print(f'主力净流入注入 {got}/{len(stocks)} 只', flush=True)
     out = {'ts': now, 'rule': '收录=周K与日K同时满足「最近2根内K上穿D」或「K上行且K≤50」(两周期同向上行,禁周K上/日K跌)且换手率≥2%且量比≥1且站上或触碰5日线且总市值50-200亿; 移出=周K下跌/日K下跌/换手不足2%/量比不足1/跌破5日线/市值越界/ST; 范围=主板60/00剔ST',
            'count': len(stocks), 'stocks': stocks}
     for p in ('docs/watchlist.json', 'deploy/watchlist.json'):
