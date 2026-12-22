@@ -1224,6 +1224,10 @@
     #page-watchlist .wl-mobile-wrap .mc-info-val.blue { color: #58a6ff; font-weight: 700; }
     #page-watchlist .wl-mobile-wrap .mc-info-val small { color: #6e7681; font-size: 9px; margin-left: 1px; font-weight: 400; }
     #page-watchlist .wl-mobile-wrap .mc-info-val small.gold { color: #e3b341; font-weight: 600; }
+    #page-watchlist .wl-mobile-wrap .mc-top { flex-wrap: wrap; row-gap: 4px; }
+    #page-watchlist .wl-mobile-wrap .mc-phase.phase-hit30 { background: rgba(227,179,65,0.18); color: #e3b341; }
+    #page-watchlist .wl-mobile-wrap .mc-phase.phase-hit60 { background: rgba(88,166,255,0.15); color: #58a6ff; }
+    #page-watchlist .wl-mobile-wrap .mc-phase.phase-cross { background: rgba(248,81,73,0.18); color: #f85149; }
   </style>
   <div class="wl-banner">
     <h2>🎯 金叉候选池 <span class="wl-meta" id="wlMeta">加载中…</span><button class="wl-btn" onclick="wlRefresh(true)">立即刷新</button></h2>
@@ -8044,11 +8048,30 @@ function wlRender() {
       var chg = q ? q.chg : null;
       var chgCls = chg == null ? 'flat' : chg > 0 ? 'up' : chg < 0 ? 'down' : 'flat';
       var chgStr = chg == null ? '--' : (chg > 0 ? '+' : '') + chg.toFixed(2) + '%';
+      // 状态徽章（对齐仪表盘 mc-phase 多标签风格）
+      var phaseHtml = '';
+      if (isHit) phaseHtml = '<span class="mc-phase phase-hit30">★30分到位</span>';
+      else if (isHit60) phaseHtml = '<span class="mc-phase phase-hit60">60分到位</span>';
+      else if ((k30 && k30.cross === '金叉') || (k15 && k15.cross === '金叉')) phaseHtml = '<span class="mc-phase phase-cross">↑金叉</span>';
+      // 主力资金（万元/亿自适应，净流入红/净流出绿）
+      var fl = WL_STATE.flow[st.code];
+      var flStr = '—', flCls = '';
+      if (fl && fl.net != null) {
+        var wan = fl.net / 1e4;
+        flStr = (wan >= 0 ? '+' : '') + (Math.abs(wan) >= 10000 ? (wan / 1e4).toFixed(2) + '亿' : Math.round(wan) + '万');
+        flCls = wan >= 0 ? 'up' : 'down';
+      }
+      // 量比（带放/缩量标记）
+      var vrStr = '—';
+      if (q && q.vr != null) {
+        vrStr = q.vr.toFixed(2) + (q.vr >= 1.5 ? '<small class="gold">放量</small>' : (q.vr <= 0.7 ? '<small>缩量</small>' : ''));
+      }
       return '<div class="mobile-card ' + (isHit ? 'wl-hit30' : isHit60 ? 'wl-hit60' : '') + '">' +
         '<div class="mc-top">' +
           (isHit ? '<span class="wl-hit-mark">★</span>' : isHit60 ? '<span style="color:#58a6ff;font-size:12px">★</span>' : '') +
           '<span class="mc-name">' + st.name + '</span>' +
           '<span class="mc-code">' + st.code.slice(2) + '</span>' +
+          phaseHtml +
           '<span class="mc-chg ' + chgCls + '">' + chgStr + '</span>' +
         '</div>' +
         '<div class="mc-info">' +
@@ -8058,6 +8081,9 @@ function wlRender() {
           '<span class="mc-info-item"><span class="mc-info-label">15分</span>' + mCell(k15) + '</span>' +
           '<span class="mc-info-item"><span class="mc-info-label">5分</span>' + mCell(k5) + '</span>' +
           '<span class="mc-info-item"><span class="mc-info-label">换手</span><span class="mc-info-val">' + (q && q.turn != null ? q.turn.toFixed(2) + '%' : '—') + '</span></span>' +
+          '<span class="mc-info-item"><span class="mc-info-label">量比</span><span class="mc-info-val">' + vrStr + '</span></span>' +
+          '<span class="mc-info-item"><span class="mc-info-label">主力</span><span class="mc-info-val ' + flCls + '">' + flStr + '</span></span>' +
+          '<span class="mc-info-item"><span class="mc-info-label">涨幅</span><span class="mc-info-val ' + chgCls + '">' + chgStr + '</span></span>' +
         '</div>' +
       '</div>';
     }).join('');
@@ -8080,7 +8106,8 @@ function wlRefresh(force) {
       Object.keys(fresh).forEach(function(c){ WL_STATE.q[c] = fresh[c]; });
       if (got) WL_STATE.quoteTs = Date.now();
       wlRender();
-      // ★ 2026-12-23：金叉池不再显示共振/主力净流入/资金状态，停掉资金流拉取
+      // ★ 2026-12-23：手机版卡片显示「主力资金」，恢复资金流异步拉取（桌面仍不显示该列）
+      wlFetchFlow(d.stocks, function() { wlRender(); });
       // 5/15/30/60分K只在页面活跃/强制/首次时拉（分钟级粒度省请求）
       var needK = force || active || !Object.keys(WL_STATE.k30).length;
       if (!needK) { WL_STATE.busy = false; wlRender(); return; }
