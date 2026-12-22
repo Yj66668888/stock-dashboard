@@ -1,10 +1,10 @@
 {
-  "scan_date": "2026-12-21 06:29:45",
+  "scan_date": "2026-12-22 00:54:00",
   "funnel_layer": "第二层·TOP200+STOCKS合并扫描",
   "total_top200": 200,
   "total_tracked": 30,
-  "total_scanned": 224,
-  "total_success": 224,
+  "total_scanned": 225,
+  "total_success": 225,
   "total_errors": 0,
   "config": {
     "k_max": 40,
@@ -15,153 +15,53 @@
     "period": 9
   },
   "stocks": {
-    "600330": {
-      "name": "天通股份",
+    "601788": {
+      "name": "光大证券",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 39.57,
-        "d_now": 32.03,
-        "j_now": 54.64,
-        "k_prev": 37.13,
-        "d_prev": 28.27,
-        "j_prev": 54.86,
-        "time": "2026-12-21 14:30"
+        "k_now": 63.42,
+        "d_now": 72.59,
+        "j_now": 45.07,
+        "k_prev": 78.46,
+        "d_prev": 77.18,
+        "j_prev": 81.03,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 58.87,
-        "d_now": 54.98,
-        "j_now": 66.64,
-        "k_prev": 60.52,
-        "d_prev": 53.04,
-        "j_prev": 75.49,
-        "time": "2026-12-21 14:30"
+        "k_now": 76.62,
+        "d_now": 72.76,
+        "j_now": 84.35,
+        "k_prev": 76.83,
+        "d_prev": 70.82,
+        "j_prev": 88.86,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
-    "000635": {
-      "name": "英 力 特",
+    "002919": {
+      "name": "名臣健康",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 54.62,
-        "d_now": 48.13,
-        "j_now": 67.6,
-        "k_prev": 48.59,
-        "d_prev": 44.88,
-        "j_prev": 56.02,
-        "time": "2026-12-21 14:30"
+        "k_now": 45.31,
+        "d_now": 40.77,
+        "j_now": 54.39,
+        "k_prev": 45.74,
+        "d_prev": 38.5,
+        "j_prev": 60.24,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 51.47,
-        "d_now": 61.61,
-        "j_now": 31.18,
-        "k_prev": 61.92,
-        "d_prev": 66.68,
-        "j_prev": 52.4,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "000608": {
-      "name": "阳光股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 51.91,
-        "d_now": 59.99,
-        "j_now": 35.75,
-        "k_prev": 57.03,
-        "d_prev": 64.03,
-        "j_prev": 43.03,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 76.64,
-        "d_now": 66.69,
-        "j_now": 96.54,
-        "k_prev": 77.93,
-        "d_prev": 61.72,
-        "j_prev": 110.34,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "600562": {
-      "name": "国睿科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 61.98,
-        "d_now": 54.81,
-        "j_now": 76.3,
-        "k_prev": 55.08,
-        "d_prev": 51.23,
-        "j_prev": 62.78,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 57.98,
-        "d_now": 66.26,
-        "j_now": 41.43,
-        "k_prev": 65.63,
-        "d_prev": 70.4,
-        "j_prev": 56.08,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "002141": {
-      "name": "贤丰控股",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 74.39,
-        "d_now": 55.22,
-        "j_now": 112.73,
-        "k_prev": 61.58,
-        "d_prev": 45.63,
-        "j_prev": 93.49,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 68.75,
-        "d_now": 55.72,
-        "j_now": 94.81,
-        "k_prev": 63.13,
-        "d_prev": 49.21,
-        "j_prev": 90.97,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "603533": {
-      "name": "掌阅科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 64.58,
-        "d_now": 52.2,
-        "j_now": 89.34,
-        "k_prev": 60.5,
-        "d_prev": 46.01,
-        "j_prev": 89.49,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 76.07,
-        "d_now": 70.64,
-        "j_now": 86.94,
-        "k_prev": 75.46,
-        "d_prev": 67.92,
-        "j_prev": 90.53,
-        "time": "2026-12-21 14:30"
+        "k_now": 56.97,
+        "d_now": 59.28,
+        "j_now": 52.33,
+        "k_prev": 59.92,
+        "d_prev": 60.44,
+        "j_prev": 58.87,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
@@ -170,328 +70,178 @@
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 51.82,
-        "d_now": 64.24,
-        "j_now": 26.98,
-        "k_prev": 77.73,
-        "d_prev": 70.45,
-        "j_prev": 92.29,
-        "time": "2026-12-21 14:30"
+        "k_now": 56.17,
+        "d_now": 62.18,
+        "j_now": 44.15,
+        "k_prev": 50.92,
+        "d_prev": 65.18,
+        "j_prev": 22.4,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 90.33,
-        "d_now": 77.29,
-        "j_now": 116.41,
-        "k_prev": 85.5,
-        "d_prev": 70.77,
-        "j_prev": 114.95,
-        "time": "2026-12-21 14:30"
+        "k_now": 90.97,
+        "d_now": 82.56,
+        "j_now": 107.79,
+        "k_prev": 90.62,
+        "d_prev": 78.35,
+        "j_prev": 115.16,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
-    "603110": {
-      "name": "东方材料",
+    "603324": {
+      "name": "盛剑科技",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 47.29,
-        "d_now": 35.26,
-        "j_now": 71.35,
-        "k_prev": 43.16,
-        "d_prev": 29.24,
-        "j_prev": 70.98,
-        "time": "2026-12-21 14:30"
+        "k_now": 73.37,
+        "d_now": 63.32,
+        "j_now": 93.45,
+        "k_prev": 65.61,
+        "d_prev": 58.3,
+        "j_prev": 80.21,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 68.25,
-        "d_now": 64.08,
-        "j_now": 76.58,
-        "k_prev": 68.85,
-        "d_prev": 61.99,
-        "j_prev": 82.57,
-        "time": "2026-12-21 14:30"
+        "k_now": 75.01,
+        "d_now": 65.01,
+        "j_now": 95.02,
+        "k_prev": 69.55,
+        "d_prev": 60.01,
+        "j_prev": 88.63,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
-    "002172": {
-      "name": "澳洋健康",
+    "001358": {
+      "name": "兴欣新材",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 24.53,
-        "d_now": 30.22,
-        "j_now": 13.14,
-        "k_prev": 31.24,
-        "d_prev": 33.07,
-        "j_prev": 27.58,
-        "time": "2026-12-21 14:30"
+        "k_now": 71.94,
+        "d_now": 62.37,
+        "j_now": 91.08,
+        "k_prev": 57.91,
+        "d_prev": 57.59,
+        "j_prev": 58.56,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 68.3,
-        "d_now": 69.67,
-        "j_now": 65.56,
-        "k_prev": 72.05,
-        "d_prev": 70.35,
-        "j_prev": 75.47,
-        "time": "2026-12-21 14:30"
+        "k_now": 77.6,
+        "d_now": 71.5,
+        "j_now": 89.8,
+        "k_prev": 75.43,
+        "d_prev": 68.45,
+        "j_prev": 89.38,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
-    "002674": {
-      "name": "兴业科技",
+    "002141": {
+      "name": "贤丰控股",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 53.4,
-        "d_now": 47.82,
-        "j_now": 64.55,
-        "k_prev": 51.52,
-        "d_prev": 45.03,
-        "j_prev": 64.51,
-        "time": "2026-12-21 14:30"
+        "k_now": 75.39,
+        "d_now": 66.29,
+        "j_now": 93.58,
+        "k_prev": 63.08,
+        "d_prev": 61.75,
+        "j_prev": 65.75,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 61.44,
-        "d_now": 52.75,
-        "j_now": 78.83,
-        "k_prev": 59.06,
-        "d_prev": 48.4,
-        "j_prev": 80.36,
-        "time": "2026-12-21 14:30"
+        "k_now": 79.34,
+        "d_now": 64.21,
+        "j_now": 109.59,
+        "k_prev": 69.0,
+        "d_prev": 56.64,
+        "j_prev": 93.73,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
-    "603773": {
-      "name": "沃格光电",
+    "001288": {
+      "name": "运机集团",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 59.31,
-        "d_now": 46.22,
-        "j_now": 85.5,
-        "k_prev": 53.25,
-        "d_prev": 39.67,
-        "j_prev": 80.42,
-        "time": "2026-12-21 14:30"
+        "k_now": 48.23,
+        "d_now": 55.29,
+        "j_now": 34.1,
+        "k_prev": 44.22,
+        "d_prev": 58.82,
+        "j_prev": 15.0,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 43.99,
-        "d_now": 38.05,
-        "j_now": 55.89,
-        "k_prev": 42.89,
-        "d_prev": 35.07,
-        "j_prev": 58.52,
-        "time": "2026-12-21 14:30"
+        "k_now": 88.17,
+        "d_now": 76.53,
+        "j_now": 111.45,
+        "k_prev": 86.8,
+        "d_prev": 70.71,
+        "j_prev": 118.98,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
-    "002015": {
-      "name": "协鑫能科",
+    "000607": {
+      "name": "华媒控股",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 72.66,
-        "d_now": 56.55,
-        "j_now": 104.87,
-        "k_prev": 66.13,
-        "d_prev": 48.5,
-        "j_prev": 101.39,
-        "time": "2026-12-21 14:30"
+        "k_now": 80.51,
+        "d_now": 68.41,
+        "j_now": 104.72,
+        "k_prev": 70.77,
+        "d_prev": 62.36,
+        "j_prev": 87.59,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 84.64,
-        "d_now": 73.22,
-        "j_now": 107.47,
-        "k_prev": 80.53,
-        "d_prev": 67.51,
-        "j_prev": 106.55,
-        "time": "2026-12-21 14:30"
+        "k_now": 86.6,
+        "d_now": 80.96,
+        "j_now": 97.88,
+        "k_prev": 84.66,
+        "d_prev": 78.14,
+        "j_prev": 97.71,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
-    "002709": {
-      "name": "天赐材料",
+    "600293": {
+      "name": "三峡新材",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 47.83,
-        "d_now": 46.22,
-        "j_now": 51.07,
-        "k_prev": 46.75,
-        "d_prev": 45.41,
-        "j_prev": 49.43,
-        "time": "2026-12-21 14:30"
+        "k_now": 58.93,
+        "d_now": 51.49,
+        "j_now": 73.8,
+        "k_prev": 63.39,
+        "d_prev": 47.77,
+        "j_prev": 94.62,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 77.01,
-        "d_now": 68.0,
-        "j_now": 95.05,
-        "k_prev": 75.2,
-        "d_prev": 63.49,
-        "j_prev": 98.62,
-        "time": "2026-12-21 14:30"
+        "k_now": 60.84,
+        "d_now": 57.57,
+        "j_now": 67.38,
+        "k_prev": 57.92,
+        "d_prev": 55.93,
+        "j_prev": 61.9,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
-    "603721": {
-      "name": "中广天择",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 67.85,
-        "d_now": 46.5,
-        "j_now": 110.55,
-        "k_prev": 51.77,
-        "d_prev": 35.82,
-        "j_prev": 83.67,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 69.64,
-        "d_now": 65.64,
-        "j_now": 77.62,
-        "k_prev": 69.27,
-        "d_prev": 63.65,
-        "j_prev": 80.52,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "002859": {
-      "name": "洁美科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": true,
-        "k_now": 26.75,
-        "d_now": 29.66,
-        "j_now": 20.93,
-        "k_prev": 26.49,
-        "d_prev": 31.12,
-        "j_prev": 17.23,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 66.82,
-        "d_now": 55.98,
-        "j_now": 88.5,
-        "k_prev": 66.06,
-        "d_prev": 50.56,
-        "j_prev": 97.06,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 5
-    },
-    "000819": {
-      "name": "岳阳兴长",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 69.03,
-        "d_now": 56.22,
-        "j_now": 94.65,
-        "k_prev": 66.04,
-        "d_prev": 49.82,
-        "j_prev": 98.5,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 64.97,
-        "d_now": 52.2,
-        "j_now": 90.52,
-        "k_prev": 58.82,
-        "d_prev": 45.81,
-        "j_prev": 84.85,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "603048": {
-      "name": "浙江黎明",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 53.22,
-        "d_now": 38.41,
-        "j_now": 82.83,
-        "k_prev": 39.83,
-        "d_prev": 31.01,
-        "j_prev": 57.46,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 64.36,
-        "d_now": 62.91,
-        "j_now": 67.26,
-        "k_prev": 67.6,
-        "d_prev": 62.19,
-        "j_prev": 78.42,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "603618": {
-      "name": "杭电股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 76.82,
-        "d_now": 60.43,
-        "j_now": 109.58,
-        "k_prev": 68.8,
-        "d_prev": 52.24,
-        "j_prev": 101.9,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 68.62,
-        "d_now": 60.47,
-        "j_now": 84.91,
-        "k_prev": 65.77,
-        "d_prev": 56.4,
-        "j_prev": 84.5,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "603936": {
-      "name": "博敏电子",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 63.96,
-        "d_now": 49.93,
-        "j_now": 92.02,
-        "k_prev": 54.28,
-        "d_prev": 42.92,
-        "j_prev": 77.0,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 66.31,
-        "d_now": 59.67,
-        "j_now": 79.59,
-        "k_prev": 65.38,
-        "d_prev": 56.35,
-        "j_prev": 83.43,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "603895": {
-      "name": "天永智能",
+    "000656": {
+      "name": "金科股份",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -501,57 +251,32 @@
         "k_prev": 50.0,
         "d_prev": 50.0,
         "j_prev": 50.0,
-        "time": "2026-12-21 14:30"
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 94.28,
-        "d_now": 83.32,
-        "j_now": 116.19,
-        "k_prev": 91.42,
-        "d_prev": 77.85,
-        "j_prev": 118.56,
-        "time": "2026-12-21 14:30"
+        "k_now": 0.58,
+        "d_now": 2.7,
+        "j_now": -3.66,
+        "k_prev": 0.87,
+        "d_prev": 3.76,
+        "j_prev": -4.91,
+        "time": "2026-12-21 15:00"
       },
       "kdj_bonus": 0
     },
-    "603216": {
-      "name": "梦天家居",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": true,
-        "k_now": 20.72,
-        "d_now": 18.13,
-        "j_now": 25.88,
-        "k_prev": 16.08,
-        "d_prev": 16.84,
-        "j_prev": 14.54,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 76.06,
-        "d_now": 71.95,
-        "j_now": 84.27,
-        "k_prev": 77.39,
-        "d_prev": 69.9,
-        "j_prev": 92.37,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 5
-    },
-    "600522": {
-      "name": "中天科技",
+    "002144": {
+      "name": "宏达高科",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 34.98,
-        "d_now": 38.09,
-        "j_now": 28.75,
-        "k_prev": 35.8,
-        "d_prev": 39.65,
-        "j_prev": 28.1,
-        "time": "2026-12-21 14:30"
+        "k_now": 93.1,
+        "d_now": 86.82,
+        "j_now": 105.66,
+        "k_prev": 89.65,
+        "d_prev": 83.68,
+        "j_prev": 101.59,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
@@ -559,33 +284,179 @@
       },
       "kdj_bonus": 0
     },
-    "601777": {
-      "name": "千里科技",
+    "002713": {
+      "name": "东易日盛",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 31.06,
-        "d_now": 40.89,
-        "j_now": 11.39,
-        "k_prev": 42.42,
-        "d_prev": 45.81,
-        "j_prev": 35.65,
-        "time": "2026-12-21 14:30"
+        "k_now": 68.64,
+        "d_now": 69.5,
+        "j_now": 66.93,
+        "k_prev": 66.6,
+        "d_prev": 69.92,
+        "j_prev": 59.95,
+        "time": "2026-12-21 15:00"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 58.86,
-        "d_now": 56.14,
-        "j_now": 64.31,
-        "k_prev": 60.87,
-        "d_prev": 54.77,
-        "j_prev": 73.07,
-        "time": "2026-12-21 14:30"
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
-    "002975": {
-      "name": "博杰股份",
+    "000050": {
+      "name": "深天马Ａ",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "k_now": 81.77,
+        "d_now": 75.86,
+        "j_now": 93.58,
+        "k_prev": 72.65,
+        "d_prev": 72.91,
+        "j_prev": 72.13,
+        "time": "2026-12-21 15:00"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002015": {
+      "name": "协鑫能科",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "k_now": 71.05,
+        "d_now": 67.84,
+        "j_now": 77.46,
+        "k_prev": 66.57,
+        "d_prev": 66.24,
+        "j_prev": 67.24,
+        "time": "2026-12-21 15:00"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002506": {
+      "name": "协鑫集成",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "k_now": 50.0,
+        "d_now": 50.0,
+        "j_now": 50.0,
+        "k_prev": 50.0,
+        "d_prev": 50.0,
+        "j_prev": 50.0,
+        "time": "2026-12-21 15:00"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600996": {
+      "name": "贵广网络",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "k_now": 50.0,
+        "d_now": 50.0,
+        "j_now": 50.0,
+        "k_prev": 50.0,
+        "d_prev": 50.0,
+        "j_prev": 50.0,
+        "time": "2026-12-21 15:00"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603887": {
+      "name": "城地香江",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "k_now": 97.8,
+        "d_now": 91.8,
+        "j_now": 109.79,
+        "k_prev": 96.69,
+        "d_prev": 88.8,
+        "j_prev": 112.48,
+        "time": "2026-12-21 15:00"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600962": {
+      "name": "国投电子",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "k_now": 84.17,
+        "d_now": 79.74,
+        "j_now": 93.02,
+        "k_prev": 83.4,
+        "d_prev": 77.53,
+        "j_prev": 95.13,
+        "time": "2026-12-21 15:00"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000935": {
+      "name": "四川双马",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "k_now": 54.05,
+        "d_now": 61.55,
+        "j_now": 39.04,
+        "k_prev": 64.41,
+        "d_prev": 65.31,
+        "j_prev": 62.6,
+        "time": "2026-12-21 15:00"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603928": {
+      "name": "兴业股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "k_now": 95.65,
+        "d_now": 87.98,
+        "j_now": 111.01,
+        "k_prev": 93.48,
+        "d_prev": 84.14,
+        "j_prev": 112.17,
+        "time": "2026-12-21 15:00"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002453": {
+      "name": "华软科技",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -593,13 +464,319 @@
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 50.43,
-        "d_now": 48.11,
-        "j_now": 55.07,
-        "k_prev": 51.51,
-        "d_prev": 46.95,
-        "j_prev": 60.64,
-        "time": "2026-12-21 14:30"
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603330": {
+      "name": "天洋新材",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603389": {
+      "name": "亚振家居",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601091": {
+      "name": "沈鼓集团",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603721": {
+      "name": "中广天择",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600825": {
+      "name": "新华传媒",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002929": {
+      "name": "润建股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600715": {
+      "name": "文投控股",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000889": {
+      "name": "中嘉博创",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002741": {
+      "name": "光华科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603183": {
+      "name": "建研院",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002584": {
+      "name": "西陇科学",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000819": {
+      "name": "岳阳兴长",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601566": {
+      "name": "九牧王",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600156": {
+      "name": "华升股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603223": {
+      "name": "恒通股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603559": {
+      "name": "中通国脉",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601211": {
+      "name": "国泰海通",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603636": {
+      "name": "南威软件",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603078": {
+      "name": "江化微",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "001202": {
+      "name": "炬申股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601515": {
+      "name": "衢州东峰",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002983": {
+      "name": "芯瑞达",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000048": {
+      "name": "京基智农",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600764": {
+      "name": "中国海防",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
@@ -608,13 +785,98 @@
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 29.03,
-        "d_now": 23.53,
-        "j_now": 40.05,
-        "k_prev": 18.55,
-        "d_prev": 20.77,
-        "j_prev": 14.12,
-        "time": "2026-12-21 14:30"
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "605117": {
+      "name": "德业股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002291": {
+      "name": "遥望科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603976": {
+      "name": "正川股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002730": {
+      "name": "电光科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002995": {
+      "name": "天地在线",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000938": {
+      "name": "紫光股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603155": {
+      "name": "新亚强",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
       },
       "kdj_30m": {
         "meets": false,
@@ -627,13 +889,7 @@
       "source": "top200",
       "kdj_5m": {
         "meets": false,
-        "k_now": 25.08,
-        "d_now": 29.93,
-        "j_now": 15.38,
-        "k_prev": 28.8,
-        "d_prev": 32.36,
-        "j_prev": 21.69,
-        "time": "2026-12-21 14:30"
+        "error": "K线获取失败"
       },
       "kdj_30m": {
         "meets": false,
@@ -641,58 +897,8 @@
       },
       "kdj_bonus": 0
     },
-    "603757": {
-      "name": "大元泵业",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 56.93,
-        "d_now": 38.96,
-        "j_now": 92.88,
-        "k_prev": 38.97,
-        "d_prev": 29.97,
-        "j_prev": 56.97,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 61.49,
-        "d_now": 55.44,
-        "j_now": 73.6,
-        "k_prev": 60.8,
-        "d_prev": 52.41,
-        "j_prev": 77.57,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "603389": {
-      "name": "亚振家居",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 44.53,
-        "d_now": 47.4,
-        "j_now": 38.79,
-        "k_prev": 51.17,
-        "d_prev": 48.83,
-        "j_prev": 55.83,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 72.12,
-        "d_now": 65.62,
-        "j_now": 85.11,
-        "k_prev": 72.2,
-        "d_prev": 62.37,
-        "j_prev": 91.85,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "002976": {
-      "name": "瑞玛精密",
+    "601066": {
+      "name": "中信建投",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -704,83 +910,8 @@
       },
       "kdj_bonus": 0
     },
-    "002676": {
-      "name": "顺威股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 36.68,
-        "d_now": 43.23,
-        "j_now": 23.57,
-        "k_prev": 30.01,
-        "d_prev": 46.5,
-        "j_prev": -2.96,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 78.95,
-        "d_now": 64.94,
-        "j_now": 106.97,
-        "k_prev": 73.42,
-        "d_prev": 57.93,
-        "j_prev": 104.41,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "002655": {
-      "name": "共达电声",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 69.77,
-        "d_now": 65.71,
-        "j_now": 77.91,
-        "k_prev": 68.95,
-        "d_prev": 63.67,
-        "j_prev": 79.49,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 59.53,
-        "d_now": 56.27,
-        "j_now": 66.06,
-        "k_prev": 60.03,
-        "d_prev": 54.64,
-        "j_prev": 70.79,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "601208": {
-      "name": "东材科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 31.99,
-        "d_now": 28.29,
-        "j_now": 39.37,
-        "k_prev": 28.93,
-        "d_prev": 26.45,
-        "j_prev": 33.9,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 47.94,
-        "d_now": 43.77,
-        "j_now": 56.27,
-        "k_prev": 49.34,
-        "d_prev": 41.69,
-        "j_prev": 64.66,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "603558": {
-      "name": "健盛集团",
+    "002045": {
+      "name": "国光电器",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -788,18 +919,363 @@
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 52.88,
-        "d_now": 51.56,
-        "j_now": 55.5,
-        "k_prev": 50.74,
-        "d_prev": 50.91,
-        "j_prev": 50.42,
-        "time": "2026-12-21 14:30"
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
-    "603328": {
-      "name": "依顿电子",
+    "002317": {
+      "name": "众生药业",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000608": {
+      "name": "阳光股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002292": {
+      "name": "奥飞娱乐",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603678": {
+      "name": "火炬电子",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002229": {
+      "name": "鸿博股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002674": {
+      "name": "兴业科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002047": {
+      "name": "宝鹰股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000519": {
+      "name": "中兵红箭",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601688": {
+      "name": "华泰证券",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603533": {
+      "name": "掌阅科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "001239": {
+      "name": "永达股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603687": {
+      "name": "大胜达",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002548": {
+      "name": "金新农",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002652": {
+      "name": "扬子新材",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600869": {
+      "name": "远东股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002515": {
+      "name": "金字火腿",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603629": {
+      "name": "利通电子",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603004": {
+      "name": "鼎龙科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603716": {
+      "name": "塞力医疗",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002181": {
+      "name": "粤 传 媒",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600252": {
+      "name": "中恒集团",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603382": {
+      "name": "海阳科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002269": {
+      "name": "美邦服饰",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600538": {
+      "name": "国发股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002878": {
+      "name": "元隆雅图",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002343": {
+      "name": "慈文传媒",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002025": {
+      "name": "航天电器",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601929": {
+      "name": "吉视传媒",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -824,33 +1300,8 @@
       },
       "kdj_bonus": 0
     },
-    "002493": {
-      "name": "荣盛石化",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 31.64,
-        "d_now": 23.06,
-        "j_now": 48.78,
-        "k_prev": 22.45,
-        "d_prev": 18.78,
-        "j_prev": 29.81,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 61.21,
-        "d_now": 66.41,
-        "j_now": 50.81,
-        "k_prev": 64.2,
-        "d_prev": 69.01,
-        "j_prev": 54.58,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002333": {
-      "name": "罗普斯金",
+    "002625": {
+      "name": "光启技术",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -862,27 +1313,8 @@
       },
       "kdj_bonus": 0
     },
-    "600176": {
-      "name": "中国巨石",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 49.21,
-        "d_now": 42.48,
-        "j_now": 62.68,
-        "k_prev": 46.73,
-        "d_prev": 39.11,
-        "j_prev": 61.98,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "603615": {
-      "name": "茶花股份",
+    "601872": {
+      "name": "招商轮船",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -894,71 +1326,8 @@
       },
       "kdj_bonus": 0
     },
-    "001267": {
-      "name": "汇绿生态",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 45.17,
-        "d_now": 43.18,
-        "j_now": 49.14,
-        "k_prev": 45.13,
-        "d_prev": 42.19,
-        "j_prev": 51.02,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603538": {
-      "name": "美诺华",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 67.32,
-        "d_now": 52.4,
-        "j_now": 97.17,
-        "k_prev": 59.32,
-        "d_prev": 44.94,
-        "j_prev": 88.08,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002343": {
-      "name": "慈文传媒",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 63.94,
-        "d_now": 67.99,
-        "j_now": 55.85,
-        "k_prev": 70.91,
-        "d_prev": 70.01,
-        "j_prev": 72.72,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 88.72,
-        "d_now": 83.01,
-        "j_now": 100.14,
-        "k_prev": 87.63,
-        "d_prev": 80.16,
-        "j_prev": 102.57,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603559": {
-      "name": "中通国脉",
+    "603800": {
+      "name": "洪田股份",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -970,65 +1339,8 @@
       },
       "kdj_bonus": 0
     },
-    "002775": {
-      "name": "文科股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 54.22,
-        "d_now": 56.36,
-        "j_now": 49.95,
-        "k_prev": 56.34,
-        "d_prev": 57.43,
-        "j_prev": 54.15,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002052": {
-      "name": "同洲电子",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 32.39,
-        "d_now": 34.25,
-        "j_now": 28.66,
-        "k_prev": 36.09,
-        "d_prev": 35.19,
-        "j_prev": 37.88,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "605080": {
-      "name": "浙江自然",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 45.74,
-        "d_now": 60.91,
-        "j_now": 15.41,
-        "k_prev": 53.61,
-        "d_prev": 68.49,
-        "j_prev": 23.85,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "605058": {
-      "name": "澳弘电子",
+    "600186": {
+      "name": "莲花控股",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -1040,8 +1352,229 @@
       },
       "kdj_bonus": 0
     },
-    "605166": {
-      "name": "聚合顺",
+    "603527": {
+      "name": "众源新材",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000021": {
+      "name": "深科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600802": {
+      "name": "福建水泥",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600234": {
+      "name": "科新发展",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002760": {
+      "name": "凤形股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603681": {
+      "name": "永冠新材",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600851": {
+      "name": "海欣股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603039": {
+      "name": "泛微网络",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "001238": {
+      "name": "浙江正特",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000925": {
+      "name": "众合科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002925": {
+      "name": "盈趣科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002185": {
+      "name": "华天科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600327": {
+      "name": "大东方",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603065": {
+      "name": "宿迁联盛",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603041": {
+      "name": "美思德",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603985": {
+      "name": "恒润股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600967": {
+      "name": "内蒙一机",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002912": {
+      "name": "中新赛克",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -1079,1160 +1612,8 @@
       },
       "kdj_bonus": 0
     },
-    "605598": {
-      "name": "上海港湾",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 56.59,
-        "d_now": 43.87,
-        "j_now": 82.02,
-        "k_prev": 49.88,
-        "d_prev": 37.52,
-        "j_prev": 74.61,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 79.86,
-        "d_now": 75.82,
-        "j_now": 87.96,
-        "k_prev": 79.69,
-        "d_prev": 73.79,
-        "j_prev": 91.47,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "600715": {
-      "name": "文投控股",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 76.17,
-        "d_now": 72.41,
-        "j_now": 83.67,
-        "k_prev": 75.36,
-        "d_prev": 70.54,
-        "j_prev": 85.01,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "003036": {
-      "name": "泰坦股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "003018": {
-      "name": "金富科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 34.08,
-        "d_now": 37.26,
-        "j_now": 27.73,
-        "k_prev": 34.46,
-        "d_prev": 38.85,
-        "j_prev": 25.69,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 60.05,
-        "d_now": 52.6,
-        "j_now": 74.94,
-        "k_prev": 58.1,
-        "d_prev": 48.87,
-        "j_prev": 76.56,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "600903": {
-      "name": "贵州燃气",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 15.13,
-        "d_now": 27.5,
-        "j_now": -9.6,
-        "k_prev": 19.76,
-        "d_prev": 33.68,
-        "j_prev": -8.09,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 48.86,
-        "d_now": 52.38,
-        "j_now": 41.81,
-        "k_prev": 51.06,
-        "d_prev": 54.14,
-        "j_prev": 44.9,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603578": {
-      "name": "三星新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 95.02,
-        "d_now": 88.96,
-        "j_now": 107.13,
-        "k_prev": 92.52,
-        "d_prev": 85.93,
-        "j_prev": 105.71,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "000935": {
-      "name": "四川双马",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 79.69,
-        "d_now": 74.9,
-        "j_now": 89.29,
-        "k_prev": 77.87,
-        "d_prev": 72.5,
-        "j_prev": 88.62,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "601869": {
-      "name": "长飞光纤",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 47.51,
-        "d_now": 48.24,
-        "j_now": 46.05,
-        "k_prev": 51.34,
-        "d_prev": 48.61,
-        "j_prev": 56.82,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 40.29,
-        "d_now": 40.01,
-        "j_now": 40.85,
-        "k_prev": 40.83,
-        "d_prev": 39.88,
-        "j_prev": 42.73,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002229": {
-      "name": "鸿博股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 72.78,
-        "d_now": 56.47,
-        "j_now": 105.41,
-        "k_prev": 59.17,
-        "d_prev": 48.31,
-        "j_prev": 80.89,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 78.12,
-        "d_now": 74.84,
-        "j_now": 84.69,
-        "k_prev": 77.79,
-        "d_prev": 73.2,
-        "j_prev": 86.97,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002865": {
-      "name": "钧达股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 69.76,
-        "d_now": 58.23,
-        "j_now": 92.82,
-        "k_prev": 60.89,
-        "d_prev": 52.46,
-        "j_prev": 77.74,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 78.35,
-        "d_now": 70.82,
-        "j_now": 93.4,
-        "k_prev": 75.64,
-        "d_prev": 67.06,
-        "j_prev": 92.81,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603826": {
-      "name": "坤彩科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 72.36,
-        "d_now": 64.96,
-        "j_now": 87.17,
-        "k_prev": 75.21,
-        "d_prev": 61.26,
-        "j_prev": 103.11,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 76.16,
-        "d_now": 66.84,
-        "j_now": 94.78,
-        "k_prev": 73.76,
-        "d_prev": 62.19,
-        "j_prev": 96.91,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "605319": {
-      "name": "无锡振华",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 47.43,
-        "d_now": 40.59,
-        "j_now": 61.12,
-        "k_prev": 48.92,
-        "d_prev": 37.17,
-        "j_prev": 72.44,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 73.12,
-        "d_now": 61.48,
-        "j_now": 96.38,
-        "k_prev": 69.68,
-        "d_prev": 55.67,
-        "j_prev": 97.69,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "603319": {
-      "name": "美湖股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 48.69,
-        "d_now": 34.66,
-        "j_now": 76.74,
-        "k_prev": 39.7,
-        "d_prev": 27.65,
-        "j_prev": 63.8,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 63.34,
-        "d_now": 59.22,
-        "j_now": 71.59,
-        "k_prev": 63.16,
-        "d_prev": 57.15,
-        "j_prev": 75.16,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "600156": {
-      "name": "华升股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 89.97,
-        "d_now": 75.44,
-        "j_now": 119.03,
-        "k_prev": 84.95,
-        "d_prev": 68.18,
-        "j_prev": 118.51,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 87.39,
-        "d_now": 79.99,
-        "j_now": 102.2,
-        "k_prev": 85.37,
-        "d_prev": 76.28,
-        "j_prev": 103.55,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "000656": {
-      "name": "金科股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 50.0,
-        "d_now": 50.0,
-        "j_now": 50.0,
-        "k_prev": 50.0,
-        "d_prev": 50.0,
-        "j_prev": 50.0,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "001225": {
-      "name": "和泰机电",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": true,
-        "k_now": 22.67,
-        "d_now": 20.29,
-        "j_now": 27.43,
-        "k_prev": 19.42,
-        "d_prev": 19.1,
-        "j_prev": 20.06,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 5
-    },
-    "002853": {
-      "name": "皮阿诺",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 68.92,
-        "d_now": 54.24,
-        "j_now": 98.26,
-        "k_prev": 53.38,
-        "d_prev": 46.91,
-        "j_prev": 66.31,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002988": {
-      "name": "豪美新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 65.83,
-        "d_now": 50.61,
-        "j_now": 96.28,
-        "k_prev": 55.89,
-        "d_prev": 42.99,
-        "j_prev": 81.69,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002535": {
-      "name": "林州重机",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 38.42,
-        "d_now": 43.25,
-        "j_now": 28.74,
-        "k_prev": 32.62,
-        "d_prev": 45.67,
-        "j_prev": 6.53,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "605589": {
-      "name": "圣泉集团",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603863": {
-      "name": "松炀资源",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002174": {
-      "name": "游族网络",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 63.63,
-        "d_now": 51.81,
-        "j_now": 87.28,
-        "k_prev": 57.95,
-        "d_prev": 45.89,
-        "j_prev": 82.06,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "600869": {
-      "name": "远东股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "601965": {
-      "name": "中国汽研",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "000665": {
-      "name": "湖北广电",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002981": {
-      "name": "朝阳科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "001238": {
-      "name": "浙江正特",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603950": {
-      "name": "长源东谷",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002748": {
-      "name": "世龙实业",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002254": {
-      "name": "泰和新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603082": {
-      "name": "北自科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603226": {
-      "name": "菲林格尔",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603507": {
-      "name": "振江股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002090": {
-      "name": "金智科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002919": {
-      "name": "名臣健康",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603155": {
-      "name": "新亚强",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002669": {
-      "name": "康达新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "600327": {
-      "name": "大东方",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002995": {
-      "name": "天地在线",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "600487": {
-      "name": "亨通光电",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "601606": {
-      "name": "长城军工",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "001288": {
-      "name": "运机集团",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 90.62,
-        "d_now": 82.14,
-        "j_now": 107.59,
-        "k_prev": 85.94,
-        "d_prev": 77.9,
-        "j_prev": 102.02,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 90.77,
-        "d_now": 77.4,
-        "j_now": 117.51,
-        "k_prev": 86.8,
-        "d_prev": 70.71,
-        "j_prev": 118.98,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002438": {
-      "name": "江苏神通",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 60.2,
-        "d_now": 50.03,
-        "j_now": 80.55,
-        "k_prev": 52.8,
-        "d_prev": 44.94,
-        "j_prev": 68.53,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 63.82,
-        "d_now": 55.26,
-        "j_now": 80.93,
-        "k_prev": 60.02,
-        "d_prev": 50.99,
-        "j_prev": 78.08,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603124": {
-      "name": "江南新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 39.45,
-        "d_now": 33.0,
-        "j_now": 52.34,
-        "k_prev": 34.64,
-        "d_prev": 29.78,
-        "j_prev": 44.37,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 47.39,
-        "d_now": 43.97,
-        "j_now": 54.23,
-        "k_prev": 46.95,
-        "d_prev": 42.26,
-        "j_prev": 56.34,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603400": {
-      "name": "华之杰",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 56.39,
-        "d_now": 60.07,
-        "j_now": 49.02,
-        "k_prev": 59.39,
-        "d_prev": 61.91,
-        "j_prev": 54.35,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002515": {
-      "name": "金字火腿",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 48.34,
-        "d_now": 41.33,
-        "j_now": 62.36,
-        "k_prev": 39.17,
-        "d_prev": 37.82,
-        "j_prev": 41.88,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 66.73,
-        "d_now": 57.98,
-        "j_now": 84.23,
-        "k_prev": 62.6,
-        "d_prev": 53.61,
-        "j_prev": 80.58,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002652": {
-      "name": "扬子新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 10.65,
-        "d_now": 16.57,
-        "j_now": -1.2,
-        "k_prev": 15.97,
-        "d_prev": 19.54,
-        "j_prev": 8.84,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 66.47,
-        "d_now": 65.39,
-        "j_now": 68.63,
-        "k_prev": 68.45,
-        "d_prev": 64.85,
-        "j_prev": 75.66,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "601091": {
-      "name": "沈鼓集团",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 59.72,
-        "d_now": 52.49,
-        "j_now": 74.18,
-        "k_prev": 56.25,
-        "d_prev": 48.88,
-        "j_prev": 70.99,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 70.53,
-        "d_now": 62.52,
-        "j_now": 86.56,
-        "k_prev": 67.64,
-        "d_prev": 58.52,
-        "j_prev": 85.9,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "605398": {
-      "name": "新炬网络",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 50.0,
-        "d_now": 50.0,
-        "j_now": 50.0,
-        "k_prev": 50.0,
-        "d_prev": 50.0,
-        "j_prev": 50.0,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 96.98,
-        "d_now": 89.34,
-        "j_now": 112.26,
-        "k_prev": 95.47,
-        "d_prev": 85.52,
-        "j_prev": 115.36,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002760": {
-      "name": "凤形股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 85.88,
-        "d_now": 80.12,
-        "j_now": 97.4,
-        "k_prev": 84.94,
-        "d_prev": 77.24,
-        "j_prev": 100.34,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603325": {
-      "name": "博隆技术",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 44.2,
-        "d_now": 35.41,
-        "j_now": 61.77,
-        "k_prev": 36.67,
-        "d_prev": 31.02,
-        "j_prev": 47.96,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "600876": {
-      "name": "凯盛新能",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 33.88,
-        "d_now": 35.14,
-        "j_now": 31.35,
-        "k_prev": 34.15,
-        "d_prev": 35.77,
-        "j_prev": 30.89,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002361": {
-      "name": "神剑股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 75.31,
-        "d_now": 56.92,
-        "j_now": 112.08,
-        "k_prev": 62.96,
-        "d_prev": 47.72,
-        "j_prev": 93.43,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002779": {
-      "name": "中坚科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 23.72,
-        "d_now": 26.01,
-        "j_now": 19.15,
-        "k_prev": 25.59,
-        "d_prev": 27.15,
-        "j_prev": 22.45,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "000811": {
-      "name": "冰轮环境",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "605100": {
-      "name": "华丰股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603768": {
-      "name": "常青股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603681": {
-      "name": "永冠新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "001230": {
-      "name": "劲旅环境",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603330": {
-      "name": "天洋新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603915": {
-      "name": "国茂股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "605068": {
-      "name": "明新旭腾",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002138": {
-      "name": "顺络电子",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "601061": {
-      "name": "中信金属",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603382": {
-      "name": "海阳科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603976": {
-      "name": "正川股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "600886": {
-      "name": "国投电力",
+    "000977": {
+      "name": "浪潮信息",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2257,8 +1638,8 @@
       },
       "kdj_bonus": 0
     },
-    "600578": {
-      "name": "京能电力",
+    "603161": {
+      "name": "科华控股",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2270,8 +1651,8 @@
       },
       "kdj_bonus": 0
     },
-    "002792": {
-      "name": "通宇通讯",
+    "002676": {
+      "name": "顺威股份",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2283,8 +1664,8 @@
       },
       "kdj_bonus": 0
     },
-    "600481": {
-      "name": "双良节能",
+    "000661": {
+      "name": "长春高新",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2296,46 +1677,8 @@
       },
       "kdj_bonus": 0
     },
-    "603687": {
-      "name": "大胜达",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 65.14,
-        "d_now": 66.93,
-        "j_now": 61.56,
-        "k_prev": 66.46,
-        "d_prev": 67.83,
-        "j_prev": 63.73,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603606": {
-      "name": "东方电缆",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 75.47,
-        "d_now": 66.31,
-        "j_now": 93.77,
-        "k_prev": 74.63,
-        "d_prev": 61.73,
-        "j_prev": 100.41,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002824": {
-      "name": "和胜股份",
+    "001309": {
+      "name": "德明利",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2347,33 +1690,8 @@
       },
       "kdj_bonus": 0
     },
-    "002281": {
-      "name": "光迅科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 62.04,
-        "d_now": 54.03,
-        "j_now": 78.07,
-        "k_prev": 59.73,
-        "d_prev": 50.02,
-        "j_prev": 79.15,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 34.86,
-        "d_now": 31.67,
-        "j_now": 41.23,
-        "k_prev": 34.89,
-        "d_prev": 30.08,
-        "j_prev": 44.52,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "000829": {
-      "name": "天音控股",
+    "002876": {
+      "name": "三利谱",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2385,429 +1703,8 @@
       },
       "kdj_bonus": 0
     },
-    "002916": {
-      "name": "深南电路",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 20.01,
-        "d_now": 21.05,
-        "j_now": 17.94,
-        "k_prev": 21.7,
-        "d_prev": 21.57,
-        "j_prev": 21.96,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603256": {
-      "name": "宏和科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 23.77,
-        "d_now": 25.2,
-        "j_now": 20.92,
-        "k_prev": 26.22,
-        "d_prev": 25.91,
-        "j_prev": 26.85,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 26.71,
-        "d_now": 28.56,
-        "j_now": 23.03,
-        "k_prev": 29.41,
-        "d_prev": 29.48,
-        "j_prev": 29.26,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002476": {
-      "name": "新叶股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 84.63,
-        "d_now": 78.76,
-        "j_now": 96.37,
-        "k_prev": 85.28,
-        "d_prev": 75.83,
-        "j_prev": 104.19,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "605305": {
-      "name": "中际联合",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 41.26,
-        "d_now": 51.27,
-        "j_now": 21.24,
-        "k_prev": 47.6,
-        "d_prev": 56.27,
-        "j_prev": 30.26,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 77.9,
-        "d_now": 65.4,
-        "j_now": 102.91,
-        "k_prev": 73.83,
-        "d_prev": 59.14,
-        "j_prev": 103.2,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "600183": {
-      "name": "生益科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 26.83,
-        "d_now": 30.7,
-        "j_now": 19.07,
-        "k_prev": 30.24,
-        "d_prev": 32.64,
-        "j_prev": 25.43,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 34.6,
-        "d_now": 36.63,
-        "j_now": 30.56,
-        "k_prev": 36.83,
-        "d_prev": 37.64,
-        "j_prev": 35.21,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002785": {
-      "name": "万里石",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 91.88,
-        "d_now": 88.22,
-        "j_now": 99.19,
-        "k_prev": 89.8,
-        "d_prev": 86.4,
-        "j_prev": 96.59,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 88.63,
-        "d_now": 78.19,
-        "j_now": 109.51,
-        "k_prev": 83.82,
-        "d_prev": 72.97,
-        "j_prev": 105.51,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603333": {
-      "name": "福华尚纬",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 5.8,
-        "d_now": 10.88,
-        "j_now": -4.36,
-        "k_prev": 8.7,
-        "d_prev": 13.42,
-        "j_prev": -0.74,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 57.95,
-        "d_now": 60.36,
-        "j_now": 53.14,
-        "k_prev": 63.12,
-        "d_prev": 61.57,
-        "j_prev": 66.23,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "001326": {
-      "name": "联域股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 50.0,
-        "d_now": 50.0,
-        "j_now": 50.0,
-        "k_prev": 50.0,
-        "d_prev": 50.0,
-        "j_prev": 50.0,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 95.51,
-        "d_now": 85.44,
-        "j_now": 115.65,
-        "k_prev": 93.27,
-        "d_prev": 80.41,
-        "j_prev": 118.99,
-        "time": "2026-12-21 14:30"
-      },
-      "kdj_bonus": 0
-    },
-    "002258": {
-      "name": "利尔化学",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 15.35,
-        "d_now": 25.77,
-        "j_now": -5.51,
-        "k_prev": 19.17,
-        "d_prev": 30.99,
-        "j_prev": -4.46,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 64.91,
-        "d_now": 70.1,
-        "j_now": 54.53,
-        "k_prev": 68.2,
-        "d_prev": 72.7,
-        "j_prev": 59.2,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "000880": {
-      "name": "潍柴重机",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 70.84,
-        "d_now": 65.53,
-        "j_now": 81.47,
-        "k_prev": 70.55,
-        "d_prev": 62.88,
-        "j_prev": 85.9,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 86.08,
-        "d_now": 78.75,
-        "j_now": 100.73,
-        "k_prev": 84.47,
-        "d_prev": 75.08,
-        "j_prev": 103.25,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002134": {
-      "name": "天津普林",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 55.86,
-        "d_now": 52.9,
-        "j_now": 61.76,
-        "k_prev": 55.21,
-        "d_prev": 51.43,
-        "j_prev": 62.79,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 71.94,
-        "d_now": 68.25,
-        "j_now": 79.31,
-        "k_prev": 72.42,
-        "d_prev": 66.41,
-        "j_prev": 84.44,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "600281": {
-      "name": "华阳新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 18.14,
-        "d_now": 31.21,
-        "j_now": -7.98,
-        "k_prev": 27.22,
-        "d_prev": 37.74,
-        "j_prev": 6.17,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 60.19,
-        "d_now": 64.96,
-        "j_now": 50.67,
-        "k_prev": 65.29,
-        "d_prev": 67.34,
-        "j_prev": 61.2,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603039": {
-      "name": "泛微网络",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 99.13,
-        "d_now": 96.24,
-        "j_now": 104.91,
-        "k_prev": 98.7,
-        "d_prev": 94.8,
-        "j_prev": 106.5,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603310": {
-      "name": "巍华新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": true,
-        "k_now": 29.22,
-        "d_now": 35.21,
-        "j_now": 17.23,
-        "k_prev": 27.16,
-        "d_prev": 38.21,
-        "j_prev": 5.07,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 5
-    },
-    "003006": {
-      "name": "百亚股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 76.22,
-        "d_now": 75.1,
-        "j_now": 78.46,
-        "k_prev": 79.33,
-        "d_prev": 74.54,
-        "j_prev": 88.91,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002712": {
-      "name": "思美传媒",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 73.66,
-        "d_now": 66.57,
-        "j_now": 87.86,
-        "k_prev": 60.5,
-        "d_prev": 63.02,
-        "j_prev": 55.45,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002663": {
-      "name": "普邦股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 62.4,
-        "d_now": 75.64,
-        "j_now": 35.93,
-        "k_prev": 93.61,
-        "d_prev": 82.26,
-        "j_prev": 116.29,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "601022": {
-      "name": "宁波远洋",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 81.91,
-        "d_now": 60.74,
-        "j_now": 124.25,
-        "k_prev": 72.86,
-        "d_prev": 50.15,
-        "j_prev": 118.28,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "000590": {
-      "name": "古汉医药",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 66.57,
-        "d_now": 61.63,
-        "j_now": 76.45,
-        "k_prev": 66.52,
-        "d_prev": 59.16,
-        "j_prev": 81.24,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603607": {
-      "name": "京华激光",
+    "002414": {
+      "name": "高德红外",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2819,8 +1716,8 @@
       },
       "kdj_bonus": 0
     },
-    "600234": {
-      "name": "科新发展",
+    "600569": {
+      "name": "安阳钢铁",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2832,8 +1729,8 @@
       },
       "kdj_bonus": 0
     },
-    "002264": {
-      "name": "新 华 都",
+    "002122": {
+      "name": "汇洲智能",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2845,8 +1742,8 @@
       },
       "kdj_bonus": 0
     },
-    "603058": {
-      "name": "永吉股份",
+    "002829": {
+      "name": "星网宇达",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2858,8 +1755,99 @@
       },
       "kdj_bonus": 0
     },
-    "603391": {
-      "name": "力聚热能",
+    "002775": {
+      "name": "文科股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002289": {
+      "name": "宇顺电子",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600343": {
+      "name": "航天动力",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600222": {
+      "name": "太龙药业",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002194": {
+      "name": "武汉凡谷",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600459": {
+      "name": "贵研铂业",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002301": {
+      "name": "齐心集团",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603936": {
+      "name": "博敏电子",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2884,6 +1872,383 @@
       },
       "kdj_bonus": 0
     },
+    "000829": {
+      "name": "天音控股",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000926": {
+      "name": "福星股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603650": {
+      "name": "彤程新材",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601777": {
+      "name": "千里科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603181": {
+      "name": "皇马科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600400": {
+      "name": "红豆股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002748": {
+      "name": "世龙实业",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "605158": {
+      "name": "华达新材",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "001367": {
+      "name": "海森药业",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000410": {
+      "name": "沈阳机床",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "001225": {
+      "name": "和泰机电",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600938": {
+      "name": "中国海油",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002669": {
+      "name": "康达新材",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000813": {
+      "name": "德展健康",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002774": {
+      "name": "快意电梯",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601136": {
+      "name": "首创证券",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002862": {
+      "name": "实丰文化",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603459": {
+      "name": "红板科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600853": {
+      "name": "龙建股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601919": {
+      "name": "中远海控",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002383": {
+      "name": "合众思壮",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002148": {
+      "name": "北纬科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000856": {
+      "name": "冀东装备",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002654": {
+      "name": "万润科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002656": {
+      "name": "摩登大道",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600958": {
+      "name": "东方证券",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002361": {
+      "name": "神剑股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603307": {
+      "name": "扬州金泉",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600030": {
+      "name": "中信证券",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
     "603358": {
       "name": "华达科技",
       "source": "top200",
@@ -2897,8 +2262,8 @@
       },
       "kdj_bonus": 0
     },
-    "002644": {
-      "name": "佛慈制药",
+    "600493": {
+      "name": "凤竹纺织",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2910,8 +2275,8 @@
       },
       "kdj_bonus": 0
     },
-    "002989": {
-      "name": "中天精装",
+    "003012": {
+      "name": "东鹏控股",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2923,8 +2288,8 @@
       },
       "kdj_bonus": 0
     },
-    "002350": {
-      "name": "北京科锐",
+    "603960": {
+      "name": "克来机电",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2936,8 +2301,8 @@
       },
       "kdj_bonus": 0
     },
-    "002484": {
-      "name": "江海股份",
+    "002596": {
+      "name": "海南瑞泽",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2949,8 +2314,8 @@
       },
       "kdj_bonus": 0
     },
-    "001216": {
-      "name": "华瓷股份",
+    "603150": {
+      "name": "万朗磁塑",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2962,8 +2327,8 @@
       },
       "kdj_bonus": 0
     },
-    "603527": {
-      "name": "众源新材",
+    "002263": {
+      "name": "大东南",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -2975,46 +2340,8 @@
       },
       "kdj_bonus": 0
     },
-    "600118": {
-      "name": "中国卫星",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 71.85,
-        "d_now": 69.2,
-        "j_now": 77.15,
-        "k_prev": 71.55,
-        "d_prev": 67.87,
-        "j_prev": 78.9,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "601566": {
-      "name": "九牧王",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 85.28,
-        "d_now": 76.69,
-        "j_now": 102.46,
-        "k_prev": 83.92,
-        "d_prev": 72.4,
-        "j_prev": 106.97,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002800": {
-      "name": "天顺股份",
+    "600620": {
+      "name": "天宸股份",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3026,8 +2353,8 @@
       },
       "kdj_bonus": 0
     },
-    "002012": {
-      "name": "凯恩股份",
+    "002787": {
+      "name": "华源控股",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3035,68 +2362,12 @@
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 23.5,
-        "d_now": 38.6,
-        "j_now": -6.69,
-        "k_prev": 31.68,
-        "d_prev": 46.15,
-        "j_prev": 2.75,
-        "time": "2026-12-21 15:00"
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
-    "601009": {
-      "name": "南京银行",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 83.03,
-        "d_now": 69.88,
-        "j_now": 109.33,
-        "k_prev": 74.55,
-        "d_prev": 63.3,
-        "j_prev": 97.03,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": true,
-        "k_now": 21.19,
-        "d_now": 24.72,
-        "j_now": 14.14,
-        "k_prev": 18.56,
-        "d_prev": 26.49,
-        "j_prev": 2.69,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 5
-    },
-    "002972": {
-      "name": "科安达",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 41.02,
-        "d_now": 43.98,
-        "j_now": 35.11,
-        "k_prev": 51.53,
-        "d_prev": 45.46,
-        "j_prev": 63.68,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 82.44,
-        "d_now": 79.89,
-        "j_now": 87.53,
-        "k_prev": 84.52,
-        "d_prev": 78.62,
-        "j_prev": 96.33,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "603409": {
-      "name": "汇通控股",
+    "002585": {
+      "name": "双星新材",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3104,13 +2375,228 @@
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 81.17,
-        "d_now": 77.78,
-        "j_now": 87.95,
-        "k_prev": 81.28,
-        "d_prev": 76.08,
-        "j_prev": 91.66,
-        "time": "2026-12-21 15:00"
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "001330": {
+      "name": "博纳影业",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002609": {
+      "name": "捷顺科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000880": {
+      "name": "潍柴重机",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002348": {
+      "name": "高乐股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600590": {
+      "name": "泰豪科技",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603757": {
+      "name": "大元泵业",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603606": {
+      "name": "东方电缆",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "003038": {
+      "name": "鑫铂股份",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002200": {
+      "name": "交投生态",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002138": {
+      "name": "顺络电子",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603228": {
+      "name": "景旺电子",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600679": {
+      "name": "上海凤凰",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "601519": {
+      "name": "大智慧",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "003041": {
+      "name": "真爱美家",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "600481": {
+      "name": "双良节能",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603466": {
+      "name": "风语筑",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "000301": {
+      "name": "东方盛虹",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
@@ -3127,52 +2613,8 @@
       },
       "kdj_bonus": 0
     },
-    "603567": {
-      "name": "珍宝岛",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 26.45,
-        "d_now": 20.65,
-        "j_now": 38.04,
-        "k_prev": 14.67,
-        "d_prev": 17.75,
-        "j_prev": 8.5,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 78.77,
-        "d_now": 71.31,
-        "j_now": 93.68,
-        "k_prev": 75.85,
-        "d_prev": 67.59,
-        "j_prev": 92.36,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "000695": {
-      "name": "滨海能源",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 70.22,
-        "d_now": 73.59,
-        "j_now": 63.46,
-        "k_prev": 71.99,
-        "d_prev": 75.28,
-        "j_prev": 65.41,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603636": {
-      "name": "南威软件",
+    "002845": {
+      "name": "同兴达",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3184,122 +2626,8 @@
       },
       "kdj_bonus": 0
     },
-    "002463": {
-      "name": "沪电股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 41.96,
-        "d_now": 44.01,
-        "j_now": 37.85,
-        "k_prev": 46.94,
-        "d_prev": 45.04,
-        "j_prev": 50.72,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603045": {
-      "name": "福达合金",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 63.13,
-        "d_now": 53.61,
-        "j_now": 82.16,
-        "k_prev": 61.36,
-        "d_prev": 48.85,
-        "j_prev": 86.37,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603800": {
-      "name": "洪田股份",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 25.55,
-        "d_now": 27.28,
-        "j_now": 22.08,
-        "k_prev": 31.18,
-        "d_prev": 28.15,
-        "j_prev": 37.23,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603186": {
-      "name": "华正新材",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 51.01,
-        "d_now": 45.57,
-        "j_now": 61.9,
-        "k_prev": 54.02,
-        "d_prev": 42.85,
-        "j_prev": 76.36,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "600367": {
-      "name": "红星发展",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 38.71,
-        "d_now": 43.42,
-        "j_now": 29.31,
-        "k_prev": 48.07,
-        "d_prev": 45.77,
-        "j_prev": 52.68,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "600261": {
-      "name": "阳光照明",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 32.48,
-        "d_now": 30.31,
-        "j_now": 36.83,
-        "k_prev": 32.05,
-        "d_prev": 29.22,
-        "j_prev": 37.72,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "000725": {
-      "name": "京东方Ａ",
+    "603297": {
+      "name": "永新光学",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3311,8 +2639,8 @@
       },
       "kdj_bonus": 0
     },
-    "600058": {
-      "name": "五矿发展",
+    "003036": {
+      "name": "泰坦股份",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3324,8 +2652,8 @@
       },
       "kdj_bonus": 0
     },
-    "001239": {
-      "name": "永达股份",
+    "002199": {
+      "name": "东晶电子",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3337,8 +2665,8 @@
       },
       "kdj_bonus": 0
     },
-    "003020": {
-      "name": "立方制药",
+    "601995": {
+      "name": "中金公司",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3350,8 +2678,8 @@
       },
       "kdj_bonus": 0
     },
-    "600026": {
-      "name": "中远海能",
+    "600959": {
+      "name": "江苏有线",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3363,8 +2691,21 @@
       },
       "kdj_bonus": 0
     },
-    "605566": {
-      "name": "福莱蒽特",
+    "000620": {
+      "name": "盈新发展",
+      "source": "top200",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603639": {
+      "name": "海利尔",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3389,8 +2730,8 @@
       },
       "kdj_bonus": 0
     },
-    "600246": {
-      "name": "万通发展",
+    "600522": {
+      "name": "中天科技",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3402,8 +2743,8 @@
       },
       "kdj_bonus": 0
     },
-    "603033": {
-      "name": "三维股份",
+    "001381": {
+      "name": "皇冠新材",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3415,8 +2756,8 @@
       },
       "kdj_bonus": 0
     },
-    "600215": {
-      "name": "派斯林",
+    "605255": {
+      "name": "天普股份",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3428,8 +2769,8 @@
       },
       "kdj_bonus": 0
     },
-    "600851": {
-      "name": "海欣股份",
+    "600287": {
+      "name": "苏豪时尚",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3441,8 +2782,8 @@
       },
       "kdj_bonus": 0
     },
-    "600549": {
-      "name": "厦门钨业",
+    "603175": {
+      "name": "超颖电子",
       "source": "top200",
       "kdj_5m": {
         "meets": false,
@@ -3454,151 +2795,8 @@
       },
       "kdj_bonus": 0
     },
-    "001335": {
-      "name": "信凯科技",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603989": {
-      "name": "艾华集团",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002584": {
-      "name": "西陇科学",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603161": {
-      "name": "科华控股",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603686": {
-      "name": "福龙马",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "000338": {
-      "name": "潍柴动力",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002273": {
-      "name": "水晶光电",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002543": {
-      "name": "万和电气",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603176": {
-      "name": "汇通集团",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002795": {
-      "name": "永和智控",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002487": {
-      "name": "大金重工",
-      "source": "top200",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002418": {
-      "name": "康盛股份",
+    "600667": {
+      "name": "太极实业",
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
@@ -3606,37 +2804,38 @@
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 76.07,
-        "d_now": 67.73,
-        "j_now": 92.74,
-        "k_prev": 75.64,
-        "d_prev": 63.56,
-        "j_prev": 99.79,
-        "time": "2026-12-21 15:00"
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
-    "002848": {
-      "name": "高斯贝尔",
-      "source": "top200",
+    "002165": {
+      "name": "红 宝 丽",
+      "source": "tracked",
       "kdj_5m": {
         "meets": false,
         "error": "K线获取失败"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 73.87,
-        "d_now": 70.25,
-        "j_now": 81.09,
-        "k_prev": 73.3,
-        "d_prev": 68.44,
-        "j_prev": 83.01,
-        "time": "2026-12-21 15:00"
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
-    "600667": {
-      "name": "太极实业",
+    "600176": {
+      "name": "中国巨石",
+      "source": "tracked",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002436": {
+      "name": "兴森科技",
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
@@ -3657,32 +2856,20 @@
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 51.32,
-        "d_now": 49.64,
-        "j_now": 54.69,
-        "k_prev": 52.3,
-        "d_prev": 48.8,
-        "j_prev": 59.3,
-        "time": "2026-12-21 15:00"
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
-    "603269": {
-      "name": "海鸥股份",
-      "source": "top200",
+    "002418": {
+      "name": "康盛股份",
+      "source": "tracked",
       "kdj_5m": {
         "meets": false,
         "error": "K线获取失败"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 62.67,
-        "d_now": 59.41,
-        "j_now": 69.18,
-        "k_prev": 63.44,
-        "d_prev": 57.78,
-        "j_prev": 74.76,
-        "time": "2026-12-21 15:00"
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
@@ -3691,23 +2878,11 @@
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
-        "k_now": 59.52,
-        "d_now": 48.79,
-        "j_now": 80.96,
-        "k_prev": 55.94,
-        "d_prev": 43.43,
-        "j_prev": 80.96,
-        "time": "2026-12-21 14:35"
+        "error": "K线获取失败"
       },
       "kdj_30m": {
         "meets": false,
-        "k_now": 59.22,
-        "d_now": 56.6,
-        "j_now": 64.47,
-        "k_prev": 59.94,
-        "d_prev": 55.28,
-        "j_prev": 69.25,
-        "time": "2026-12-21 15:00"
+        "error": "K线获取失败"
       },
       "kdj_bonus": 0
     },
@@ -3716,56 +2891,6 @@
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
-        "k_now": 40.01,
-        "d_now": 33.87,
-        "j_now": 52.3,
-        "k_prev": 39.19,
-        "d_prev": 30.8,
-        "j_prev": 55.97,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 45.36,
-        "d_now": 47.34,
-        "j_now": 41.41,
-        "k_prev": 47.89,
-        "d_prev": 48.33,
-        "j_prev": 47.02,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002436": {
-      "name": "兴森科技",
-      "source": "tracked",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 24.74,
-        "d_now": 29.53,
-        "j_now": 15.17,
-        "k_prev": 31.56,
-        "d_prev": 31.92,
-        "j_prev": 30.83,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "k_now": 23.25,
-        "d_now": 24.26,
-        "j_now": 21.21,
-        "k_prev": 23.76,
-        "d_prev": 24.77,
-        "j_prev": 21.72,
-        "time": "2026-12-21 15:00"
-      },
-      "kdj_bonus": 0
-    },
-    "002165": {
-      "name": "红 宝 丽",
-      "source": "tracked",
-      "kdj_5m": {
-        "meets": false,
         "error": "K线获取失败"
       },
       "kdj_30m": {
@@ -3774,94 +2899,12 @@
       },
       "kdj_bonus": 0
     },
-    "600584": {
-      "name": "长电科技",
+    "601133": {
+      "name": "柏诚股份",
       "source": "tracked",
       "kdj_5m": {
-        "meets": false,
-        "k_now": 44.7,
-        "d_now": 44.86,
-        "j_now": 44.36,
-        "k_prev": 44.32,
-        "d_prev": 44.95,
-        "j_prev": 43.06,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
         "meets": false,
         "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "601616": {
-      "name": "广电电气",
-      "source": "tracked",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 45.21,
-        "d_now": 43.8,
-        "j_now": 48.02,
-        "k_prev": 42.81,
-        "d_prev": 43.1,
-        "j_prev": 42.23,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603268": {
-      "name": "松发股份",
-      "source": "tracked",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 16.77,
-        "d_now": 22.89,
-        "j_now": 4.53,
-        "k_prev": 19.6,
-        "d_prev": 25.95,
-        "j_prev": 6.9,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "000839": {
-      "name": "国安股份",
-      "source": "tracked",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 88.86,
-        "d_now": 76.14,
-        "j_now": 114.3,
-        "k_prev": 83.28,
-        "d_prev": 69.78,
-        "j_prev": 110.3,
-        "time": "2026-12-21 14:35"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "603813": {
-      "name": "原尚股份",
-      "source": "tracked",
-      "kdj_5m": {
-        "meets": false,
-        "k_now": 54.68,
-        "d_now": 47.4,
-        "j_now": 69.24,
-        "k_prev": 55.55,
-        "d_prev": 43.76,
-        "j_prev": 79.13,
-        "time": "2026-12-21 14:35"
       },
       "kdj_30m": {
         "meets": false,
@@ -3874,13 +2917,7 @@
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
-        "k_now": 9.94,
-        "d_now": 18.39,
-        "j_now": -6.96,
-        "k_prev": 14.91,
-        "d_prev": 22.61,
-        "j_prev": -0.5,
-        "time": "2026-12-21 14:35"
+        "error": "K线获取失败"
       },
       "kdj_30m": {
         "meets": false,
@@ -3888,8 +2925,8 @@
       },
       "kdj_bonus": 0
     },
-    "601133": {
-      "name": "柏诚股份",
+    "601616": {
+      "name": "广电电气",
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
@@ -3914,8 +2951,47 @@
       },
       "kdj_bonus": 0
     },
+    "600584": {
+      "name": "长电科技",
+      "source": "tracked",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603813": {
+      "name": "原尚股份",
+      "source": "tracked",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
     "002367": {
       "name": "康力电梯",
+      "source": "tracked",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "603268": {
+      "name": "松发股份",
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
@@ -3940,6 +3016,19 @@
       },
       "kdj_bonus": 0
     },
+    "000839": {
+      "name": "国安股份",
+      "source": "tracked",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
     "605588": {
       "name": "冠石科技",
       "source": "tracked",
@@ -3953,21 +3042,8 @@
       },
       "kdj_bonus": 0
     },
-    "603650": {
-      "name": "彤程新材",
-      "source": "tracked",
-      "kdj_5m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_30m": {
-        "meets": false,
-        "error": "K线获取失败"
-      },
-      "kdj_bonus": 0
-    },
-    "002745": {
-      "name": "木林森",
+    "002989": {
+      "name": "中天精装",
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
@@ -3992,8 +3068,8 @@
       },
       "kdj_bonus": 0
     },
-    "603985": {
-      "name": "恒润股份",
+    "603005": {
+      "name": "晶方科技",
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
@@ -4018,8 +3094,21 @@
       },
       "kdj_bonus": 0
     },
-    "603005": {
-      "name": "晶方科技",
+    "002463": {
+      "name": "沪电股份",
+      "source": "tracked",
+      "kdj_5m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_30m": {
+        "meets": false,
+        "error": "K线获取失败"
+      },
+      "kdj_bonus": 0
+    },
+    "002745": {
+      "name": "木林森",
       "source": "tracked",
       "kdj_5m": {
         "meets": false,
