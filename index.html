@@ -4334,7 +4334,7 @@ function renderStats() {
     else if (chg < 0) downCount++;
   });
 
-  const html = `
+  const upDownHtml = `
     <div class="stat-mini red ${activeStatFilter === 'up' ? 'active' : ''}" onclick="setStatFilter('up')">
       <div class="stat-mini-label">上涨</div>
       <div class="stat-mini-value red">${upCount}</div>
@@ -4342,13 +4342,12 @@ function renderStats() {
     <div class="stat-mini green ${activeStatFilter === 'down' ? 'active' : ''}" onclick="setStatFilter('down')">
       <div class="stat-mini-label">下跌</div>
       <div class="stat-mini-value green">${downCount}</div>
-    </div>
-    ${renderMultiKdTiles()}
-    ${renderRealtimeTiles()}
-  `;
-  document.getElementById('statsRow').innerHTML = html;
+    </div>`;
+  const tilesHtml = `${renderMultiKdTiles()}${renderRealtimeTiles()}`;
+  document.getElementById('statsRow').innerHTML = upDownHtml + tilesHtml;
+  // ★ 2026-12-23：金叉池页不显示「上涨/下跌」两块，只显示大盘多周期瓦片
   var wlRow = document.getElementById('wlStatsRow');
-  if (wlRow) wlRow.innerHTML = html;
+  if (wlRow) wlRow.innerHTML = tilesHtml;
 }
 
 // ============================================
