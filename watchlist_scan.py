@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """金叉候选池每日全盘扫描
-收录: 周K与日K各自满足「刚金叉(最近2根内K上穿D)」或「K上行且K≤50」
-移出: 已收录但周K开始下跌(本周K < 上周K) 或 沦为ST/退市整理
+收录: 周K与日K**同时**满足「刚金叉(最近2根内K上穿D)」或「K上行且K≤50」(两周期方向一致, 禁周K朝上但日K下跌)
+移出: 已收录但周K开始下跌 或 日K开始下跌(本周K < 上周K) 或 沦为ST/退市整理
 范围: 主板 sh60/sz00, 剔ST/退市
 产物: docs/watchlist.json + deploy/watchlist.json, 经 push_files_api 推远端
 交易日校验: 最后日K日期 != 今天 -> 跳过
@@ -105,6 +105,8 @@ def analyze(code):
     ma5_up = ma5 is not None and c0 >= ma5
     ma5_touch = ma5 is not None and lo0 <= ma5 <= hi0
     ma5_ok = ma5_up or ma5_touch
+    # ★ 2026-12-23 用户拍板：周K与日K各自须「刚金叉或朝上」(本就要求方向不跌)，
+    #   并靠移出端「日K下跌即剔」杜绝周K朝上但日K在跌的背离票滞留
     ok_d = dc is not None or (dup and dk <= LIMIT_K)
     ok_w = wc is not None or (wup and kw <= LIMIT_K)
     ok_t = turn is not None and turn >= TURNOVER_LO
@@ -177,6 +179,8 @@ def main():
             continue
         if r['kw'] < r['kwp']:
             removed.append((c, nm, f"周K下跌 {r['kwp']}→{r['kw']}")); continue
+        if r['dk'] < r['dkp']:
+            removed.append((c, nm, f"日K下跌 {r['dkp']}→{r['dk']}")); continue
         if r['turn'] is not None and r['turn'] < TURNOVER_LO:
             removed.append((c, nm, f"换手不足 {r['turn']}%<{TURNOVER_LO}%")); continue
         if r['vr'] is not None and r['vr'] < VOLRATIO_LO:
@@ -199,7 +203,7 @@ def main():
     stocks = sorted(kept.values(), key=lambda s: (-100 if s.get('kw',99) < s.get('kwp',99) else 0, s.get('kw', 99)))
     # 简单按 kw 升序即可（页面上再按30分K排）
     stocks = sorted(kept.values(), key=lambda s: s.get('kw', 99))
-    out = {'ts': now, 'rule': '收录=周K与日K各自满足「最近2根内K上穿D」或「K上行且K≤50」且换手率≥2%且量比≥1且站上或触碰5日线且总市值50-200亿; 移出=周K开始下跌/换手不足2%/量比不足1/跌破5日线/市值越界/ST; 范围=主板60/00剔ST',
+    out = {'ts': now, 'rule': '收录=周K与日K同时满足「最近2根内K上穿D」或「K上行且K≤50」(两周期同向上行,禁周K上/日K跌)且换手率≥2%且量比≥1且站上或触碰5日线且总市值50-200亿; 移出=周K下跌/日K下跌/换手不足2%/量比不足1/跌破5日线/市值越界/ST; 范围=主板60/00剔ST',
            'count': len(stocks), 'stocks': stocks}
     for p in ('docs/watchlist.json', 'deploy/watchlist.json'):
         json.dump(out, open(os.path.join(BASE, p), 'w'), ensure_ascii=False, indent=1)
