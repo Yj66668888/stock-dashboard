@@ -5647,7 +5647,7 @@ function wlRender() {
   var body = document.getElementById('wlBody');
   if (!d) { body.innerHTML = '<tr><td colspan="13" style="text-align:center;color:#f85149">watchlist.json 加载失败</td></tr>'; return; }
   var stocks = d.stocks || [];
-  // ★ 两级到位: 30分K<20(金顶,最高优先) / 60分K<20(蓝标,次优先) / 其余
+  // ★ 两级置顶排序: 30分K<20(金顶,最高优先) / 60分K<20(蓝标,次优先) / 其余
   var hit = [], hit60 = [], rest = [];
   stocks.forEach(function(st) {
     var k30 = WL_STATE.k30[st.code], k60 = WL_STATE.k60[st.code];
@@ -5661,15 +5661,20 @@ function wlRender() {
     var ka = WL_STATE.k30[a.code], kb = WL_STATE.k30[b.code];
     return (ka ? ka.k : (a.kw != null ? a.kw : 99)) - (kb ? kb.k : (b.kw != null ? b.kw : 99));
   });
+  // ★ 2026-12-23：各周期到位独立统计(各自 K<20)，均可点击筛选
+  var byK = function(p) { return stocks.filter(function(s) { var k = WL_STATE[p][s.code]; return k && k.k < 20; }); };
+  var a30 = byK('k30'), a60 = byK('k60'), a15 = byK('k15'), a5 = byK('k5');
   var ncross = stocks.filter(function(s) { var k = WL_STATE.k30[s.code]; return k && k.cross === '金叉'; }).length;
   var f = WL_STATE.filter;
-  var rows = (f === 'hit') ? hit : (f === 'hit60') ? hit60 : (f === 'cross'
+  var rows = (f === 'hit') ? a30 : (f === 'hit60') ? a60 : (f === 'hit15') ? a15 : (f === 'hit5') ? a5 : (f === 'cross'
     ? stocks.filter(function(s) { var k = WL_STATE.k30[s.code]; return k && k.cross === '金叉'; })
     : hit.concat(hit60, rest));
   document.getElementById('wlSum').innerHTML =
     '<div class="wl-chip' + (!f ? ' on' : '') + '" onclick="wlSetFilter(\'\')">池内 <b>' + stocks.length + '</b> 只</div>' +
-    '<div class="wl-chip' + (f === 'hit' ? ' on' : '') + '" onclick="wlSetFilter(\'hit\')" title="点击只看30分K<20的票">★ 30分K到位 <b>' + hit.length + '</b> 只' + (hit.length ? '（置顶）' : '') + '</div>' +
-    '<div class="wl-chip' + (f === 'hit60' ? ' on' : '') + '" onclick="wlSetFilter(\'hit60\')" title="点击只看60分K&lt;20的票(60分到位)">60分K到位 <b>' + hit60.length + '</b> 只' + (hit60.length ? '（次置顶）' : '') + '</div>' +
+    '<div class="wl-chip' + (f === 'hit' ? ' on' : '') + '" onclick="wlSetFilter(\'hit\')" title="点击只看30分K<20的票">★ 30分到位 <b>' + a30.length + '</b> 只</div>' +
+    '<div class="wl-chip' + (f === 'hit60' ? ' on' : '') + '" onclick="wlSetFilter(\'hit60\')" title="点击只看60分K&lt;20的票">60分到位 <b>' + a60.length + '</b> 只</div>' +
+    '<div class="wl-chip' + (f === 'hit15' ? ' on' : '') + '" onclick="wlSetFilter(\'hit15\')" title="点击只看15分K&lt;20的票">15分到位 <b>' + a15.length + '</b> 只</div>' +
+    '<div class="wl-chip' + (f === 'hit5' ? ' on' : '') + '" onclick="wlSetFilter(\'hit5\')" title="点击只看5分K&lt;20的票">5分到位 <b>' + a5.length + '</b> 只</div>' +
     '<div class="wl-chip' + (f === 'cross' ? ' on' : '') + '" onclick="wlSetFilter(\'cross\')" title="点击只看30分K刚金叉的票">30分K金叉 <b>' + ncross + '</b> 只</div>' +
     '<div class="wl-chip" onclick="wlLoadMore()" title="池子大时分批拉K线，点此加载下一批">' +
       'K线已载 <b>' + WL_STATE.kLoaded + '/' + stocks.length + '</b> 只 · 点此+' + WL_STATE.kLimit + '</div>' +
