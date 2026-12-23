@@ -105,10 +105,10 @@ def analyze(code):
     ma5_up = ma5 is not None and c0 >= ma5
     ma5_touch = ma5 is not None and lo0 <= ma5 <= hi0
     ma5_ok = ma5_up or ma5_touch
-    # ★ 2026-12-23 用户拍板：周K与日K各自须「刚金叉或朝上」(本就要求方向不跌)，
-    #   并靠移出端「日K下跌即剔」杜绝周K朝上但日K在跌的背离票滞留
-    ok_d = dc is not None or (dup and dk <= LIMIT_K)
-    ok_w = wc is not None or (wup and kw <= LIMIT_K)
+    # ★ 2026-12-23 二次收紧：周K与日K必须同时「朝上」(dup/wup 为硬前提)，
+    #   再叠「刚金叉 或 K≤50」；杜绝「刚金叉但已掉头向下」的票混入(如 dc=1 却 dk<dkp)
+    ok_d = dup and (dc is not None or dk <= LIMIT_K)
+    ok_w = wup and (wc is not None or kw <= LIMIT_K)
     ok_t = turn is not None and turn >= TURNOVER_LO
     ok_v = vr is not None and vr >= VOLRATIO_LO
     # ★ 总市值门（2026-12-02）：50亿-200亿之间
@@ -225,7 +225,7 @@ def main():
     stocks = sorted(kept.values(), key=lambda s: s.get('kw', 99))
     got = inject_main_net(stocks)   # ★ 注入当日主力净流入(万元)
     print(f'主力净流入注入 {got}/{len(stocks)} 只', flush=True)
-    out = {'ts': now, 'rule': '收录=周K与日K同时满足「最近2根内K上穿D」或「K上行且K≤50」(两周期同向上行,禁周K上/日K跌)且换手率≥2%且量比≥1且站上或触碰5日线且总市值50-200亿; 移出=周K下跌/日K下跌/换手不足2%/量比不足1/跌破5日线/市值越界/ST; 范围=主板60/00剔ST',
+    out = {'ts': now, 'rule': '收录=周K与日K同时满足「最近2根内K上穿D」或「K上行且K≤50」(两周期须同时朝上dup/wup,再叠刚金叉或K≤50,禁任一周期向下)且换手率≥2%且量比≥1且站上或触碰5日线且总市值50-200亿; 移出=周K下跌/日K下跌/换手不足2%/量比不足1/跌破5日线/市值越界/ST; 范围=主板60/00剔ST',
            'count': len(stocks), 'stocks': stocks}
     for p in ('docs/watchlist.json', 'deploy/watchlist.json'):
         json.dump(out, open(os.path.join(BASE, p), 'w'), ensure_ascii=False, indent=1)
