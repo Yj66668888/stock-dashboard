@@ -86,6 +86,14 @@ def analyze(code):
     bd = fetch_bars(code, 'day'); bw = fetch_bars(code, 'week')
     if not bd or len(bd) < 60 or not bw or len(bw) < 15:
         return None
+    # ★ 2026-12-23 退市/长期停牌防线：最后日K距今天>7天视为已退市/停牌，不收录不保留
+    #   (静态股票缓存含已退市票如华北高速2017/营口港2021，老K线仍有几百根，须靠新鲜度拦截)
+    from datetime import date
+    try:
+        if (date.today() - date.fromisoformat(bd[-1][0])).days > 7:
+            return None
+    except (ValueError, TypeError):
+        return None
     KD, DD = kdj(bd); KW, DW = kdj(bw)
     dc = cross_ago(KD, DD); wc = cross_ago(KW, DW)
     dk, dkp = KD[-1], KD[-2]; kw, kwp = KW[-1], KW[-2]
