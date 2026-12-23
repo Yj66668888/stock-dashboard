@@ -1228,6 +1228,9 @@
     #page-watchlist .wl-mobile-wrap .mc-phase.phase-hit30 { background: rgba(227,179,65,0.18); color: #e3b341; }
     #page-watchlist .wl-mobile-wrap .mc-phase.phase-hit60 { background: rgba(88,166,255,0.15); color: #58a6ff; }
     #page-watchlist .wl-mobile-wrap .mc-phase.phase-cross { background: rgba(248,81,73,0.18); color: #f85149; }
+    #page-watchlist .wl-mobile-wrap .mc-phase.phase-hit15 { background: rgba(188,140,255,0.16); color: #bc8cff; }
+    #page-watchlist .wl-mobile-wrap .mc-phase.phase-hit5 { background: rgba(57,197,207,0.15); color: #39c5cf; }
+    #page-watchlist .wl-mobile-wrap .mc-info-val small.blue { color: #58a6ff; font-weight: 600; }
   </style>
   <!-- 大盘瓦片同步（2026-12-23：与仪表盘同款，复用 renderIndexBanner/renderStats，零额外请求） -->
   <div class="index-banner idle" id="wlIndexBanner">
@@ -5633,13 +5636,14 @@ function wlResonance(st) {
 // 分钟K单元格：K值+状态标记，K<20 金色（到位）
 function wlKCell(k, is60) {
   if (!k) return '<span style="color:#484f58">…</span>';
-  // ★ 60分到位用蓝色字区分30分金色
+  // ★ 60分到位用蓝色字区分30分金色；各周期K<20都标「到位」
   var kc = k.k < 20 ? (is60 ? 'wl-hit60-text' : 'wl-gold') : '';
+  var hitTxt = k.k < 20 ? ' <span class="' + (is60 ? 'wl-hit60-text' : 'wl-gold') + '" style="font-size:10px">到位</span>' : '';
   var crossTxt = k.cross === '金叉' ? ' <span class="wl-gold">↑金叉</span>'
     : k.cross === '上升' ? ' <span class="wl-upc">↑</span>'
     : k.cross === '死叉' ? ' <span class="wl-dnc">↓死叉</span>'
     : k.cross === '下降' ? ' <span class="wl-dnc">↓</span>' : '';
-  return '<span class="' + kc + '">' + k.k.toFixed(1) + '</span>' + crossTxt;
+  return '<span class="' + kc + '">' + k.k.toFixed(1) + '</span>' + hitTxt + crossTxt;
 }
 
 function wlRender() {
@@ -5685,10 +5689,11 @@ function wlRender() {
     var q = WL_STATE.q[st.code];
     var chg = q ? q.chg : null;
     var kc = k30 && k30.k < 20 ? 'wl-gold' : '';
-    var crossTxt = k30 ? (k30.cross === '金叉' ? ' <span class="wl-gold">↑金叉</span>'
+    var crossTxt = k30 ? ((k30.k < 20 ? ' <span class="wl-gold" style="font-size:10px">到位</span>' : '') +
+      (k30.cross === '金叉' ? ' <span class="wl-gold">↑金叉</span>'
       : k30.cross === '上升' ? ' <span class="wl-upc">↑</span>'
       : k30.cross === '死叉' ? ' <span class="wl-dnc">↓死叉</span>'
-      : k30.cross === '下降' ? ' <span class="wl-dnc">↓</span>' : '') : '';
+      : k30.cross === '下降' ? ' <span class="wl-dnc">↓</span>' : '')) : '';
     var dup = (st.dup != null) ? st.dup : (st.dkp != null && st.dk != null ? st.dk > st.dkp : false);
     // 量价：量比 + 放/缩量标记
     var vqHtml = '—';
@@ -5726,7 +5731,8 @@ function wlRender() {
   function mCell(k, is60) {
     if (!k) return '<span class="mc-info-val">…</span>';
     var kc = k.k < 20 ? (is60 ? 'blue' : 'gold') : '';
-    var tag = k.cross === '金叉' ? '<small class="gold">↑金叉</small>' : k.cross === '上升' ? '<small>↑</small>' : k.cross === '下降' ? '<small>↓</small>' : '';
+    var tag = k.k < 20 ? '<small class="' + (is60 ? 'blue' : 'gold') + '">到位</small>'
+      : k.cross === '金叉' ? '<small class="gold">↑金叉</small>' : k.cross === '上升' ? '<small>↑</small>' : k.cross === '下降' ? '<small>↓</small>' : '';
     return '<span class="mc-info-val ' + kc + '">' + k.k.toFixed(0) + '</span>' + tag;
   }
   var mBody = document.getElementById('wlMobileBody');
@@ -5739,11 +5745,13 @@ function wlRender() {
       var chg = q ? q.chg : null;
       var chgCls = chg == null ? 'flat' : chg > 0 ? 'up' : chg < 0 ? 'down' : 'flat';
       var chgStr = chg == null ? '--' : (chg > 0 ? '+' : '') + chg.toFixed(2) + '%';
-      // 状态徽章（对齐仪表盘 mc-phase 多标签风格）
+      // 状态徽章（2026-12-23：每个到位周期各自显示，30/60/15/5分互不排斥）
       var phaseHtml = '';
-      if (isHit) phaseHtml = '<span class="mc-phase phase-hit30">★30分到位</span>';
-      else if (isHit60) phaseHtml = '<span class="mc-phase phase-hit60">60分到位</span>';
-      else if ((k30 && k30.cross === '金叉') || (k15 && k15.cross === '金叉')) phaseHtml = '<span class="mc-phase phase-cross">↑金叉</span>';
+      if (k30 && k30.k < 20) phaseHtml += '<span class="mc-phase phase-hit30">★30分到位</span>';
+      if (k60 && k60.k < 20) phaseHtml += '<span class="mc-phase phase-hit60">60分到位</span>';
+      if (k15 && k15.k < 20) phaseHtml += '<span class="mc-phase phase-hit15">15分到位</span>';
+      if (k5 && k5.k < 20) phaseHtml += '<span class="mc-phase phase-hit5">5分到位</span>';
+      if (!phaseHtml && ((k30 && k30.cross === '金叉') || (k15 && k15.cross === '金叉'))) phaseHtml = '<span class="mc-phase phase-cross">↑金叉</span>';
       // 主力资金（万元/亿自适应，净流入红/净流出绿）：实时WL_STATE.flow优先，回退服务端注入st.mainNet(万元)
       var fl = WL_STATE.flow[st.code];
       var wan = (fl && fl.net != null) ? (fl.net / 1e4)
