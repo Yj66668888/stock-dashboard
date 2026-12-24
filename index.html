@@ -7759,7 +7759,7 @@ function renderDataVersion() {
 // 30分K/60分K: fetchKline(klt=30/60) 腾讯实时 → calcKDJ；K<20 到位(30分金顶/60分蓝标)
 // 行情: qt.gtimg.cn JSONP 批量（60只/批）
 // ============================================
-var WL_STATE = { data: null, k5: {}, k15: {}, k30: {}, k60: {}, dl: {}, q: {}, flow: {}, filter: '', busy: false, timer: null, kLimit: 120, kLoaded: 0, quoteTs: null, flowTs: null }; // kLimit=首批拉K只数(池子破千防卡顿), quoteTs/flowTs=数据时间戳(2026-12)
+var WL_STATE = { data: null, k5: {}, k15: {}, k30: {}, k60: {}, kDay: {}, dl: {}, q: {}, flow: {}, filter: '', busy: false, timer: null, kLimit: 120, kLoaded: 0, quoteTs: null, flowTs: null }; // kLimit=首批拉K只数(池子破千防卡顿), quoteTs/flowTs=数据时间戳(2026-12)
 
 function wlSecid(code) { return (code.indexOf('sh') === 0 ? '1.' : '0.') + code.slice(2); }
 
@@ -7798,9 +7798,9 @@ function wlFetchK(stocks, onDone, onlyNew) {
     var guard = setTimeout(function(){ if(!settled){ settled=true; fin++; if(fin===total) finish(); else worker(); } }, 8000);
     function finish(){ clearTimeout(guard); WL_STATE.kLoaded = onlyNew ? (start+total) : WL_STATE.kLimit; onDone(r5, r15, r30, r60); }
     Promise.all([5, 15, 30, 60, 101].map(function(klt) {
-      return fetchKline(secid, klt, klt === 101 ? 2 : 120).then(function(d) {
+      return fetchKline(secid, klt, 120).then(function(d) {
         var kl = d ? ((d.data && d.data.klines) || d.klines || null) : null;
-        if (klt === 101) return kl;   // 日线只拉2根：直接回传K线串（昨低/今低用，2026-11-22）
+        if (klt === 101) return kl;   // 日线拉120根：算实时日KDJ + 昨低/今低（2026-12-24）
         return kl ? calcKDJ(kl, 9) : null;
       }).catch(function() { return null; });
     })).then(function(r) {
@@ -7813,6 +7813,16 @@ function wlFetchK(stocks, onDone, onlyNew) {
           WL_STATE.dl[st.code] = {
             prevLow: parseFloat(r[4][r[4].length - 2].split(',')[4]),
             lastLow: parseFloat(r[4][r[4].length - 1].split(',')[4])
+          };
+        } catch (e) {}
+        // ★ 2026-12-24：日K走势实时化——盘中拉120根日线算KDJ(9,3,3)，
+        //   覆盖扫描注入的 st.dk/st.dkp 静态值，让日K数值与↑/↓方向随最新日K动态更新
+        try {
+          var dkCur = calcKDJ(r[4], 9), dkPrev = calcKDJ(r[4].slice(0, -1), 9);
+          if (dkCur) WL_STATE.kDay[st.code] = {
+            k: dkCur.k, d: dkCur.d, cross: dkCur.cross,
+            dc: dkCur.cross === '金叉' ? 0 : null,
+            up: dkPrev ? dkCur.k > dkPrev.k : false
           };
         } catch (e) {}
       }
@@ -8012,7 +8022,7 @@ function wlRender() {
     '<div class="wl-chip' + (f === 'cross' ? ' on' : '') + '" onclick="wlSetFilter(\'cross\')" title="点击只看30分K刚金叉的票">30分K金叉 <b>' + ncross + '</b> 只</div>' +
     '<div class="wl-chip" onclick="wlLoadMore()" title="池子大时分批拉K线，点此加载下一批">' +
       'K线已载 <b>' + WL_STATE.kLoaded + '/' + stocks.length + '</b> 只 · 点此+' + WL_STATE.kLimit + '</div>' +
-    '<div class="wl-chip" style="cursor:default" title="行情/5-15-30-60分K为页面每60秒实时拉取；接口抖动时保留上次值">' +
+    '<div class="wl-chip" style="cursor:default" title="行情/日K/5-15-30-60分K为页面每60秒实时拉取；接口抖动时保留上次值">' +
       '行情/K线 ' + (WL_STATE.quoteTs ? new Date(WL_STATE.quoteTs).toTimeString().slice(0,8) : '--:--:--') + '</div>';
   function row(st, isHit, isHit60) {
     var k30 = WL_STATE.k30[st.code];
@@ -8024,7 +8034,8 @@ function wlRender() {
       : k30.cross === '上升' ? ' <span class="wl-upc">↑</span>'
       : k30.cross === '死叉' ? ' <span class="wl-dnc">↓死叉</span>'
       : k30.cross === '下降' ? ' <span class="wl-dnc">↓</span>' : '')) : '';
-    var dup = (st.dup != null) ? st.dup : (st.dkp != null && st.dk != null ? st.dk > st.dkp : false);
+    var kdDay = WL_STATE.kDay[st.code];
+    var dup = kdDay ? kdDay.up : ((st.dup != null) ? st.dup : (st.dkp != null && st.dk != null ? st.dk > st.dkp : false));
     // 量价：量比 + 放/缩量标记
     var vqHtml = '—';
     if (q && q.vr != null) {
@@ -8042,7 +8053,7 @@ function wlRender() {
     return '<tr class="' + (isHit ? 'wl-hit' : isHit60 ? 'wl-hit60' : '') + '">' +
       '<td title="收录 ' + (st.added || '') + '">' + (isHit ? '<span class="wl-hit-mark">★</span> ' : isHit60 ? '<span style="color:#58a6ff;font-size:12px">★</span> ' : '') + '<b>' + st.name + '</b> <span style="color:#6e7681">' + st.code.slice(2) + '</span></td>' +
       '<td>' + (st.kw != null ? st.kw.toFixed(1) : '—') + ' ' + wlStTag(st.wc, st.wup) + '</td>' +
-      '<td>' + (st.dk != null ? st.dk.toFixed(1) : '—') + ' ' + wlStTag(st.dc, dup) + '</td>' +
+      '<td>' + ((kdDay ? kdDay.k : st.dk) != null ? (kdDay ? kdDay.k : st.dk).toFixed(1) : '—') + ' ' + wlStTag(kdDay ? kdDay.dc : st.dc, dup) + '</td>' +
       '<td class="' + (WL_STATE.k60[st.code] && WL_STATE.k60[st.code].k < 20 ? 'wl-k30 ' : '') + '">' + wlKCell(WL_STATE.k60[st.code], true) + '</td>' +
       '<td class="wl-k30 ' + kc + '">' + (k30 ? k30.k.toFixed(1) + crossTxt : wlKCell(null)) + '</td>' +
       '<td>' + wlKCell(WL_STATE.k15[st.code]) + '</td>' +
@@ -8071,7 +8082,8 @@ function wlRender() {
       var q = WL_STATE.q[st.code];
       var k30 = WL_STATE.k30[st.code], k60 = WL_STATE.k60[st.code], k15 = WL_STATE.k15[st.code], k5 = WL_STATE.k5[st.code];
       var isHit = k30 && k30.k < 20, isHit60 = k60 && k60.k < 20 && !isHit;
-      var dup = (st.dup != null) ? st.dup : (st.dkp != null && st.dk != null ? st.dk > st.dkp : false);
+      var kdDay = WL_STATE.kDay[st.code];
+    var dup = kdDay ? kdDay.up : ((st.dup != null) ? st.dup : (st.dkp != null && st.dk != null ? st.dk > st.dkp : false));
       var chg = q ? q.chg : null;
       var chgCls = chg == null ? 'flat' : chg > 0 ? 'up' : chg < 0 ? 'down' : 'flat';
       var chgStr = chg == null ? '--' : (chg > 0 ? '+' : '') + chg.toFixed(2) + '%';
@@ -8105,7 +8117,7 @@ function wlRender() {
           '<span class="mc-chg ' + chgCls + '">' + chgStr + '</span>' +
         '</div>' +
         '<div class="mc-info">' +
-          '<span class="mc-info-item"><span class="mc-info-label">日K</span><span class="mc-info-val">' + (st.dk != null ? st.dk.toFixed(0) + (dup ? '<small>↑</small>' : '<small>↓</small>') : '—') + '</span></span>' +
+          '<span class="mc-info-item"><span class="mc-info-label">日K</span><span class="mc-info-val">' + ((kdDay ? kdDay.k : st.dk) != null ? (kdDay ? kdDay.k : st.dk).toFixed(0) + (dup ? '<small>↑</small>' : '<small>↓</small>') : '—') + '</span></span>' +
           '<span class="mc-info-item"><span class="mc-info-label">60分</span>' + mCell(k60, true) + '</span>' +
           '<span class="mc-info-item"><span class="mc-info-label">30分</span>' + mCell(k30) + '</span>' +
           '<span class="mc-info-item"><span class="mc-info-label">15分</span>' + mCell(k15) + '</span>' +
