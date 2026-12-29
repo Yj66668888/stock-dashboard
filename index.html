@@ -1368,13 +1368,18 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=26低位无追高）｜综合·独立走势",
     "healthScore": 62.7,
-    "preBreakoutScore": 15,
+    "preBreakoutScore": 20,
     "preBreakoutPhase": "building_base",
     "preBreakoutSignals": [
       {
         "signal": "底背离",
         "score": 15,
         "detail": "类背离: 价持平, K回升25.6->35.6"
+      },
+      {
+        "signal": "资金反转",
+        "score": 5,
+        "detail": "流出减速"
       }
     ],
     "kd30_k": 61.7,
@@ -1411,7 +1416,7 @@ const STOCKS = [
     "supportDist": 5.3,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "building",
-    "preLaunchScore": 15,
+    "preLaunchScore": 20,
     "phase": "building"
   },
   {
@@ -1443,9 +1448,25 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=21低位无追高）｜综合·独立走势",
     "healthScore": 60.7,
-    "preBreakoutScore": 0,
-    "preBreakoutPhase": "weak",
-    "preBreakoutSignals": [],
+    "preBreakoutScore": 35,
+    "preBreakoutPhase": "approaching_breakout",
+    "preBreakoutSignals": [
+      {
+        "signal": "底背离",
+        "score": 14,
+        "detail": "底背离: 价10.30->10.21, K20.1->21.7"
+      },
+      {
+        "signal": "缩量止跌",
+        "score": 16,
+        "detail": "量微缩(比0.8), 3日跌-4.6%但今日企稳+0.0%, 量逐日递减"
+      },
+      {
+        "signal": "资金反转",
+        "score": 5,
+        "detail": "流出减速"
+      }
+    ],
     "kd30_k": 55.14,
     "kd30_d": 49.94,
     "kd30_cross": "上升",
@@ -1479,9 +1500,9 @@ const STOCKS = [
     "supportPrice": 10.11,
     "supportDist": 1.9,
     "sectorResonanceDetail": "综合 池内30只聚集",
-    "preLaunchPhase": "building",
-    "preLaunchScore": 0,
-    "phase": "building"
+    "preLaunchPhase": "approaching",
+    "preLaunchScore": 35,
+    "phase": "approaching"
   },
   {
     "code": "sh603928",
@@ -1597,13 +1618,18 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=14低位无追高）｜综合·独立走势",
     "healthScore": 56.8,
-    "preBreakoutScore": 3,
+    "preBreakoutScore": 6,
     "preBreakoutPhase": "weak",
     "preBreakoutSignals": [
       {
         "signal": "缩量止跌",
         "score": 3,
         "detail": "量微缩(比0.9)"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
       }
     ],
     "kd30_k": 76.17,
@@ -1640,7 +1666,7 @@ const STOCKS = [
     "supportDist": 2.9,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "building",
-    "preLaunchScore": 3,
+    "preLaunchScore": 6,
     "phase": "building"
   },
   {
@@ -1672,9 +1698,15 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=26低位无追高）｜综合·独立走势",
     "healthScore": 56.0,
-    "preBreakoutScore": 0,
+    "preBreakoutScore": 3,
     "preBreakoutPhase": "weak",
-    "preBreakoutSignals": [],
+    "preBreakoutSignals": [
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
+      }
+    ],
     "kd30_k": 50.3,
     "kd30_d": 44.77,
     "kd30_cross": "上升",
@@ -1709,7 +1741,7 @@ const STOCKS = [
     "supportDist": 2.7,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "building",
-    "preLaunchScore": 0,
+    "preLaunchScore": 3,
     "phase": "building"
   },
   {
@@ -1741,8 +1773,8 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=27低位无追高）｜综合·独立走势",
     "healthScore": 56.4,
-    "preBreakoutScore": 47,
-    "preBreakoutPhase": "approaching_breakout",
+    "preBreakoutScore": 52,
+    "preBreakoutPhase": "imminent",
     "preBreakoutSignals": [
       {
         "signal": "底背离",
@@ -1753,6 +1785,11 @@ const STOCKS = [
         "signal": "缩量止跌",
         "score": 12,
         "detail": "缩量(量比0.8), 量逐日递减"
+      },
+      {
+        "signal": "资金反转",
+        "score": 5,
+        "detail": "流出减速"
       }
     ],
     "kd30_k": 19.33,
@@ -1788,9 +1825,9 @@ const STOCKS = [
     "supportPrice": 12.05,
     "supportDist": 0.8,
     "sectorResonanceDetail": "综合 池内30只聚集",
-    "preLaunchPhase": "approaching",
-    "preLaunchScore": 47,
-    "phase": "approaching"
+    "preLaunchPhase": "on_deck",
+    "preLaunchScore": 52,
+    "phase": "on_deck"
   },
   {
     "code": "sz002348",
@@ -2046,7 +2083,7 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=14低位无追高）｜综合·独立走势",
     "healthScore": 53.2,
-    "preBreakoutScore": 30,
+    "preBreakoutScore": 33,
     "preBreakoutPhase": "approaching_breakout",
     "preBreakoutSignals": [
       {
@@ -2058,6 +2095,11 @@ const STOCKS = [
         "signal": "缩量止跌",
         "score": 7,
         "detail": "缩量(量比0.7)"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
       },
       {
         "signal": "MACD收敛",
@@ -2099,7 +2141,7 @@ const STOCKS = [
     "supportDist": 4.1,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "approaching",
-    "preLaunchScore": 30,
+    "preLaunchScore": 33,
     "phase": "approaching"
   },
   {
@@ -2131,15 +2173,9 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=19低位无追高）｜综合·独立走势",
     "healthScore": 52.1,
-    "preBreakoutScore": 15,
-    "preBreakoutPhase": "building_base",
-    "preBreakoutSignals": [
-      {
-        "signal": "底背离",
-        "score": 15,
-        "detail": "类背离: 价持平, K回升12.3->27.0"
-      }
-    ],
+    "preBreakoutScore": 0,
+    "preBreakoutPhase": "weak",
+    "preBreakoutSignals": [],
     "kd30_k": 61.97,
     "kd30_d": 58.56,
     "kd30_cross": "上升",
@@ -2174,7 +2210,7 @@ const STOCKS = [
     "supportDist": 3.3,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "building",
-    "preLaunchScore": 15,
+    "preLaunchScore": 0,
     "phase": "building"
   },
   {
@@ -2206,9 +2242,14 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=19低位无追高）｜综合·独立走势",
     "healthScore": 54.7,
-    "preBreakoutScore": 7,
+    "preBreakoutScore": 10,
     "preBreakoutPhase": "weak",
     "preBreakoutSignals": [
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
+      },
       {
         "signal": "量价背离",
         "score": 7,
@@ -2249,7 +2290,7 @@ const STOCKS = [
     "supportDist": 25.6,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "accelerating",
-    "preLaunchScore": 27,
+    "preLaunchScore": 30,
     "phase": "accelerating"
   },
   {
@@ -2281,13 +2322,23 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=25低位无追高）｜综合·独立走势",
     "healthScore": 49.0,
-    "preBreakoutScore": 15,
+    "preBreakoutScore": 21,
     "preBreakoutPhase": "building_base",
     "preBreakoutSignals": [
       {
         "signal": "底背离",
         "score": 15,
         "detail": "类背离: 价持平, K回升50.6->67.8"
+      },
+      {
+        "signal": "缩量止跌",
+        "score": 3,
+        "detail": "量微缩(比0.9)"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
       }
     ],
     "kd30_k": 84.38,
@@ -2324,7 +2375,7 @@ const STOCKS = [
     "supportDist": 12.0,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "building",
-    "preLaunchScore": 15,
+    "preLaunchScore": 21,
     "phase": "building"
   },
   {
@@ -2356,13 +2407,28 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=26低位无追高）｜综合·独立走势",
     "healthScore": 49.1,
-    "preBreakoutScore": 15,
-    "preBreakoutPhase": "building_base",
+    "preBreakoutScore": 41,
+    "preBreakoutPhase": "approaching_breakout",
     "preBreakoutSignals": [
       {
         "signal": "底背离",
         "score": 15,
         "detail": "类背离: 价持平, K回升5.2->44.0"
+      },
+      {
+        "signal": "缩量止跌",
+        "score": 15,
+        "detail": "极度缩量(量比0.5), 量逐日递减"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
+      },
+      {
+        "signal": "量价背离",
+        "score": 8,
+        "detail": "价跌量创10日新低"
       }
     ],
     "kd30_k": 85.11,
@@ -2398,9 +2464,9 @@ const STOCKS = [
     "supportPrice": 7.18,
     "supportDist": 3.3,
     "sectorResonanceDetail": "综合 池内30只聚集",
-    "preLaunchPhase": "building",
-    "preLaunchScore": 15,
-    "phase": "building"
+    "preLaunchPhase": "approaching",
+    "preLaunchScore": 41,
+    "phase": "approaching"
   },
   {
     "code": "sz000889",
@@ -2431,9 +2497,20 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=20低位无追高）｜综合·独立走势",
     "healthScore": 50.5,
-    "preBreakoutScore": 0,
+    "preBreakoutScore": 11,
     "preBreakoutPhase": "weak",
-    "preBreakoutSignals": [],
+    "preBreakoutSignals": [
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
+      },
+      {
+        "signal": "MACD收敛",
+        "score": 8,
+        "detail": "MACD柱缩小: -0.1910->-0.1572"
+      }
+    ],
     "kd30_k": 66.22,
     "kd30_d": 64.34,
     "kd30_cross": "上升",
@@ -2468,7 +2545,7 @@ const STOCKS = [
     "supportDist": 3.0,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "building",
-    "preLaunchScore": 0,
+    "preLaunchScore": 11,
     "phase": "building"
   },
   {
@@ -2500,9 +2577,25 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=10低位无追高）｜综合·独立走势",
     "healthScore": 49.8,
-    "preBreakoutScore": 0,
-    "preBreakoutPhase": "weak",
-    "preBreakoutSignals": [],
+    "preBreakoutScore": 31,
+    "preBreakoutPhase": "approaching_breakout",
+    "preBreakoutSignals": [
+      {
+        "signal": "底背离",
+        "score": 15,
+        "detail": "类背离: 价持平, K回升10.9->56.6"
+      },
+      {
+        "signal": "缩量止跌",
+        "score": 13,
+        "detail": "3日跌-3.1%但今日企稳+0.0%, 量逐日递减"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
+      }
+    ],
     "kd30_k": 34.93,
     "kd30_d": 46.97,
     "kd30_cross": "下降",
@@ -2536,9 +2629,9 @@ const STOCKS = [
     "supportPrice": 1.83,
     "supportDist": 3.8,
     "sectorResonanceDetail": "综合 池内30只聚集",
-    "preLaunchPhase": "building",
-    "preLaunchScore": 0,
-    "phase": "building"
+    "preLaunchPhase": "approaching",
+    "preLaunchScore": 31,
+    "phase": "approaching"
   },
   {
     "code": "sz002622",
@@ -2644,9 +2737,25 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=19低位无追高）｜综合·独立走势",
     "healthScore": 51.5,
-    "preBreakoutScore": 0,
-    "preBreakoutPhase": "weak",
-    "preBreakoutSignals": [],
+    "preBreakoutScore": 49,
+    "preBreakoutPhase": "approaching_breakout",
+    "preBreakoutSignals": [
+      {
+        "signal": "底背离",
+        "score": 31,
+        "detail": "底背离: 价4.67->4.64, K18.5->32.6"
+      },
+      {
+        "signal": "金叉收敛",
+        "score": 15,
+        "detail": "金叉收敛: K=28.2->D=34.4, 差6.2"
+      },
+      {
+        "signal": "缩量止跌",
+        "score": 3,
+        "detail": "量微缩(比0.9)"
+      }
+    ],
     "kd30_k": 28.21,
     "kd30_d": 34.37,
     "kd30_cross": "下降",
@@ -2683,9 +2792,9 @@ const STOCKS = [
     "supportPrice": 4.63,
     "supportDist": 1.1,
     "sectorResonanceDetail": "综合 池内30只聚集",
-    "preLaunchPhase": "building",
-    "preLaunchScore": 0,
-    "phase": "building"
+    "preLaunchPhase": "approaching",
+    "preLaunchScore": 49,
+    "phase": "approaching"
   },
   {
     "code": "sh603887",
@@ -2716,13 +2825,18 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=16低位无追高）｜综合·独立走势",
     "healthScore": 50.7,
-    "preBreakoutScore": 15,
+    "preBreakoutScore": 18,
     "preBreakoutPhase": "building_base",
     "preBreakoutSignals": [
       {
         "signal": "缩量止跌",
         "score": 7,
         "detail": "缩量(量比0.7)"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
       },
       {
         "signal": "MACD收敛",
@@ -2764,7 +2878,7 @@ const STOCKS = [
     "supportDist": 3.1,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "building",
-    "preLaunchScore": 15,
+    "preLaunchScore": 18,
     "phase": "building"
   },
   {
@@ -2951,7 +3065,7 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=20低位无追高）｜综合·独立走势",
     "healthScore": 49.1,
-    "preBreakoutScore": 46,
+    "preBreakoutScore": 49,
     "preBreakoutPhase": "approaching_breakout",
     "preBreakoutSignals": [
       {
@@ -2963,6 +3077,11 @@ const STOCKS = [
         "signal": "缩量止跌",
         "score": 15,
         "detail": "极度缩量(量比0.5), 量逐日递减"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
       },
       {
         "signal": "MACD收敛",
@@ -3009,7 +3128,7 @@ const STOCKS = [
     "supportDist": 3.1,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "approaching",
-    "preLaunchScore": 46,
+    "preLaunchScore": 49,
     "phase": "approaching"
   },
   {
@@ -3221,7 +3340,7 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=17低位无追高）｜综合·独立走势",
     "healthScore": 48.4,
-    "preBreakoutScore": 30,
+    "preBreakoutScore": 33,
     "preBreakoutPhase": "approaching_breakout",
     "preBreakoutSignals": [
       {
@@ -3233,6 +3352,11 @@ const STOCKS = [
         "signal": "缩量止跌",
         "score": 7,
         "detail": "缩量(量比0.8)"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
       },
       {
         "signal": "量价背离",
@@ -3274,7 +3398,7 @@ const STOCKS = [
     "supportDist": 5.4,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "approaching",
-    "preLaunchScore": 30,
+    "preLaunchScore": 33,
     "phase": "approaching"
   },
   {
@@ -3306,13 +3430,18 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=17低位无追高）｜综合·独立走势",
     "healthScore": 45.0,
-    "preBreakoutScore": 3,
+    "preBreakoutScore": 6,
     "preBreakoutPhase": "weak",
     "preBreakoutSignals": [
       {
         "signal": "缩量止跌",
         "score": 3,
         "detail": "量微缩(比0.9)"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
       }
     ],
     "kd30_k": 58.5,
@@ -3349,7 +3478,7 @@ const STOCKS = [
     "supportDist": 2.8,
     "sectorResonanceDetail": "综合 池内30只聚集",
     "preLaunchPhase": "building",
-    "preLaunchScore": 3,
+    "preLaunchScore": 6,
     "phase": "building"
   },
   {
@@ -3469,8 +3598,8 @@ const STOCKS = [
     "sectorResonance": "部分共振",
     "reason": "🔄低位票（30分K=24低位无追高）｜综合·独立走势",
     "healthScore": 47.7,
-    "preBreakoutScore": 27,
-    "preBreakoutPhase": "building_base",
+    "preBreakoutScore": 30,
+    "preBreakoutPhase": "approaching_breakout",
     "preBreakoutSignals": [
       {
         "signal": "底背离",
@@ -3481,6 +3610,11 @@ const STOCKS = [
         "signal": "缩量止跌",
         "score": 12,
         "detail": "缩量(量比0.6), 量逐日递减"
+      },
+      {
+        "signal": "资金反转",
+        "score": 3,
+        "detail": "当日资金流入"
       }
     ],
     "kd30_k": 74.1,
@@ -3516,9 +3650,9 @@ const STOCKS = [
     "supportPrice": 3.92,
     "supportDist": 3.8,
     "sectorResonanceDetail": "综合 池内30只聚集",
-    "preLaunchPhase": "building",
-    "preLaunchScore": 27,
-    "phase": "building"
+    "preLaunchPhase": "approaching",
+    "preLaunchScore": 30,
+    "phase": "approaching"
   },
   {
     "code": "sh605058",
@@ -3609,17 +3743,17 @@ const STOCKS = [
 
 const LAUNCH_STOCKS = []; // 已移除
 
-// KDJ 预计算数据，生成时间: 2026-12-29 09:29:36
+// KDJ 预计算数据，生成时间: 2026-12-29 15:32:55
 // 数据源: 新浪财经 5分钟/30分钟K线 → KDJ(9,3,3)
-const KDJ_PRECOMPUTED = {"sz002636": {"code": "sz002636", "kdj5": {"k": 61.61, "d": 57.95, "j": 68.91, "prev_k": 53.77, "prev_d": 56.13}, "kdj30": {"k": 54.51, "d": 58.01, "j": 47.5, "prev_k": 56.52, "prev_d": 59.76}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002047": {"code": "sz002047", "kdj5": {"k": 61.42, "d": 52.22, "j": 79.81, "prev_k": 58.79, "prev_d": 47.62}, "kdj30": {"k": 34.73, "d": 46.27, "j": 11.65, "prev_k": 40.98, "prev_d": 52.04}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh603366": {"code": "sh603366", "kdj5": {"k": 77.7, "d": 75.08, "j": 82.94, "prev_k": 79.05, "prev_d": 73.78}, "kdj30": {"k": 85.43, "d": 76.59, "j": 103.12, "prev_k": 80.15, "prev_d": 72.16}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002741": {"code": "sz002741", "kdj5": {"k": 67.02, "d": 57.36, "j": 86.34, "prev_k": 50.53, "prev_d": 52.53}, "kdj30": {"k": 41.96, "d": 41.38, "j": 43.14, "prev_k": 39.69, "prev_d": 41.08}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh603248": {"code": "sh603248", "kdj5": {"k": 72.55, "d": 54.91, "j": 107.83, "prev_k": 58.83, "prev_d": 46.09}, "kdj30": {"k": 19.09, "d": 23.98, "j": 9.32, "prev_k": 19.02, "prev_d": 26.42}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002229": {"code": "sz002229", "kdj5": {"k": 80.53, "d": 74.23, "j": 93.13, "prev_k": 70.8, "prev_d": 71.09}, "kdj30": {"k": 75.7, "d": 69.85, "j": 87.41, "prev_k": 73.55, "prev_d": 66.92}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002622": {"code": "sz002622", "kdj5": {"k": 40.42, "d": 46.24, "j": 28.78, "prev_k": 35.63, "prev_d": 49.15}, "kdj30": {"k": 70.98, "d": 67.42, "j": 78.1, "prev_k": 70.76, "prev_d": 65.64}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002929": {"code": "sz002929", "kdj5": {"k": 84.33, "d": 78.79, "j": 95.4, "prev_k": 87.6, "prev_d": 76.02}, "kdj30": {"k": 62.06, "d": 59.04, "j": 68.12, "prev_k": 59.76, "prev_d": 57.52}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002348": {"code": "sz002348", "kdj5": {"k": 56.79, "d": 58.07, "j": 54.23, "prev_k": 55.19, "prev_d": 58.71}, "kdj30": {"k": 72.53, "d": 61.85, "j": 93.9, "prev_k": 69.91, "prev_d": 56.51}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh600802": {"code": "sh600802", "kdj5": {"k": 82.78, "d": 81.17, "j": 85.99, "prev_k": 90.84, "prev_d": 80.37}, "kdj30": {"k": 74.09, "d": 69.92, "j": 82.42, "prev_k": 68.82, "prev_d": 67.84}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh601519": {"code": "sh601519", "kdj5": {"k": 66.69, "d": 65.84, "j": 68.39, "prev_k": 66.7, "prev_d": 65.42}, "kdj30": {"k": 58.38, "d": 53.63, "j": 67.89, "prev_k": 58.54, "prev_d": 51.25}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh603887": {"code": "sh603887", "kdj5": {"k": 69.43, "d": 62.03, "j": 84.23, "prev_k": 54.14, "prev_d": 58.32}, "kdj30": {"k": 64.46, "d": 66.33, "j": 60.73, "prev_k": 65.12, "prev_d": 67.26}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz001358": {"code": "sz001358", "kdj5": {"k": 90.19, "d": 80.99, "j": 108.6, "prev_k": 85.29, "prev_d": 76.38}, "kdj30": {"k": 68.5, "d": 59.77, "j": 85.95, "prev_k": 58.43, "prev_d": 55.41}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh603928": {"code": "sh603928", "kdj5": {"k": 94.9, "d": 89.06, "j": 106.57, "prev_k": 92.35, "prev_d": 86.14}, "kdj30": {"k": 69.11, "d": 55.94, "j": 95.45, "prev_k": 56.8, "prev_d": 49.36}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh603375": {"code": "sh603375", "kdj5": {"k": 87.85, "d": 78.23, "j": 107.1, "prev_k": 81.78, "prev_d": 73.42}, "kdj30": {"k": 62.92, "d": 57.29, "j": 74.18, "prev_k": 57.38, "prev_d": 54.48}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz000607": {"code": "sz000607", "kdj5": {"k": 66.72, "d": 72.43, "j": 55.3, "prev_k": 75.08, "prev_d": 75.28}, "kdj30": {"k": 62.62, "d": 54.78, "j": 78.29, "prev_k": 58.22, "prev_d": 50.87}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002775": {"code": "sz002775", "kdj5": {"k": 41.82, "d": 56.43, "j": 12.59, "prev_k": 62.73, "prev_d": 63.74}, "kdj30": {"k": 61.22, "d": 61.82, "j": 60.01, "prev_k": 64.56, "prev_d": 62.13}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002529": {"code": "sz002529", "kdj5": {"k": 37.43, "d": 46.03, "j": 20.24, "prev_k": 46.15, "prev_d": 50.33}, "kdj30": {"k": 44.69, "d": 48.43, "j": 37.22, "prev_k": 48.62, "prev_d": 50.3}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002535": {"code": "sz002535", "kdj5": {"k": 79.73, "d": 81.1, "j": 77.0, "prev_k": 86.26, "prev_d": 81.78}, "kdj30": {"k": 85.47, "d": 78.32, "j": 99.77, "prev_k": 82.75, "prev_d": 74.74}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz003038": {"code": "sz003038", "kdj5": {"k": 46.74, "d": 53.05, "j": 34.1, "prev_k": 57.61, "prev_d": 56.21}, "kdj30": {"k": 24.17, "d": 27.88, "j": 16.75, "prev_k": 26.73, "prev_d": 29.74}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh600293": {"code": "sh600293", "kdj5": {"k": 85.8, "d": 75.72, "j": 105.94, "prev_k": 78.69, "prev_d": 70.68}, "kdj30": {"k": 59.78, "d": 47.41, "j": 84.52, "prev_k": 48.01, "prev_d": 41.23}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002453": {"code": "sz002453", "kdj5": {"k": 41.43, "d": 48.02, "j": 28.25, "prev_k": 37.14, "prev_d": 51.31}, "kdj30": {"k": 65.84, "d": 51.78, "j": 93.97, "prev_k": 59.87, "prev_d": 44.74}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002845": {"code": "sz002845", "kdj5": {"k": 59.3, "d": 58.28, "j": 61.33, "prev_k": 51.44, "prev_d": 57.77}, "kdj30": {"k": 55.28, "d": 50.22, "j": 65.4, "prev_k": 53.23, "prev_d": 47.69}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh600327": {"code": "sh600327", "kdj5": {"k": 76.43, "d": 75.06, "j": 79.17, "prev_k": 64.65, "prev_d": 74.38}, "kdj30": {"k": 74.79, "d": 58.38, "j": 107.61, "prev_k": 62.18, "prev_d": 50.17}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz000889": {"code": "sz000889", "kdj5": {"k": 70.92, "d": 66.19, "j": 80.38, "prev_k": 56.38, "prev_d": 63.83}, "kdj30": {"k": 65.24, "d": 65.09, "j": 65.53, "prev_k": 63.24, "prev_d": 65.02}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz001301": {"code": "sz001301", "kdj5": {"k": 60.68, "d": 49.34, "j": 83.35, "prev_k": 56.13, "prev_d": 43.67}, "kdj30": {"k": 50.45, "d": 45.07, "j": 61.22, "prev_k": 47.23, "prev_d": 42.38}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh605058": {"code": "sh605058", "kdj5": {"k": 87.65, "d": 77.39, "j": 108.18, "prev_k": 81.48, "prev_d": 72.25}, "kdj30": {"k": 50.55, "d": 50.09, "j": 51.48, "prev_k": 47.48, "prev_d": 49.86}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002811": {"code": "sz002811", "kdj5": {"k": 65.75, "d": 69.73, "j": 57.8, "prev_k": 68.63, "prev_d": 71.71}, "kdj30": {"k": 75.53, "d": 71.47, "j": 83.64, "prev_k": 73.67, "prev_d": 69.44}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz000608": {"code": "sz000608", "kdj5": {"k": 58.58, "d": 52.27, "j": 71.21, "prev_k": 57.87, "prev_d": 49.11}, "kdj30": {"k": 70.29, "d": 74.93, "j": 61.01, "prev_k": 73.61, "prev_d": 77.25}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002795": {"code": "sz002795", "kdj5": {"k": 77.2, "d": 66.94, "j": 97.7, "prev_k": 65.79, "prev_d": 61.81}, "kdj30": {"k": 28.21, "d": 34.39, "j": 15.86, "prev_k": 27.62, "prev_d": 37.48}, "last5minDate": "202612291500", "last30minDate": "202612291500"}};
-// 主力资金预计算数据，生成时间: 2026-12-29 09:29:36
+const KDJ_PRECOMPUTED = {"sh603366": {"code": "sh603366", "kdj5": {"k": 77.7, "d": 75.08, "j": 82.94, "prev_k": 79.05, "prev_d": 73.78}, "kdj30": {"k": 85.43, "d": 76.59, "j": 103.12, "prev_k": 80.15, "prev_d": 72.16}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002453": {"code": "sz002453", "kdj5": {"k": 41.43, "d": 48.02, "j": 28.25, "prev_k": 37.14, "prev_d": 51.31}, "kdj30": {"k": 65.84, "d": 51.78, "j": 93.97, "prev_k": 59.87, "prev_d": 44.74}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002795": {"code": "sz002795", "kdj5": {"k": 77.2, "d": 66.94, "j": 97.7, "prev_k": 65.79, "prev_d": 61.81}, "kdj30": {"k": 28.21, "d": 34.39, "j": 15.86, "prev_k": 27.62, "prev_d": 37.48}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz003038": {"code": "sz003038", "kdj5": {"k": 46.74, "d": 53.05, "j": 34.1, "prev_k": 57.61, "prev_d": 56.21}, "kdj30": {"k": 24.17, "d": 27.88, "j": 16.75, "prev_k": 26.73, "prev_d": 29.74}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002636": {"code": "sz002636", "kdj5": {"k": 61.61, "d": 57.95, "j": 68.91, "prev_k": 53.77, "prev_d": 56.13}, "kdj30": {"k": 54.51, "d": 58.01, "j": 47.5, "prev_k": 56.52, "prev_d": 59.76}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh603887": {"code": "sh603887", "kdj5": {"k": 69.43, "d": 62.03, "j": 84.23, "prev_k": 54.14, "prev_d": 58.32}, "kdj30": {"k": 64.46, "d": 66.33, "j": 60.73, "prev_k": 65.12, "prev_d": 67.26}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh603375": {"code": "sh603375", "kdj5": {"k": 87.85, "d": 78.23, "j": 107.1, "prev_k": 81.78, "prev_d": 73.42}, "kdj30": {"k": 62.92, "d": 57.29, "j": 74.18, "prev_k": 57.38, "prev_d": 54.48}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002845": {"code": "sz002845", "kdj5": {"k": 59.3, "d": 58.28, "j": 61.33, "prev_k": 51.44, "prev_d": 57.77}, "kdj30": {"k": 55.28, "d": 50.22, "j": 65.4, "prev_k": 53.23, "prev_d": 47.69}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002811": {"code": "sz002811", "kdj5": {"k": 65.75, "d": 69.73, "j": 57.8, "prev_k": 68.63, "prev_d": 71.71}, "kdj30": {"k": 75.53, "d": 71.47, "j": 83.64, "prev_k": 73.67, "prev_d": 69.44}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002348": {"code": "sz002348", "kdj5": {"k": 56.79, "d": 58.07, "j": 54.23, "prev_k": 55.19, "prev_d": 58.71}, "kdj30": {"k": 72.53, "d": 61.85, "j": 93.9, "prev_k": 69.91, "prev_d": 56.51}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh600327": {"code": "sh600327", "kdj5": {"k": 76.43, "d": 75.06, "j": 79.17, "prev_k": 64.65, "prev_d": 74.38}, "kdj30": {"k": 74.79, "d": 58.38, "j": 107.61, "prev_k": 62.18, "prev_d": 50.17}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh603248": {"code": "sh603248", "kdj5": {"k": 72.55, "d": 54.91, "j": 107.83, "prev_k": 58.83, "prev_d": 46.09}, "kdj30": {"k": 19.09, "d": 23.98, "j": 9.32, "prev_k": 19.02, "prev_d": 26.42}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002535": {"code": "sz002535", "kdj5": {"k": 79.73, "d": 81.1, "j": 77.0, "prev_k": 86.26, "prev_d": 81.78}, "kdj30": {"k": 85.47, "d": 78.32, "j": 99.77, "prev_k": 82.75, "prev_d": 74.74}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002529": {"code": "sz002529", "kdj5": {"k": 37.43, "d": 46.03, "j": 20.24, "prev_k": 46.15, "prev_d": 50.33}, "kdj30": {"k": 44.69, "d": 48.43, "j": 37.22, "prev_k": 48.62, "prev_d": 50.3}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz000607": {"code": "sz000607", "kdj5": {"k": 66.72, "d": 72.43, "j": 55.3, "prev_k": 75.08, "prev_d": 75.28}, "kdj30": {"k": 62.62, "d": 54.78, "j": 78.29, "prev_k": 58.22, "prev_d": 50.87}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh601519": {"code": "sh601519", "kdj5": {"k": 66.69, "d": 65.84, "j": 68.39, "prev_k": 66.7, "prev_d": 65.42}, "kdj30": {"k": 58.38, "d": 53.63, "j": 67.89, "prev_k": 58.54, "prev_d": 51.25}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz001301": {"code": "sz001301", "kdj5": {"k": 60.68, "d": 49.34, "j": 83.35, "prev_k": 56.13, "prev_d": 43.67}, "kdj30": {"k": 50.45, "d": 45.07, "j": 61.22, "prev_k": 47.23, "prev_d": 42.38}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002622": {"code": "sz002622", "kdj5": {"k": 40.42, "d": 46.24, "j": 28.78, "prev_k": 35.63, "prev_d": 49.15}, "kdj30": {"k": 70.98, "d": 67.42, "j": 78.1, "prev_k": 70.76, "prev_d": 65.64}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh603928": {"code": "sh603928", "kdj5": {"k": 94.9, "d": 89.06, "j": 106.57, "prev_k": 92.35, "prev_d": 86.14}, "kdj30": {"k": 69.11, "d": 55.94, "j": 95.45, "prev_k": 56.8, "prev_d": 49.36}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz000608": {"code": "sz000608", "kdj5": {"k": 58.58, "d": 52.27, "j": 71.21, "prev_k": 57.87, "prev_d": 49.11}, "kdj30": {"k": 70.29, "d": 74.93, "j": 61.01, "prev_k": 73.61, "prev_d": 77.25}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002229": {"code": "sz002229", "kdj5": {"k": 80.53, "d": 74.23, "j": 93.13, "prev_k": 70.8, "prev_d": 71.09}, "kdj30": {"k": 75.7, "d": 69.85, "j": 87.41, "prev_k": 73.55, "prev_d": 66.92}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh605058": {"code": "sh605058", "kdj5": {"k": 87.65, "d": 77.39, "j": 108.18, "prev_k": 81.48, "prev_d": 72.25}, "kdj30": {"k": 50.55, "d": 50.09, "j": 51.48, "prev_k": 47.48, "prev_d": 49.86}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002741": {"code": "sz002741", "kdj5": {"k": 67.02, "d": 57.36, "j": 86.34, "prev_k": 50.53, "prev_d": 52.53}, "kdj30": {"k": 41.96, "d": 41.38, "j": 43.14, "prev_k": 39.69, "prev_d": 41.08}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh600802": {"code": "sh600802", "kdj5": {"k": 82.78, "d": 81.17, "j": 85.99, "prev_k": 90.84, "prev_d": 80.37}, "kdj30": {"k": 74.09, "d": 69.92, "j": 82.42, "prev_k": 68.82, "prev_d": 67.84}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002047": {"code": "sz002047", "kdj5": {"k": 61.42, "d": 52.22, "j": 79.81, "prev_k": 58.79, "prev_d": 47.62}, "kdj30": {"k": 34.73, "d": 46.27, "j": 11.65, "prev_k": 40.98, "prev_d": 52.04}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002775": {"code": "sz002775", "kdj5": {"k": 41.82, "d": 56.43, "j": 12.59, "prev_k": 62.73, "prev_d": 63.74}, "kdj30": {"k": 61.22, "d": 61.82, "j": 60.01, "prev_k": 64.56, "prev_d": 62.13}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sh600293": {"code": "sh600293", "kdj5": {"k": 85.8, "d": 75.72, "j": 105.94, "prev_k": 78.69, "prev_d": 70.68}, "kdj30": {"k": 59.78, "d": 47.41, "j": 84.52, "prev_k": 48.01, "prev_d": 41.23}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz000889": {"code": "sz000889", "kdj5": {"k": 70.92, "d": 66.19, "j": 80.38, "prev_k": 56.38, "prev_d": 63.83}, "kdj30": {"k": 65.24, "d": 65.09, "j": 65.53, "prev_k": 63.24, "prev_d": 65.02}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz001358": {"code": "sz001358", "kdj5": {"k": 90.19, "d": 80.99, "j": 108.6, "prev_k": 85.29, "prev_d": 76.38}, "kdj30": {"k": 68.5, "d": 59.77, "j": 85.95, "prev_k": 58.43, "prev_d": 55.41}, "last5minDate": "202612291500", "last30minDate": "202612291500"}, "sz002929": {"code": "sz002929", "kdj5": {"k": 84.33, "d": 78.79, "j": 95.4, "prev_k": 87.6, "prev_d": 76.02}, "kdj30": {"k": 62.06, "d": 59.04, "j": 68.12, "prev_k": 59.76, "prev_d": 57.52}, "last5minDate": "202612291500", "last30minDate": "202612291500"}};
+// 主力资金预计算数据，生成时间: 2026-12-29 15:32:55
 // 数据源: capital_flow.json (最新数据日: 2026-12-29)
 // 字段: mainNetInflow=主力净流入(万元), date=数据日期
-const CAPITAL_FLOW_CACHE = {"sz002622": {"date": "2026-12-29", "mainNetInflow": 12.0}, "sz002775": {"date": "2026-12-29", "mainNetInflow": 32.0}, "sz001301": {"date": "2026-12-29", "mainNetInflow": -744.0}, "sh601519": {"date": "2026-12-29", "mainNetInflow": -2217.0}, "sh600327": {"date": "2026-12-29", "mainNetInflow": -39.0}, "sh605058": {"date": "2026-12-29", "mainNetInflow": -117.0}, "sz002535": {"date": "2026-12-29", "mainNetInflow": 553.0}, "sz002741": {"date": "2026-12-29", "mainNetInflow": -348.0}, "sz000607": {"date": "2026-12-29", "mainNetInflow": 209.0}, "sz000608": {"date": "2026-12-29", "mainNetInflow": -393.0}, "sz002348": {"date": "2026-12-29", "mainNetInflow": -402.0}, "sh603366": {"date": "2026-12-29", "mainNetInflow": -1590.0}, "sh600802": {"date": "2026-12-29", "mainNetInflow": -1044.0}, "sz002229": {"date": "2026-12-29", "mainNetInflow": -527.0}, "sh603887": {"date": "2026-12-29", "mainNetInflow": -117.0}, "sh603928": {"date": "2026-12-29", "mainNetInflow": -12.0}, "sz002845": {"date": "2026-12-29", "mainNetInflow": -233.0}, "sz003038": {"date": "2026-12-29", "mainNetInflow": -264.0}, "sz002047": {"date": "2026-12-29", "mainNetInflow": -103.0}, "sz002929": {"date": "2026-12-29", "mainNetInflow": -722.0}, "sz002795": {"date": "2026-12-29", "mainNetInflow": -218.0}, "sz000889": {"date": "2026-12-29", "mainNetInflow": -993.0}, "sh603375": {"date": "2026-12-29", "mainNetInflow": 293.0}, "sz002636": {"date": "2026-12-29", "mainNetInflow": 493.0}, "sz002529": {"date": "2026-12-29", "mainNetInflow": -39.0}, "sz002811": {"date": "2026-12-29", "mainNetInflow": -114.0}, "sh600293": {"date": "2026-12-29", "mainNetInflow": -3598.0}, "sh603248": {"date": "2026-12-29", "mainNetInflow": 303.0}, "sz002453": {"date": "2026-12-29", "mainNetInflow": -541.0}, "sz001358": {"date": "2026-12-29", "mainNetInflow": -207.0}};
-// 大盘跟随度预计算，生成时间: 2026-12-29 09:30:01
+const CAPITAL_FLOW_CACHE = {"sh603375": {"date": "2026-12-29", "mainNetInflow": 293.0}, "sz000889": {"date": "2026-12-29", "mainNetInflow": -993.0}, "sz002229": {"date": "2026-12-29", "mainNetInflow": -527.0}, "sh603366": {"date": "2026-12-29", "mainNetInflow": -1590.0}, "sz000608": {"date": "2026-12-29", "mainNetInflow": -393.0}, "sz002741": {"date": "2026-12-29", "mainNetInflow": -348.0}, "sz002453": {"date": "2026-12-29", "mainNetInflow": -541.0}, "sz002845": {"date": "2026-12-29", "mainNetInflow": -233.0}, "sh600327": {"date": "2026-12-29", "mainNetInflow": -39.0}, "sz002047": {"date": "2026-12-29", "mainNetInflow": -103.0}, "sh603928": {"date": "2026-12-29", "mainNetInflow": -12.0}, "sh603887": {"date": "2026-12-29", "mainNetInflow": -117.0}, "sz000607": {"date": "2026-12-29", "mainNetInflow": 209.0}, "sz002929": {"date": "2026-12-29", "mainNetInflow": -722.0}, "sh600293": {"date": "2026-12-29", "mainNetInflow": -3598.0}, "sz002622": {"date": "2026-12-29", "mainNetInflow": 12.0}, "sh605058": {"date": "2026-12-29", "mainNetInflow": -117.0}, "sz001301": {"date": "2026-12-29", "mainNetInflow": -744.0}, "sh600802": {"date": "2026-12-29", "mainNetInflow": -1044.0}, "sz003038": {"date": "2026-12-29", "mainNetInflow": -264.0}, "sz002535": {"date": "2026-12-29", "mainNetInflow": 553.0}, "sz002529": {"date": "2026-12-29", "mainNetInflow": -39.0}, "sh601519": {"date": "2026-12-29", "mainNetInflow": -2217.0}, "sh603248": {"date": "2026-12-29", "mainNetInflow": 303.0}, "sz001358": {"date": "2026-12-29", "mainNetInflow": -207.0}, "sz002795": {"date": "2026-12-29", "mainNetInflow": -218.0}, "sz002348": {"date": "2026-12-29", "mainNetInflow": -402.0}, "sz002811": {"date": "2026-12-29", "mainNetInflow": -114.0}, "sz002636": {"date": "2026-12-29", "mainNetInflow": 493.0}, "sz002775": {"date": "2026-12-29", "mainNetInflow": 32.0}};
+// 大盘跟随度预计算，生成时间: 2026-12-29 15:33:17
 // 基准: 上证指数(sh000001), 数据日: 2026-12-29, 上证5日-0.45%
 // 字段: beta=贝塔, corr=相关系数, label=分类, align_5d=5日同步率
-const MARKET_CORR_CACHE = {"001358": {"beta": 1.62, "corr": 0.282, "label": "独立", "color": "var(--blue)", "align_5d": "3/5", "stock_5d_chg": -2.98, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002845": {"beta": 2.38, "corr": 0.786, "label": "强跟随", "color": "var(--red)", "align_5d": "2/5", "stock_5d_chg": -3.47, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002811": {"beta": 3.67, "corr": 0.712, "label": "强跟随", "color": "var(--red)", "align_5d": "3/5", "stock_5d_chg": -3.49, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002348": {"beta": 3.34, "corr": 0.649, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -6.92, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002775": {"beta": 2.65, "corr": 0.79, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -9.09, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "000608": {"beta": 2.66, "corr": 0.724, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -4.86, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002535": {"beta": 3.46, "corr": 0.692, "label": "跟随", "color": "#e8a735", "align_5d": "4/5", "stock_5d_chg": -13.24, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002453": {"beta": 2.55, "corr": 0.595, "label": "跟随", "color": "#e8a735", "align_5d": "4/5", "stock_5d_chg": -10.22, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "603375": {"beta": 4.06, "corr": 0.819, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -4.96, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "603887": {"beta": 1.86, "corr": 0.405, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "4/5", "stock_5d_chg": -1.0, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "600293": {"beta": 2.08, "corr": 0.492, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "4/5", "stock_5d_chg": 24.73, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "603928": {"beta": 2.87, "corr": 0.611, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -3.05, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002229": {"beta": 3.06, "corr": 0.756, "label": "强跟随", "color": "var(--red)", "align_5d": "3/5", "stock_5d_chg": -3.23, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002741": {"beta": 2.61, "corr": 0.6, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -6.59, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "003038": {"beta": 1.91, "corr": 0.505, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -7.63, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "000889": {"beta": 3.7, "corr": 0.657, "label": "跟随", "color": "#e8a735", "align_5d": "4/5", "stock_5d_chg": -3.11, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002047": {"beta": 2.71, "corr": 0.777, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -4.04, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "000607": {"beta": 1.21, "corr": 0.326, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "3/5", "stock_5d_chg": -5.4, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "603366": {"beta": 1.95, "corr": 0.346, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "4/5", "stock_5d_chg": -12.5, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "605058": {"beta": 2.14, "corr": 0.446, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "3/5", "stock_5d_chg": -4.28, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "600327": {"beta": 1.52, "corr": 0.31, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "3/5", "stock_5d_chg": -9.45, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002529": {"beta": 2.56, "corr": 0.702, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -11.11, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "601519": {"beta": 2.38, "corr": 0.748, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -1.76, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002795": {"beta": 3.0, "corr": 0.713, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -10.0, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "603248": {"beta": 3.0, "corr": 0.791, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -4.86, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "600802": {"beta": 1.81, "corr": 0.42, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "4/5", "stock_5d_chg": -7.92, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002622": {"beta": 2.54, "corr": 0.728, "label": "强跟随", "color": "var(--red)", "align_5d": "3/4", "stock_5d_chg": -9.52, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002636": {"beta": 3.66, "corr": 0.818, "label": "强跟随", "color": "var(--red)", "align_5d": "3/5", "stock_5d_chg": -3.05, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002929": {"beta": 3.71, "corr": 0.831, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -2.57, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "001301": {"beta": 2.08, "corr": 0.565, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -9.03, "mkt_5d_chg": -0.45, "date": "2026-12-29"}};
+const MARKET_CORR_CACHE = {"603887": {"beta": 1.86, "corr": 0.405, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "4/5", "stock_5d_chg": -1.0, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002929": {"beta": 3.71, "corr": 0.831, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -2.57, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "600293": {"beta": 2.08, "corr": 0.492, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "4/5", "stock_5d_chg": 24.73, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002529": {"beta": 2.56, "corr": 0.702, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -11.11, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "603248": {"beta": 3.0, "corr": 0.791, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -4.86, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002535": {"beta": 3.46, "corr": 0.692, "label": "跟随", "color": "#e8a735", "align_5d": "4/5", "stock_5d_chg": -13.24, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002622": {"beta": 2.54, "corr": 0.728, "label": "强跟随", "color": "var(--red)", "align_5d": "3/4", "stock_5d_chg": -9.52, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "603375": {"beta": 4.06, "corr": 0.819, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -4.96, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "603366": {"beta": 1.95, "corr": 0.346, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "4/5", "stock_5d_chg": -12.5, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "003038": {"beta": 1.91, "corr": 0.505, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -7.63, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "603928": {"beta": 2.87, "corr": 0.611, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -3.05, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "001358": {"beta": 1.62, "corr": 0.282, "label": "独立", "color": "var(--blue)", "align_5d": "3/5", "stock_5d_chg": -2.98, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002775": {"beta": 2.65, "corr": 0.79, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -9.09, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "000889": {"beta": 3.7, "corr": 0.657, "label": "跟随", "color": "#e8a735", "align_5d": "4/5", "stock_5d_chg": -3.11, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002636": {"beta": 3.66, "corr": 0.818, "label": "强跟随", "color": "var(--red)", "align_5d": "3/5", "stock_5d_chg": -3.05, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "000608": {"beta": 2.66, "corr": 0.724, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -4.86, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002453": {"beta": 2.55, "corr": 0.595, "label": "跟随", "color": "#e8a735", "align_5d": "4/5", "stock_5d_chg": -10.22, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002741": {"beta": 2.61, "corr": 0.6, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -6.59, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "601519": {"beta": 2.38, "corr": 0.748, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -1.76, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002795": {"beta": 3.0, "corr": 0.713, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -10.0, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002811": {"beta": 3.67, "corr": 0.712, "label": "强跟随", "color": "var(--red)", "align_5d": "3/5", "stock_5d_chg": -3.49, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002229": {"beta": 3.06, "corr": 0.756, "label": "强跟随", "color": "var(--red)", "align_5d": "3/5", "stock_5d_chg": -3.23, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "600802": {"beta": 1.81, "corr": 0.42, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "4/5", "stock_5d_chg": -7.92, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002845": {"beta": 2.38, "corr": 0.786, "label": "强跟随", "color": "var(--red)", "align_5d": "2/5", "stock_5d_chg": -3.47, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002047": {"beta": 2.71, "corr": 0.777, "label": "强跟随", "color": "var(--red)", "align_5d": "4/5", "stock_5d_chg": -4.04, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "001301": {"beta": 2.08, "corr": 0.565, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -9.03, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "605058": {"beta": 2.14, "corr": 0.446, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "3/5", "stock_5d_chg": -4.28, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "002348": {"beta": 3.34, "corr": 0.649, "label": "跟随", "color": "#e8a735", "align_5d": "3/5", "stock_5d_chg": -6.92, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "600327": {"beta": 1.52, "corr": 0.31, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "3/5", "stock_5d_chg": -9.45, "mkt_5d_chg": -0.45, "date": "2026-12-29"}, "000607": {"beta": 1.21, "corr": 0.326, "label": "弱关联", "color": "var(--text-dim)", "align_5d": "3/5", "stock_5d_chg": -5.4, "mkt_5d_chg": -0.45, "date": "2026-12-29"}};
 
 // ============================================
 // 本周催化日历数据
