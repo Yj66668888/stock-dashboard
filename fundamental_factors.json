@@ -1,43 +1,7 @@
 {
-  "scan_date": "2026-12-31 07:19",
-  "total": 76,
+  "scan_date": "2027-01-01 07:42",
+  "total": 70,
   "stocks": {
-    "600962": {
-      "code": "600962",
-      "name": "国投电子",
-      "pe": 74.54,
-      "pb": 3.31,
-      "roe": 0.034,
-      "turnover": 0,
-      "circ_mv": 4580808700.0,
-      "fund_bonus": 0,
-      "factors": {
-        "pe": {
-          "value": 74.54,
-          "strength": 0
-        },
-        "roe": {
-          "value": 0.034,
-          "strength": 0
-        },
-        "pb": {
-          "value": 3.31,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
     "002418": {
       "code": "002418",
       "name": "康盛股份",
@@ -59,6 +23,78 @@
         "pb": {
           "value": 2.37,
           "strength": 1
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "002295": {
+      "code": "002295",
+      "name": "精艺股份",
+      "pe": 1444.65,
+      "pb": 1.14,
+      "roe": 0.0006,
+      "turnover": 0,
+      "circ_mv": 1464997511.25,
+      "fund_bonus": 2,
+      "factors": {
+        "pe": {
+          "value": 1444.65,
+          "strength": 0
+        },
+        "roe": {
+          "value": 0.0006,
+          "strength": 0
+        },
+        "pb": {
+          "value": 1.14,
+          "strength": 2
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "002453": {
+      "code": "002453",
+      "name": "华软科技",
+      "pe": -21.68,
+      "pb": 4.2,
+      "roe": -0.1356,
+      "turnover": 0,
+      "circ_mv": 2289441261.68,
+      "fund_bonus": 0,
+      "factors": {
+        "pe": {
+          "value": -21.68,
+          "strength": 0
+        },
+        "roe": {
+          "value": -0.1356,
+          "strength": 0
+        },
+        "pb": {
+          "value": 4.2,
+          "strength": 0
         },
         "turnover": {
           "value": 0,
@@ -110,26 +146,26 @@
         }
       }
     },
-    "002453": {
-      "code": "002453",
-      "name": "华软科技",
-      "pe": -21.68,
-      "pb": 4.2,
-      "roe": -0.1356,
+    "603090": {
+      "code": "603090",
+      "name": "宏盛股份",
+      "pe": 41.03,
+      "pb": 3.62,
+      "roe": 0.0653,
       "turnover": 0,
-      "circ_mv": 2289441261.68,
+      "circ_mv": 2344000000.0,
       "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": -21.68,
+          "value": 41.03,
           "strength": 0
         },
         "roe": {
-          "value": -0.1356,
+          "value": 0.0653,
           "strength": 0
         },
         "pb": {
-          "value": 4.2,
+          "value": 3.62,
           "strength": 0
         },
         "turnover": {
@@ -182,62 +218,26 @@
         }
       }
     },
-    "002295": {
-      "code": "002295",
-      "name": "精艺股份",
-      "pe": 1444.65,
-      "pb": 1.14,
-      "roe": 0.0006,
+    "000029": {
+      "code": "000029",
+      "name": "深深房Ａ",
+      "pe": -1663.07,
+      "pb": 3.36,
+      "roe": -0.0015,
       "turnover": 0,
-      "circ_mv": 1464997511.25,
-      "fund_bonus": 2,
-      "factors": {
-        "pe": {
-          "value": 1444.65,
-          "strength": 0
-        },
-        "roe": {
-          "value": 0.0006,
-          "strength": 0
-        },
-        "pb": {
-          "value": 1.14,
-          "strength": 2
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "603090": {
-      "code": "603090",
-      "name": "宏盛股份",
-      "pe": 41.03,
-      "pb": 3.62,
-      "roe": 0.0653,
-      "turnover": 0,
-      "circ_mv": 2344000000.0,
+      "circ_mv": 10584004200.0,
       "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": 41.03,
+          "value": -1663.07,
           "strength": 0
         },
         "roe": {
-          "value": 0.0653,
+          "value": -0.0015,
           "strength": 0
         },
         "pb": {
-          "value": 3.62,
+          "value": 3.36,
           "strength": 0
         },
         "turnover": {
@@ -290,6 +290,42 @@
         }
       }
     },
+    "600962": {
+      "code": "600962",
+      "name": "国投电子",
+      "pe": 74.54,
+      "pb": 3.31,
+      "roe": 0.034,
+      "turnover": 0,
+      "circ_mv": 4580808700.0,
+      "fund_bonus": 0,
+      "factors": {
+        "pe": {
+          "value": 74.54,
+          "strength": 0
+        },
+        "roe": {
+          "value": 0.034,
+          "strength": 0
+        },
+        "pb": {
+          "value": 3.31,
+          "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
     "002636": {
       "code": "002636",
       "name": "金安国纪",
@@ -326,27 +362,27 @@
         }
       }
     },
-    "000029": {
-      "code": "000029",
-      "name": "深深房Ａ",
-      "pe": -1663.07,
-      "pb": 3.36,
-      "roe": -0.0015,
+    "603155": {
+      "code": "603155",
+      "name": "新亚强",
+      "pe": 32.98,
+      "pb": 2.03,
+      "roe": 0.0447,
       "turnover": 0,
-      "circ_mv": 10584004200.0,
-      "fund_bonus": 0,
+      "circ_mv": 4295016266.8,
+      "fund_bonus": 2,
       "factors": {
         "pe": {
-          "value": -1663.07,
-          "strength": 0
+          "value": 32.98,
+          "strength": 1
         },
         "roe": {
-          "value": -0.0015,
+          "value": 0.0447,
           "strength": 0
         },
         "pb": {
-          "value": 3.36,
-          "strength": 0
+          "value": 2.03,
+          "strength": 1
         },
         "turnover": {
           "value": 0,
@@ -362,26 +398,62 @@
         }
       }
     },
-    "600589": {
-      "code": "600589",
-      "name": "大位科技",
-      "pe": -56.9,
-      "pb": 12.75,
-      "roe": -0.16899999999999998,
+    "002443": {
+      "code": "002443",
+      "name": "金洲管道",
+      "pe": 31.38,
+      "pb": 1.39,
+      "roe": 0.0323,
       "turnover": 0,
-      "circ_mv": 7628904632.400001,
-      "fund_bonus": 0,
+      "circ_mv": 4658792904.0,
+      "fund_bonus": 3,
       "factors": {
         "pe": {
-          "value": -56.9,
-          "strength": 0
+          "value": 31.38,
+          "strength": 1
         },
         "roe": {
-          "value": -0.16899999999999998,
+          "value": 0.0323,
           "strength": 0
         },
         "pb": {
-          "value": 12.75,
+          "value": 1.39,
+          "strength": 2
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "002713": {
+      "code": "002713",
+      "name": "东易日盛",
+      "pe": -71.08,
+      "pb": 4.64,
+      "roe": -0.0525,
+      "turnover": 0,
+      "circ_mv": 2610097973.82,
+      "fund_bonus": 0,
+      "factors": {
+        "pe": {
+          "value": -71.08,
+          "strength": 0
+        },
+        "roe": {
+          "value": -0.0525,
+          "strength": 0
+        },
+        "pb": {
+          "value": 4.64,
           "strength": 0
         },
         "turnover": {
@@ -434,26 +506,26 @@
         }
       }
     },
-    "002713": {
-      "code": "002713",
-      "name": "东易日盛",
-      "pe": -71.08,
-      "pb": 4.64,
-      "roe": -0.0525,
+    "600156": {
+      "code": "600156",
+      "name": "华升股份",
+      "pe": -40.45,
+      "pb": 5.86,
+      "roe": -0.1025,
       "turnover": 0,
-      "circ_mv": 2610097973.82,
+      "circ_mv": 1962300225.76,
       "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": -71.08,
+          "value": -40.45,
           "strength": 0
         },
         "roe": {
-          "value": -0.0525,
+          "value": -0.1025,
           "strength": 0
         },
         "pb": {
-          "value": 4.64,
+          "value": 5.86,
           "strength": 0
         },
         "turnover": {
@@ -470,27 +542,63 @@
         }
       }
     },
-    "002443": {
-      "code": "002443",
-      "name": "金洲管道",
-      "pe": 31.38,
-      "pb": 1.39,
-      "roe": 0.0323,
+    "002848": {
+      "code": "002848",
+      "name": "高斯贝尔",
+      "pe": -80.22,
+      "pb": 33.73,
+      "roe": -0.27140000000000003,
       "turnover": 0,
-      "circ_mv": 4658792904.0,
-      "fund_bonus": 3,
+      "circ_mv": 1915573570.38,
+      "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": 31.38,
-          "strength": 1
+          "value": -80.22,
+          "strength": 0
         },
         "roe": {
-          "value": 0.0323,
+          "value": -0.27140000000000003,
           "strength": 0
         },
         "pb": {
-          "value": 1.39,
-          "strength": 2
+          "value": 33.73,
+          "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "600589": {
+      "code": "600589",
+      "name": "大位科技",
+      "pe": -56.9,
+      "pb": 12.75,
+      "roe": -0.16899999999999998,
+      "turnover": 0,
+      "circ_mv": 7628904632.400001,
+      "fund_bonus": 0,
+      "factors": {
+        "pe": {
+          "value": -56.9,
+          "strength": 0
+        },
+        "roe": {
+          "value": -0.16899999999999998,
+          "strength": 0
+        },
+        "pb": {
+          "value": 12.75,
+          "strength": 0
         },
         "turnover": {
           "value": 0,
@@ -527,42 +635,6 @@
         "pb": {
           "value": 1.82,
           "strength": 1
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "600156": {
-      "code": "600156",
-      "name": "华升股份",
-      "pe": -40.45,
-      "pb": 5.86,
-      "roe": -0.1025,
-      "turnover": 0,
-      "circ_mv": 1962300225.76,
-      "fund_bonus": 0,
-      "factors": {
-        "pe": {
-          "value": -40.45,
-          "strength": 0
-        },
-        "roe": {
-          "value": -0.1025,
-          "strength": 0
-        },
-        "pb": {
-          "value": 5.86,
-          "strength": 0
         },
         "turnover": {
           "value": 0,
@@ -650,78 +722,6 @@
         }
       }
     },
-    "002848": {
-      "code": "002848",
-      "name": "高斯贝尔",
-      "pe": -80.22,
-      "pb": 33.73,
-      "roe": -0.27140000000000003,
-      "turnover": 0,
-      "circ_mv": 1915573570.38,
-      "fund_bonus": 0,
-      "factors": {
-        "pe": {
-          "value": -80.22,
-          "strength": 0
-        },
-        "roe": {
-          "value": -0.27140000000000003,
-          "strength": 0
-        },
-        "pb": {
-          "value": 33.73,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "603155": {
-      "code": "603155",
-      "name": "新亚强",
-      "pe": 32.98,
-      "pb": 2.03,
-      "roe": 0.0447,
-      "turnover": 0,
-      "circ_mv": 4295016266.8,
-      "fund_bonus": 2,
-      "factors": {
-        "pe": {
-          "value": 32.98,
-          "strength": 1
-        },
-        "roe": {
-          "value": 0.0447,
-          "strength": 0
-        },
-        "pb": {
-          "value": 2.03,
-          "strength": 1
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
     "001389": {
       "code": "001389",
       "name": "广合科技",
@@ -742,114 +742,6 @@
         },
         "pb": {
           "value": 4.24,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "605168": {
-      "code": "605168",
-      "name": "三人行",
-      "pe": 47.28,
-      "pb": 2.59,
-      "roe": 0.0407,
-      "turnover": 0,
-      "circ_mv": 6952744198.28,
-      "fund_bonus": 0,
-      "factors": {
-        "pe": {
-          "value": 47.28,
-          "strength": 0
-        },
-        "roe": {
-          "value": 0.0407,
-          "strength": 0
-        },
-        "pb": {
-          "value": 2.59,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "000021": {
-      "code": "000021",
-      "name": "深科技",
-      "pe": 32.52,
-      "pb": 2.68,
-      "roe": 0.0623,
-      "turnover": 0,
-      "circ_mv": 36748213500.78,
-      "fund_bonus": 1,
-      "factors": {
-        "pe": {
-          "value": 32.52,
-          "strength": 1
-        },
-        "roe": {
-          "value": 0.0623,
-          "strength": 0
-        },
-        "pb": {
-          "value": 2.68,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "603629": {
-      "code": "603629",
-      "name": "利通电子",
-      "pe": 12.84,
-      "pb": 5.96,
-      "roe": 0.39490000000000003,
-      "turnover": 0,
-      "circ_mv": 16410163528.0,
-      "fund_bonus": 5,
-      "factors": {
-        "pe": {
-          "value": 12.84,
-          "strength": 5
-        },
-        "roe": {
-          "value": 0.39490000000000003,
-          "strength": 0
-        },
-        "pb": {
-          "value": 5.96,
           "strength": 0
         },
         "turnover": {
@@ -902,26 +794,62 @@
         }
       }
     },
-    "603500": {
-      "code": "603500",
-      "name": "祥和实业",
-      "pe": 26.8,
-      "pb": 3.17,
-      "roe": 0.0876,
+    "605168": {
+      "code": "605168",
+      "name": "三人行",
+      "pe": 47.28,
+      "pb": 2.59,
+      "roe": 0.0407,
       "turnover": 0,
-      "circ_mv": 3377785563.25,
-      "fund_bonus": 1,
+      "circ_mv": 6952744198.28,
+      "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": 26.8,
-          "strength": 1
+          "value": 47.28,
+          "strength": 0
         },
         "roe": {
-          "value": 0.0876,
+          "value": 0.0407,
           "strength": 0
         },
         "pb": {
-          "value": 3.17,
+          "value": 2.59,
+          "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "603629": {
+      "code": "603629",
+      "name": "利通电子",
+      "pe": 12.84,
+      "pb": 5.96,
+      "roe": 0.39490000000000003,
+      "turnover": 0,
+      "circ_mv": 16410163528.0,
+      "fund_bonus": 5,
+      "factors": {
+        "pe": {
+          "value": 12.84,
+          "strength": 5
+        },
+        "roe": {
+          "value": 0.39490000000000003,
+          "strength": 0
+        },
+        "pb": {
+          "value": 5.96,
           "strength": 0
         },
         "turnover": {
@@ -974,6 +902,42 @@
         }
       }
     },
+    "603500": {
+      "code": "603500",
+      "name": "祥和实业",
+      "pe": 26.8,
+      "pb": 3.17,
+      "roe": 0.0876,
+      "turnover": 0,
+      "circ_mv": 3377785563.25,
+      "fund_bonus": 1,
+      "factors": {
+        "pe": {
+          "value": 26.8,
+          "strength": 1
+        },
+        "roe": {
+          "value": 0.0876,
+          "strength": 0
+        },
+        "pb": {
+          "value": 3.17,
+          "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
     "603679": {
       "code": "603679",
       "name": "华体科技",
@@ -1010,26 +974,26 @@
         }
       }
     },
-    "002298": {
-      "code": "002298",
-      "name": "中电鑫龙",
-      "pe": 85.91,
-      "pb": 2.91,
-      "roe": 0.025699999999999997,
+    "000021": {
+      "code": "000021",
+      "name": "深科技",
+      "pe": 32.52,
+      "pb": 2.68,
+      "roe": 0.0623,
       "turnover": 0,
-      "circ_mv": 4896792088.320001,
-      "fund_bonus": 0,
+      "circ_mv": 36748213500.78,
+      "fund_bonus": 1,
       "factors": {
         "pe": {
-          "value": 85.91,
-          "strength": 0
+          "value": 32.52,
+          "strength": 1
         },
         "roe": {
-          "value": 0.025699999999999997,
+          "value": 0.0623,
           "strength": 0
         },
         "pb": {
-          "value": 2.91,
+          "value": 2.68,
           "strength": 0
         },
         "turnover": {
@@ -1082,42 +1046,6 @@
         }
       }
     },
-    "002909": {
-      "code": "002909",
-      "name": "集泰股份",
-      "pe": -171.73,
-      "pb": 2.03,
-      "roe": -0.0089,
-      "turnover": 0,
-      "circ_mv": 1715727497.33,
-      "fund_bonus": 1,
-      "factors": {
-        "pe": {
-          "value": -171.73,
-          "strength": 0
-        },
-        "roe": {
-          "value": -0.0089,
-          "strength": 0
-        },
-        "pb": {
-          "value": 2.03,
-          "strength": 1
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
     "600802": {
       "code": "600802",
       "name": "福建水泥",
@@ -1154,27 +1082,27 @@
         }
       }
     },
-    "603285": {
-      "code": "603285",
-      "name": "键邦股份",
-      "pe": 25.82,
-      "pb": 2.07,
-      "roe": 0.0613,
+    "002298": {
+      "code": "002298",
+      "name": "中电鑫龙",
+      "pe": 85.91,
+      "pb": 2.91,
+      "roe": 0.025699999999999997,
       "turnover": 0,
-      "circ_mv": 1408027826.4,
-      "fund_bonus": 2,
+      "circ_mv": 4896792088.320001,
+      "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": 25.82,
-          "strength": 1
+          "value": 85.91,
+          "strength": 0
         },
         "roe": {
-          "value": 0.0613,
+          "value": 0.025699999999999997,
           "strength": 0
         },
         "pb": {
-          "value": 2.07,
-          "strength": 1
+          "value": 2.91,
+          "strength": 0
         },
         "turnover": {
           "value": 0,
@@ -1190,62 +1118,26 @@
         }
       }
     },
-    "600545": {
-      "code": "600545",
-      "name": "卓郎智能",
-      "pe": -23.78,
-      "pb": 1.61,
-      "roe": -0.0471,
+    "002909": {
+      "code": "002909",
+      "name": "集泰股份",
+      "pe": -171.73,
+      "pb": 2.03,
+      "roe": -0.0089,
       "turnover": 0,
-      "circ_mv": 3879769521.74,
+      "circ_mv": 1715727497.33,
       "fund_bonus": 1,
       "factors": {
         "pe": {
-          "value": -23.78,
+          "value": -171.73,
           "strength": 0
         },
         "roe": {
-          "value": -0.0471,
+          "value": -0.0089,
           "strength": 0
         },
         "pb": {
-          "value": 1.61,
-          "strength": 1
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "002185": {
-      "code": "002185",
-      "name": "华天科技",
-      "pe": 30.85,
-      "pb": 2.05,
-      "roe": 0.059000000000000004,
-      "turnover": 0,
-      "circ_mv": 41692450859.2,
-      "fund_bonus": 2,
-      "factors": {
-        "pe": {
-          "value": 30.85,
-          "strength": 1
-        },
-        "roe": {
-          "value": 0.059000000000000004,
-          "strength": 0
-        },
-        "pb": {
-          "value": 2.05,
+          "value": 2.03,
           "strength": 1
         },
         "turnover": {
@@ -1298,26 +1190,62 @@
         }
       }
     },
-    "600667": {
-      "code": "600667",
-      "name": "太极实业",
-      "pe": 39.93,
-      "pb": 2.44,
-      "roe": 0.0463,
+    "002185": {
+      "code": "002185",
+      "name": "华天科技",
+      "pe": 30.85,
+      "pb": 2.05,
+      "roe": 0.059000000000000004,
       "turnover": 0,
-      "circ_mv": 21542884433.4,
+      "circ_mv": 41692450859.2,
       "fund_bonus": 2,
       "factors": {
         "pe": {
-          "value": 39.93,
+          "value": 30.85,
           "strength": 1
         },
         "roe": {
-          "value": 0.0463,
+          "value": 0.059000000000000004,
           "strength": 0
         },
         "pb": {
-          "value": 2.44,
+          "value": 2.05,
+          "strength": 1
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "600545": {
+      "code": "600545",
+      "name": "卓郎智能",
+      "pe": -23.78,
+      "pb": 1.61,
+      "roe": -0.0471,
+      "turnover": 0,
+      "circ_mv": 3879769521.74,
+      "fund_bonus": 1,
+      "factors": {
+        "pe": {
+          "value": -23.78,
+          "strength": 0
+        },
+        "roe": {
+          "value": -0.0471,
+          "strength": 0
+        },
+        "pb": {
+          "value": 1.61,
           "strength": 1
         },
         "turnover": {
@@ -1355,6 +1283,78 @@
         "pb": {
           "value": 4.01,
           "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "603285": {
+      "code": "603285",
+      "name": "键邦股份",
+      "pe": 25.82,
+      "pb": 2.07,
+      "roe": 0.0613,
+      "turnover": 0,
+      "circ_mv": 1408027826.4,
+      "fund_bonus": 2,
+      "factors": {
+        "pe": {
+          "value": 25.82,
+          "strength": 1
+        },
+        "roe": {
+          "value": 0.0613,
+          "strength": 0
+        },
+        "pb": {
+          "value": 2.07,
+          "strength": 1
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "600667": {
+      "code": "600667",
+      "name": "太极实业",
+      "pe": 39.93,
+      "pb": 2.44,
+      "roe": 0.0463,
+      "turnover": 0,
+      "circ_mv": 21542884433.4,
+      "fund_bonus": 2,
+      "factors": {
+        "pe": {
+          "value": 39.93,
+          "strength": 1
+        },
+        "roe": {
+          "value": 0.0463,
+          "strength": 0
+        },
+        "pb": {
+          "value": 2.44,
+          "strength": 1
         },
         "turnover": {
           "value": 0,
@@ -1442,42 +1442,6 @@
         }
       }
     },
-    "603607": {
-      "code": "603607",
-      "name": "京华激光",
-      "pe": 29.76,
-      "pb": 2.6,
-      "roe": 0.0645,
-      "turnover": 0,
-      "circ_mv": 2654544816.0,
-      "fund_bonus": 1,
-      "factors": {
-        "pe": {
-          "value": 29.76,
-          "strength": 1
-        },
-        "roe": {
-          "value": 0.0645,
-          "strength": 0
-        },
-        "pb": {
-          "value": 2.6,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
     "603102": {
       "code": "603102",
       "name": "百合股份",
@@ -1514,27 +1478,27 @@
         }
       }
     },
-    "002929": {
-      "code": "002929",
-      "name": "润建股份",
-      "pe": 227.46,
-      "pb": 2.18,
-      "roe": 0.0072,
+    "603607": {
+      "code": "603607",
+      "name": "京华激光",
+      "pe": 29.76,
+      "pb": 2.6,
+      "roe": 0.0645,
       "turnover": 0,
-      "circ_mv": 10398143232.0,
+      "circ_mv": 2654544816.0,
       "fund_bonus": 1,
       "factors": {
         "pe": {
-          "value": 227.46,
-          "strength": 0
+          "value": 29.76,
+          "strength": 1
         },
         "roe": {
-          "value": 0.0072,
+          "value": 0.0645,
           "strength": 0
         },
         "pb": {
-          "value": 2.18,
-          "strength": 1
+          "value": 2.6,
+          "strength": 0
         },
         "turnover": {
           "value": 0,
@@ -1586,27 +1550,27 @@
         }
       }
     },
-    "000815": {
-      "code": "000815",
-      "name": "美利云",
-      "pe": 135.45,
-      "pb": 6.53,
-      "roe": 0.0368,
+    "002929": {
+      "code": "002929",
+      "name": "润建股份",
+      "pe": 227.46,
+      "pb": 2.18,
+      "roe": 0.0072,
       "turnover": 0,
-      "circ_mv": 9379098342.15,
-      "fund_bonus": 0,
+      "circ_mv": 10398143232.0,
+      "fund_bonus": 1,
       "factors": {
         "pe": {
-          "value": 135.45,
+          "value": 227.46,
           "strength": 0
         },
         "roe": {
-          "value": 0.0368,
+          "value": 0.0072,
           "strength": 0
         },
         "pb": {
-          "value": 6.53,
-          "strength": 0
+          "value": 2.18,
+          "strength": 1
         },
         "turnover": {
           "value": 0,
@@ -1642,78 +1606,6 @@
         },
         "pb": {
           "value": 3.01,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "603881": {
-      "code": "603881",
-      "name": "数据港",
-      "pe": 100.84,
-      "pb": 4.78,
-      "roe": 0.0358,
-      "turnover": 0,
-      "circ_mv": 16232446673.169998,
-      "fund_bonus": 0,
-      "factors": {
-        "pe": {
-          "value": 100.84,
-          "strength": 0
-        },
-        "roe": {
-          "value": 0.0358,
-          "strength": 0
-        },
-        "pb": {
-          "value": 4.78,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "600869": {
-      "code": "600869",
-      "name": "远东股份",
-      "pe": 66.22,
-      "pb": 5.1,
-      "roe": 0.0602,
-      "turnover": 0,
-      "circ_mv": 22992494448.559998,
-      "fund_bonus": 0,
-      "factors": {
-        "pe": {
-          "value": 66.22,
-          "strength": 0
-        },
-        "roe": {
-          "value": 0.0602,
-          "strength": 0
-        },
-        "pb": {
-          "value": 5.1,
           "strength": 0
         },
         "turnover": {
@@ -1766,26 +1658,98 @@
         }
       }
     },
-    "600186": {
-      "code": "600186",
-      "name": "莲花控股",
-      "pe": 33.77,
-      "pb": 7.06,
-      "roe": 0.1555,
+    "000815": {
+      "code": "000815",
+      "name": "美利云",
+      "pe": 135.45,
+      "pb": 6.53,
+      "roe": 0.0368,
       "turnover": 0,
-      "circ_mv": 14885525506.710001,
-      "fund_bonus": 1,
+      "circ_mv": 9379098342.15,
+      "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": 33.77,
-          "strength": 1
+          "value": 135.45,
+          "strength": 0
         },
         "roe": {
-          "value": 0.1555,
+          "value": 0.0368,
           "strength": 0
         },
         "pb": {
-          "value": 7.06,
+          "value": 6.53,
+          "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "600869": {
+      "code": "600869",
+      "name": "远东股份",
+      "pe": 66.22,
+      "pb": 5.1,
+      "roe": 0.0602,
+      "turnover": 0,
+      "circ_mv": 22992494448.559998,
+      "fund_bonus": 0,
+      "factors": {
+        "pe": {
+          "value": 66.22,
+          "strength": 0
+        },
+        "roe": {
+          "value": 0.0602,
+          "strength": 0
+        },
+        "pb": {
+          "value": 5.1,
+          "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "603881": {
+      "code": "603881",
+      "name": "数据港",
+      "pe": 100.84,
+      "pb": 4.78,
+      "roe": 0.0358,
+      "turnover": 0,
+      "circ_mv": 16232446673.169998,
+      "fund_bonus": 0,
+      "factors": {
+        "pe": {
+          "value": 100.84,
+          "strength": 0
+        },
+        "roe": {
+          "value": 0.0358,
+          "strength": 0
+        },
+        "pb": {
+          "value": 4.78,
           "strength": 0
         },
         "turnover": {
@@ -1822,6 +1786,42 @@
         },
         "pb": {
           "value": 3.16,
+          "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "600186": {
+      "code": "600186",
+      "name": "莲花控股",
+      "pe": 33.77,
+      "pb": 7.06,
+      "roe": 0.1555,
+      "turnover": 0,
+      "circ_mv": 14885525506.710001,
+      "fund_bonus": 1,
+      "factors": {
+        "pe": {
+          "value": 33.77,
+          "strength": 1
+        },
+        "roe": {
+          "value": 0.1555,
+          "strength": 0
+        },
+        "pb": {
+          "value": 7.06,
           "strength": 0
         },
         "turnover": {
@@ -1910,27 +1910,27 @@
         }
       }
     },
-    "601091": {
-      "code": "601091",
-      "name": "沈鼓集团",
-      "pe": 65.9,
-      "pb": 6.22,
-      "roe": 0.0862,
+    "002394": {
+      "code": "002394",
+      "name": "联发股份",
+      "pe": 48.32,
+      "pb": 0.67,
+      "roe": 0.01,
       "turnover": 0,
-      "circ_mv": 2949949652.54,
-      "fund_bonus": 0,
+      "circ_mv": 2777913270.95,
+      "fund_bonus": 3,
       "factors": {
         "pe": {
-          "value": 65.9,
+          "value": 48.32,
           "strength": 0
         },
         "roe": {
-          "value": 0.0862,
+          "value": 0.01,
           "strength": 0
         },
         "pb": {
-          "value": 6.22,
-          "strength": 0
+          "value": 0.67,
+          "strength": 3
         },
         "turnover": {
           "value": 0,
@@ -1982,62 +1982,26 @@
         }
       }
     },
-    "600512": {
-      "code": "600512",
-      "name": "腾达建设",
-      "pe": 23.08,
-      "pb": 0.36,
-      "roe": 0.0115,
+    "601091": {
+      "code": "601091",
+      "name": "沈鼓集团",
+      "pe": 65.9,
+      "pb": 6.22,
+      "roe": 0.0862,
       "turnover": 0,
-      "circ_mv": 2206493176.5699997,
-      "fund_bonus": 6,
-      "factors": {
-        "pe": {
-          "value": 23.08,
-          "strength": 3
-        },
-        "roe": {
-          "value": 0.0115,
-          "strength": 0
-        },
-        "pb": {
-          "value": 0.36,
-          "strength": 3
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "600228": {
-      "code": "600228",
-      "name": "返利科技",
-      "pe": -66.22,
-      "pb": 8.78,
-      "roe": -0.0956,
-      "turnover": 0,
-      "circ_mv": 3185330126.2799997,
+      "circ_mv": 2949949652.54,
       "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": -66.22,
+          "value": 65.9,
           "strength": 0
         },
         "roe": {
-          "value": -0.0956,
+          "value": 0.0862,
           "strength": 0
         },
         "pb": {
-          "value": 8.78,
+          "value": 6.22,
           "strength": 0
         },
         "turnover": {
@@ -2090,26 +2054,26 @@
         }
       }
     },
-    "002394": {
-      "code": "002394",
-      "name": "联发股份",
-      "pe": 48.32,
-      "pb": 0.67,
-      "roe": 0.01,
+    "600512": {
+      "code": "600512",
+      "name": "腾达建设",
+      "pe": 23.08,
+      "pb": 0.36,
+      "roe": 0.0115,
       "turnover": 0,
-      "circ_mv": 2777913270.95,
-      "fund_bonus": 3,
+      "circ_mv": 2206493176.5699997,
+      "fund_bonus": 6,
       "factors": {
         "pe": {
-          "value": 48.32,
-          "strength": 0
+          "value": 23.08,
+          "strength": 3
         },
         "roe": {
-          "value": 0.01,
+          "value": 0.0115,
           "strength": 0
         },
         "pb": {
-          "value": 0.67,
+          "value": 0.36,
           "strength": 3
         },
         "turnover": {
@@ -2162,27 +2126,27 @@
         }
       }
     },
-    "603983": {
-      "code": "603983",
-      "name": "丸美生物",
-      "pe": 55.4,
-      "pb": 3.01,
-      "roe": 0.041100000000000005,
+    "603989": {
+      "code": "603989",
+      "name": "艾华集团",
+      "pe": 18.63,
+      "pb": 1.88,
+      "roe": 0.077,
       "turnover": 0,
-      "circ_mv": 10141290000.0,
-      "fund_bonus": 0,
+      "circ_mv": 7724365888.200001,
+      "fund_bonus": 4,
       "factors": {
         "pe": {
-          "value": 55.4,
-          "strength": 0
+          "value": 18.63,
+          "strength": 3
         },
         "roe": {
-          "value": 0.041100000000000005,
+          "value": 0.077,
           "strength": 0
         },
         "pb": {
-          "value": 3.01,
-          "strength": 0
+          "value": 1.88,
+          "strength": 1
         },
         "turnover": {
           "value": 0,
@@ -2270,27 +2234,63 @@
         }
       }
     },
-    "603989": {
-      "code": "603989",
-      "name": "艾华集团",
-      "pe": 18.63,
-      "pb": 1.88,
-      "roe": 0.077,
+    "603663": {
+      "code": "603663",
+      "name": "三祥新材",
+      "pe": 108.83,
+      "pb": 10.65,
+      "roe": 0.0745,
       "turnover": 0,
-      "circ_mv": 7724365888.200001,
-      "fund_bonus": 4,
+      "circ_mv": 15368955078.57,
+      "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": 18.63,
-          "strength": 3
+          "value": 108.83,
+          "strength": 0
         },
         "roe": {
-          "value": 0.077,
+          "value": 0.0745,
           "strength": 0
         },
         "pb": {
-          "value": 1.88,
-          "strength": 1
+          "value": 10.65,
+          "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
+    "600228": {
+      "code": "600228",
+      "name": "返利科技",
+      "pe": -66.22,
+      "pb": 8.78,
+      "roe": -0.0956,
+      "turnover": 0,
+      "circ_mv": 3185330126.2799997,
+      "fund_bonus": 0,
+      "factors": {
+        "pe": {
+          "value": -66.22,
+          "strength": 0
+        },
+        "roe": {
+          "value": -0.0956,
+          "strength": 0
+        },
+        "pb": {
+          "value": 8.78,
+          "strength": 0
         },
         "turnover": {
           "value": 0,
@@ -2342,6 +2342,42 @@
         }
       }
     },
+    "603983": {
+      "code": "603983",
+      "name": "丸美生物",
+      "pe": 55.4,
+      "pb": 3.01,
+      "roe": 0.041100000000000005,
+      "turnover": 0,
+      "circ_mv": 10141290000.0,
+      "fund_bonus": 0,
+      "factors": {
+        "pe": {
+          "value": 55.4,
+          "strength": 0
+        },
+        "roe": {
+          "value": 0.041100000000000005,
+          "strength": 0
+        },
+        "pb": {
+          "value": 3.01,
+          "strength": 0
+        },
+        "turnover": {
+          "value": 0,
+          "strength": 0
+        },
+        "forecast": {
+          "value": "需公告API",
+          "strength": 0
+        },
+        "concept": {
+          "value": "需概念映射",
+          "strength": 0
+        }
+      }
+    },
     "002314": {
       "code": "002314",
       "name": "南山控股",
@@ -2363,114 +2399,6 @@
         "pb": {
           "value": 0.65,
           "strength": 3
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "002859": {
-      "code": "002859",
-      "name": "洁美科技",
-      "pe": 51.07,
-      "pb": 3.93,
-      "roe": 0.06480000000000001,
-      "turnover": 0,
-      "circ_mv": 14357125504.000002,
-      "fund_bonus": 0,
-      "factors": {
-        "pe": {
-          "value": 51.07,
-          "strength": 0
-        },
-        "roe": {
-          "value": 0.06480000000000001,
-          "strength": 0
-        },
-        "pb": {
-          "value": 3.93,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "603663": {
-      "code": "603663",
-      "name": "三祥新材",
-      "pe": 108.83,
-      "pb": 10.65,
-      "roe": 0.0745,
-      "turnover": 0,
-      "circ_mv": 15368955078.57,
-      "fund_bonus": 0,
-      "factors": {
-        "pe": {
-          "value": 108.83,
-          "strength": 0
-        },
-        "roe": {
-          "value": 0.0745,
-          "strength": 0
-        },
-        "pb": {
-          "value": 10.65,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "000636": {
-      "code": "000636",
-      "name": "风华高科",
-      "pe": 35.67,
-      "pb": 2.38,
-      "roe": 0.050499999999999996,
-      "turnover": 0,
-      "circ_mv": 30523233175.4,
-      "fund_bonus": 2,
-      "factors": {
-        "pe": {
-          "value": 35.67,
-          "strength": 1
-        },
-        "roe": {
-          "value": 0.050499999999999996,
-          "strength": 0
-        },
-        "pb": {
-          "value": 2.38,
-          "strength": 1
         },
         "turnover": {
           "value": 0,
@@ -2522,42 +2450,6 @@
         }
       }
     },
-    "002849": {
-      "code": "002849",
-      "name": "威星智能",
-      "pe": 96.25,
-      "pb": 2.01,
-      "roe": 0.015700000000000002,
-      "turnover": 0,
-      "circ_mv": 2716146467.64,
-      "fund_bonus": 1,
-      "factors": {
-        "pe": {
-          "value": 96.25,
-          "strength": 0
-        },
-        "roe": {
-          "value": 0.015700000000000002,
-          "strength": 0
-        },
-        "pb": {
-          "value": 2.01,
-          "strength": 1
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
     "002272": {
       "code": "002272",
       "name": "川润股份",
@@ -2594,135 +2486,27 @@
         }
       }
     },
-    "603033": {
-      "code": "603033",
-      "name": "三维股份",
-      "pe": -12.97,
-      "pb": 2.2,
-      "roe": -0.1197,
+    "002859": {
+      "code": "002859",
+      "name": "洁美科技",
+      "pe": 51.07,
+      "pb": 3.93,
+      "roe": 0.06480000000000001,
       "turnover": 0,
-      "circ_mv": 5062655090.0,
-      "fund_bonus": 1,
-      "factors": {
-        "pe": {
-          "value": -12.97,
-          "strength": 0
-        },
-        "roe": {
-          "value": -0.1197,
-          "strength": 0
-        },
-        "pb": {
-          "value": 2.2,
-          "strength": 1
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "600206": {
-      "code": "600206",
-      "name": "有研新材",
-      "pe": 91.63,
-      "pb": 7.19,
-      "roe": 0.0604,
-      "turnover": 0,
-      "circ_mv": 32169026616.0,
+      "circ_mv": 14357125504.000002,
       "fund_bonus": 0,
       "factors": {
         "pe": {
-          "value": 91.63,
+          "value": 51.07,
           "strength": 0
         },
         "roe": {
-          "value": 0.0604,
+          "value": 0.06480000000000001,
           "strength": 0
         },
         "pb": {
-          "value": 7.19,
+          "value": 3.93,
           "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "001309": {
-      "code": "001309",
-      "name": "德明利",
-      "pe": 3.89,
-      "pb": 3.83,
-      "roe": 1.1209,
-      "turnover": 0,
-      "circ_mv": 33238309873.1,
-      "fund_bonus": 5,
-      "factors": {
-        "pe": {
-          "value": 3.89,
-          "strength": 5
-        },
-        "roe": {
-          "value": 1.1209,
-          "strength": 0
-        },
-        "pb": {
-          "value": 3.83,
-          "strength": 0
-        },
-        "turnover": {
-          "value": 0,
-          "strength": 0
-        },
-        "forecast": {
-          "value": "需公告API",
-          "strength": 0
-        },
-        "concept": {
-          "value": "需概念映射",
-          "strength": 0
-        }
-      }
-    },
-    "002093": {
-      "code": "002093",
-      "name": "国脉科技",
-      "pe": 993.79,
-      "pb": 1.79,
-      "roe": 0.0013,
-      "turnover": 0,
-      "circ_mv": 6800625000.0,
-      "fund_bonus": 1,
-      "factors": {
-        "pe": {
-          "value": 993.79,
-          "strength": 0
-        },
-        "roe": {
-          "value": 0.0013,
-          "strength": 0
-        },
-        "pb": {
-          "value": 1.79,
-          "strength": 1
         },
         "turnover": {
           "value": 0,
